@@ -1,0 +1,57 @@
+{
+  "id": "giant_moray",
+  "name_zh": "巨型裸胸鳝",
+  "name_en": "Giant moray",
+  "name_latin": "Gymnothorax javanicus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Anguilliformes",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "javanicus"
+  },
+  "base_mesh": "fish_eel",
+  "variant": {
+    "scale": [0.9, 1.4],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "pointed",
+    "body_ratio": 0.7,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#A88B54",
+    "secondary": "#D8C89A",
+    "accent": "#2B2B1C"
+  },
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [1, 50],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["whitetip_reef_shark", "grouper"],
+  "prey": ["小型鱼类", "虾类", "common_octopus"],
+  "iucn": "LC",
+  "size_cm": [100, 300],
+  "observation_zh": "看一段波动怎样沿身体传到尾端，观察它离礁面多远。",
+  "features": [
+    "身体细长呈蛇形，没有胸鳍和腹鳍",
+    "体色黄褐，头部和体侧布满黑色斑点",
+    "口裂宽大、牙齿尖锐，常张口在水中呼吸",
+    "背鳍从头部后方一直延伸到尾端，与尾鳍相连"
+  ],
+  "fun_facts": [
+    "巨型裸胸鳝是体型最大的裸胸鳝之一，体长可达 3 米。",
+    "它会张开大口让清洁虾和裂唇鱼进入口腔清理寄生虫，形成共生关系。",
+    "裸胸鳝没有胸鳍，靠身体作波浪状摆动在礁缝间穿行。"
+  ],
+  "behavior": {
+    "school_radius": 1.5,
+    "max_speed": 1.2,
+    "alert_distance": 3.0,
+    "flee_speed_mult": 1.8
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

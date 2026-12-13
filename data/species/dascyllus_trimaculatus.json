@@ -1,0 +1,76 @@
+{
+  "id": "dascyllus_trimaculatus",
+  "name_zh": "三斑宅泥鱼",
+  "name_en": "Threespot dascyllus",
+  "name_latin": "Dascyllus trimaculatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc",
+    "family": "Pomacentridae",
+    "genus": "Dascyllus",
+    "species": "trimaculatus"
+  },
+  "base_mesh": "dascyllus_trimaculatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "trio",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#F6F4E4",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    55
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    10.4,
+    10.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察三斑宅泥鱼的体形小巧，再对照体表的三点斑。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型配色为黑色、白色，留意三点斑的分布"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的三斑宅泥鱼最大全长为 14 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.53,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5112"
+}

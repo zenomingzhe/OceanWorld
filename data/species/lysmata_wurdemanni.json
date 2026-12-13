@@ -1,0 +1,76 @@
+{
+  "id": "lysmata_wurdemanni",
+  "name_zh": "薄荷虾",
+  "name_en": "Peppermint shrimp",
+  "name_latin": "Lysmata wurdemanni",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Lysmatidae",
+    "genus": "Lysmata",
+    "species": "wurdemanni"
+  },
+  "base_mesh": "lysmata_wurdemanni",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "h4",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#D84630",
+    "accent": "#F393AF"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    37
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5,
+    5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察薄荷虾的身体分节，再对照体表的纵纹。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型配色为白色、红色、粉色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "薄荷虾的学名是 Lysmata wurdemanni，属名是 Lysmata，隶属 Lysmatidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=25854&lang=English"
+}

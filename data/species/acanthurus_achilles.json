@@ -1,0 +1,76 @@
+{
+  "id": "acanthurus_achilles",
+  "name_zh": "阿基里斯刺尾鱼",
+  "name_en": "Achilles tang",
+  "name_latin": "Acanthurus achilles",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "achilles"
+  },
+  "base_mesh": "acanthurus_achilles",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "peduncle",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#F6F4E4",
+    "accent": "#FEA55D"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    10
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    17.8,
+    17.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察阿基里斯刺尾鱼的侧扁的椭圆形身体，再对照体表的尾柄色斑。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型配色为黑色、白色、橙色，留意尾柄色斑的分布"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的阿基里斯刺尾鱼最大全长为 24 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.6,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4306"
+}

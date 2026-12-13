@@ -1,0 +1,73 @@
+{
+  "id": "big_red_jelly",
+  "name_zh": "大红水母",
+  "name_en": "Big red jelly",
+  "name_latin": "Tiburonia granrojo",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Ulmaridae",
+    "genus": "Tiburonia",
+    "species": "granrojo"
+  },
+  "base_mesh": "big_red_jelly",
+  "body_plan": "jellyfish",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#b82942",
+    "secondary": "#620e38",
+    "accent": "#f89560"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    600,
+    2100
+  ],
+  "activity": "cathemeral",
+  "diet": "unknown",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    100,
+    100
+  ],
+  "size_basis": "model",
+  "observation_zh": "跟着伞缘看一次收缩，再看下方的粗短口腕怎样跟着动。",
+  "features": [
+    "暗红色的厚伞，下方垂着粗短的口腕",
+    "伞缘没有常见的长触手"
+  ],
+  "fun_facts": [
+    "研究人员在加州外海的海山附近首次发现它时，注意到了它异常大的红伞。",
+    "它的食物仍不明确。只有口腕的外观，不能确定它吃什么。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.15,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/big-red-jelly/"
+}

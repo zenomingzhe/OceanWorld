@@ -1,0 +1,76 @@
+{
+  "id": "naso_unicornis",
+  "name_zh": "单角鼻鱼",
+  "name_en": "Bluespine unicornfish",
+  "name_latin": "Naso unicornis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Naso",
+    "species": "unicornis"
+  },
+  "base_mesh": "naso_unicornis",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "unicorn",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#69776F",
+    "accent": "#25CDB4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    180
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50,
+    50
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察单角鼻鱼的身体侧扁，再对照身体两侧的颜色。",
+  "features": [
+    "身体侧扁，头部轮廓向前延伸",
+    "模型以蓝灰色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "鼻鱼属的额部形态会随种类和生长阶段变化。",
+    "FishBase 收录的单角鼻鱼最大叉长为 70 厘米。叉长量到尾鳍分叉处。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.89,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1265"
+}

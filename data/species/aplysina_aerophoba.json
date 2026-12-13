@@ -1,0 +1,78 @@
+{
+  "id": "aplysina_aerophoba",
+  "name_zh": "变色黄海绵",
+  "name_en": "Yellow sponge",
+  "name_latin": "Aplysina aerophoba",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Porifera",
+    "class": "Demospongiae",
+    "order": "Verongiida",
+    "family": "Aplysinidae",
+    "genus": "Aplysina",
+    "species": "aerophoba"
+  },
+  "base_mesh": "aplysina_aerophoba",
+  "body_plan": "coral_brain",
+  "atlas_profile": "sponge",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FBD43C",
+    "secondary": "#FF8726",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "sponge_garden",
+    "rocky_reef",
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22,
+    22
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察变色黄海绵的顶部有明显的出水口，再对照体表的渐变。",
+  "features": [
+    "顶部有明显的出水口",
+    "模型配色为黄色、橙色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "海绵让水流通过体内的通道，从水中过滤微小食物。",
+    "变色黄海绵的学名是 Aplysina aerophoba，属名是 Aplysina，隶属 Aplysinidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=170317&lang=English"
+}

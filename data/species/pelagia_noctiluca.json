@@ -1,0 +1,76 @@
+{
+  "id": "pelagia_noctiluca",
+  "name_zh": "夜光游水母",
+  "name_en": "Purplestriped jelly",
+  "name_latin": "Pelagia noctiluca",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Pelagiidae",
+    "genus": "Pelagia",
+    "species": "noctiluca"
+  },
+  "base_mesh": "pelagia_noctiluca",
+  "body_plan": "jellyfish",
+  "atlas_profile": "jelly",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8050BD",
+    "secondary": "#F393AF",
+    "accent": "#FF8726"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    6.7,
+    6.7
+  ],
+  "size_basis": "model",
+  "observation_zh": "从侧面观察夜光游水母的伞缘，再比较伞部和下方附属物的长度。",
+  "features": [
+    "伞状身体下垂着柔软的附属物",
+    "伞部以紫色为主，注意伞缘的透明度"
+  ],
+  "fun_facts": [
+    "水母通过收缩伞部推动身体，也随海流漂移。",
+    "SeaLifeBase 收录的夜光游水母最大伞径为 9 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=44401&lang=English"
+}

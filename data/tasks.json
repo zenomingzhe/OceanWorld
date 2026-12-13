@@ -1,0 +1,187 @@
+[
+  {
+    "id": "task_first_contact",
+    "name_zh": "初次接触",
+    "name_en": "First contact",
+    "description_zh": "扫描并解锁你的第一个海洋物种。",
+    "description_en": "Scan and unlock your first marine species.",
+    "type": "discover_count",
+    "count": 1
+  },
+  {
+    "id": "task_reef_census",
+    "name_zh": "礁区普查",
+    "name_en": "Reef census",
+    "description_zh": "解锁 8 种珊瑚礁物种（凡生境列表含珊瑚礁的物种都计入），建立第一份生物名录。",
+    "description_en": "Unlock 8 coral-reef species (any species whose habitat list includes coral reef) to build your first biodiversity list.",
+    "type": "observe_habitat",
+    "habitat": "coral_reef",
+    "count": 8
+  },
+  {
+    "id": "task_bony_fish_survey",
+    "name_zh": "硬骨鱼调查",
+    "name_en": "Bony fish survey",
+    "description_zh": "解锁 12 种硬骨鱼，覆盖不同的体型与食性。",
+    "description_en": "Unlock 12 bony fishes covering different body forms and feeding guilds.",
+    "type": "observe_group",
+    "group": "osteichthyes",
+    "count": 12
+  },
+  {
+    "id": "task_shark_watch",
+    "name_zh": "鲨鱼观察",
+    "name_en": "Shark watch",
+    "description_zh": "解锁 3 种软骨鱼（鲨、鳐或蝠鲼）。",
+    "description_en": "Unlock 3 cartilaginous fishes (shark, ray or manta).",
+    "type": "observe_group",
+    "group": "chondrichthyes",
+    "count": 3
+  },
+  {
+    "id": "task_giant_encounter",
+    "name_zh": "巨兽相遇",
+    "name_en": "Giant encounter",
+    "description_zh": "近距离扫描座头鲸、蓝鲸或鲸鲨中的任意两种大型生物。",
+    "description_en": "Scan any two of the giants: humpback whale, blue whale, whale shark.",
+    "type": "observe_species",
+    "species": [
+      "humpback_whale",
+      "blue_whale",
+      "whale_shark"
+    ],
+    "count": 2
+  },
+  {
+    "id": "task_night_shift",
+    "name_zh": "夜班观测",
+    "name_en": "Night shift",
+    "description_zh": "在夜间解锁 4 种夜行性物种（它们白天不会出现）。",
+    "description_en": "Unlock 4 nocturnal species after dark (they do not appear by day).",
+    "type": "observe_activity",
+    "activity": "nocturnal",
+    "count": 4
+  },
+  {
+    "id": "task_conservation_awareness",
+    "name_zh": "保护意识",
+    "name_en": "Conservation awareness",
+    "description_zh": "解锁 5 种被 IUCN 列为易危及以上的受威胁物种。",
+    "description_en": "Unlock 5 species listed as Vulnerable or worse by IUCN.",
+    "type": "discover_iucn",
+    "iucn": [
+      "VU",
+      "EN",
+      "CR"
+    ],
+    "count": 5
+  },
+  {
+    "id": "task_invertebrate_lab",
+    "name_zh": "棘皮动物实验室",
+    "name_en": "Echinoderm lab",
+    "description_zh": "解锁 3 种棘皮动物（海星、海胆、海参、蛇尾或海钱）。",
+    "description_en": "Unlock 3 echinoderms (sea star, urchin, sea cucumber, brittle star or sand dollar).",
+    "type": "observe_group",
+    "group": "echinodermata",
+    "count": 3
+  },
+  {
+    "id": "task_cetacean_survey",
+    "name_zh": "海洋哺乳动物调查",
+    "name_en": "Marine mammal survey",
+    "description_zh": "解锁 4 种海洋哺乳动物（鲸、海豚、海豹、海狮或儒艮）。",
+    "description_en": "Unlock 4 marine mammals (whale, dolphin, seal, sea lion or dugong).",
+    "type": "observe_group",
+    "group": "mammalia",
+    "count": 4
+  },
+  {
+    "id": "task_field_biologist",
+    "name_zh": "野外生物学家",
+    "name_en": "Field biologist",
+    "description_zh": "将图鉴完成度推进到 40 个物种。",
+    "description_en": "Grow your codex to 40 species.",
+    "type": "discover_count",
+    "count": 40
+  },
+  {
+    "id": "task_seagrass_meadow",
+    "name_zh": "草叶之间",
+    "name_en": "Among the blades",
+    "description_zh": "解锁 3 种生活在海草床的生物。",
+    "description_en": "Discover 3 species found in seagrass meadows.",
+    "type": "observe_habitat",
+    "habitat": "seagrass_meadow",
+    "count": 3
+  },
+  {
+    "id": "task_rocky_reef",
+    "name_zh": "潮下岩岸",
+    "name_en": "Below the tide",
+    "description_zh": "解锁 3 种生活在岩礁的生物。",
+    "description_en": "Discover 3 species found in rocky reefs.",
+    "type": "observe_habitat",
+    "habitat": "rocky_reef",
+    "count": 3
+  },
+  {
+    "id": "task_sponge_garden",
+    "name_zh": "海绵与访客",
+    "name_en": "Sponge garden visitors",
+    "description_zh": "解锁 3 种生活在海绵花园的生物。",
+    "description_en": "Discover 3 species found in sponge gardens.",
+    "type": "observe_habitat",
+    "habitat": "sponge_garden",
+    "count": 3
+  },
+  {
+    "id": "task_deep_life",
+    "name_zh": "没有阳光的花园",
+    "name_en": "Garden without sunlight",
+    "description_zh": "记录 5 种深海生物。按 G 开始导览，寻找管虫、海猪和深海珊瑚。",
+    "description_en": "Record five deep-sea species. Start the tour with G.",
+    "type": "observe_habitat",
+    "habitat": "deep_sea",
+    "count": 5
+  },
+  {
+    "id": "task_deep_explorer",
+    "name_zh": "从海床到水层",
+    "name_en": "From bottom to midwater",
+    "description_zh": "在深海区记录 14 种不同的生物。",
+    "description_en": "Record 14 deep-sea species.",
+    "type": "observe_habitat",
+    "habitat": "deep_sea",
+    "count": 14
+  },
+  {
+    "id": "task_mangroves",
+    "name_zh": "会呼吸的根",
+    "name_en": "Roots on the tide",
+    "description_zh": "在红树潮汐岛辨认美洲红树、黑红树和白红树，比较它们的根系。",
+    "description_en": "Find the red, black and white mangroves on Mangrove Keys.",
+    "type": "observe_species",
+    "species": ["red_mangrove","black_mangrove","white_mangrove"],
+    "count": 3
+  },
+  {
+    "id": "task_botany",
+    "name_zh": "海岸植物志",
+    "name_en": "A coastal herbarium",
+    "description_zh": "沿着潮沟、海滩和火山坡，收录十二种海岸植物。",
+    "description_en": "Record twelve coastal plants along the shore and volcanic slopes.",
+    "type": "observe_group",
+    "group": "coastal_flora",
+    "count": 12
+  },
+  {
+    "id": "task_complete",
+    "name_zh": "完整海洋图鉴",
+    "name_en": "Complete the field guide",
+    "description_zh": "在不同潜点和昼夜时段记录图鉴里的全部生物。",
+    "description_en": "Log every species across the dive sites by day and night.",
+    "type": "discover_count",
+    "count": "all"
+  }
+]

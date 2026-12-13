@@ -1,0 +1,82 @@
+{
+  "id": "plectranthias_nanus",
+  "edition": "shelf-1000",
+  "name_zh": "短棘花鮨",
+  "name_en": "Bownband perchlet",
+  "name_latin": "Plectranthias nanus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Anthiadidae",
+    "genus": "Plectranthias",
+    "species": "nanus",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "plectranthias_nanus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "school",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 30.8
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8754C7",
+    "secondary": "#DFBD35",
+    "accent": "#E4C136"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    6,
+    65
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    3.1,
+    3.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看短棘花鮨的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "尾鳍分叉，身体小而侧扁",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "花鮨常在礁坡上方的水流中截取浮游动物。",
+    "FishBase 收录的短棘花鮨最大标准体长为 3.98 厘米。",
+    "短棘花鮨的记录水深为 6 至 65 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.38,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/15118"
+}

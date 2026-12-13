@@ -1,0 +1,80 @@
+{
+  "id": "plectorhinchus_picus",
+  "edition": "shelf-1000",
+  "name_zh": "多点胡椒鲷",
+  "name_en": "Painted sweetlip",
+  "name_latin": "Plectorhinchus picus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Haemulidae",
+    "genus": "Plectorhinchus",
+    "species": "picus",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "plectorhinchus_picus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "sweet",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8E6244",
+    "secondary": "#F9F9F0",
+    "accent": "#EBE9DA"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    3,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    70.0,
+    70.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看多点胡椒鲷的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "口唇厚实，背部隆起",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "胡椒鲷常在白天靠近礁体休息，天色渐暗后外出觅食。",
+    "FishBase 收录的多点胡椒鲷最大全长为 84 厘米。",
+    "多点胡椒鲷的记录水深为 3 至 50 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.85,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6370"
+}

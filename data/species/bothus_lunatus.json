@@ -1,0 +1,76 @@
+{
+  "id": "bothus_lunatus",
+  "name_zh": "孔雀鲆",
+  "name_en": "Plate fish",
+  "name_latin": "Bothus lunatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Pleuronectiformes",
+    "family": "Bothidae",
+    "genus": "Bothus",
+    "species": "lunatus"
+  },
+  "base_mesh": "bothus_lunatus",
+  "body_plan": "fish_disc",
+  "atlas_profile": "flat",
+  "atlas_pattern": "eyelets",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#25CDB4",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35,
+    35
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察孔雀鲆的身躯沿海床方向扁平，再对照体表的环斑。",
+  "features": [
+    "身躯沿海床方向扁平",
+    "模型配色为灰绿色、青绿色，留意环斑的分布"
+  ],
+  "fun_facts": [
+    "鲽形目鱼类发育时，一侧的眼睛会逐渐移到另一侧。",
+    "FishBase 收录的孔雀鲆最大全长为 46 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/978"
+}

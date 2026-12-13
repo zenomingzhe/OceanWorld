@@ -1,0 +1,76 @@
+{
+  "id": "thaumoctopus_mimicus",
+  "name_zh": "拟态章鱼",
+  "name_en": "Mimic octopus",
+  "name_latin": "Thaumoctopus mimicus",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "family": "Octopodidae",
+    "genus": "Thaumoctopus",
+    "species": "mimicus"
+  },
+  "base_mesh": "thaumoctopus_mimicus",
+  "body_plan": "octopus",
+  "atlas_profile": "octopus",
+  "atlas_pattern": "v12",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#F6F4E4",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    37
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35.5,
+    35.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察拟态章鱼的八条腕围绕口部展开，再对照体表的横带。",
+  "features": [
+    "八条腕围绕口部展开",
+    "模型配色为棕色、白色、黑色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "章鱼的腕上有吸盘，能探查缝隙并抓取食物。",
+    "SeaLifeBase 收录的拟态章鱼最大全长为 48 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.76,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=100159&lang=English"
+}

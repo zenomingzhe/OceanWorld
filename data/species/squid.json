@@ -1,0 +1,57 @@
+{
+  "id": "squid",
+  "name_zh": "剑尖枪乌贼",
+  "name_en": "Swordtip squid",
+  "name_latin": "Uroteuthis edulis",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Myopsida",
+    "family": "Loliginidae",
+    "genus": "Uroteuthis",
+    "species": "edulis"
+  },
+  "base_mesh": "squid_cuttlefish",
+  "variant": {
+    "scale": [0.9, 1.2],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "fan",
+    "body_ratio": 1.3,
+    "fin_scale": 1.25
+  },
+  "colors": {
+    "primary": "#E6C9C3",
+    "secondary": "#8A604C",
+    "accent": "#F5EFE8"
+  },
+  "habitat": ["open_ocean", "sandy_flat"],
+  "depth_range_m": [30, 170],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": ["bluefin_tuna", "bottlenose_dolphin", "sailfish"],
+  "prey": ["lanternfish", "mantis_shrimp"],
+  "iucn": "DD",
+  "size_cm": [20, 40],
+  "observation_zh": "从尖细的尾端看到头部，观察两侧鳍和腕的动作。",
+  "features": [
+    "外套膜细长，尾端尖得像剑",
+    "外套膜末端有一对三角形鳍",
+    "身体半透明，表面布满褐色色素斑点",
+    "十条腕：八条短腕加两条长触腕"
+  ],
+  "fun_facts": [
+    "剑尖枪乌贼幼体主要捕食甲壳类，成体则主要捕食鱼类。",
+    "它的寿命约一年，全年都可能产卵，以春、夏、秋三季为高峰。",
+    "剑尖枪乌贼的腕上有两列吸盘，捕食时用触腕迅速弹出抓住猎物，再用腕把它送入口中。"
+  ],
+  "behavior": {
+    "school_radius": 3.0,
+    "max_speed": 2.0,
+    "alert_distance": 4.0,
+    "flee_speed_mult": 2.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

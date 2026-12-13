@@ -1,0 +1,48 @@
+{
+  "id": "ochre_sea_star",
+  "name_zh": "赭色海星",
+  "name_en": "Ochre sea star",
+  "name_latin": "Pisaster ochraceus",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Forcipulatida",
+    "family": "Asteriidae",
+    "genus": "Pisaster",
+    "species": "ochraceus"
+  },
+  "base_mesh": "ochre_sea_star",
+  "body_plan": "starfish",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C35129",
+    "secondary": "#E28F43",
+    "accent": "#FFE6A8"
+  },
+  "habitat": ["rocky_reef"],
+  "depth_range_m": [0, 60],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["海獭", "海鸥"],
+  "prey": ["贻贝", "藤壶"],
+  "iucn": "NE",
+  "size_cm": [15, 35],
+  "observation_zh": "观察五条腕从中央向外如何收窄，再与刺蛇尾比较。",
+  "features": ["五条粗壮的腕逐渐收尖", "背面有浅色的石灰质小棘", "体色可呈橙色或紫色"],
+  "fun_facts": ["它依靠腕下密布的管足抓住贻贝。", "它捕食贻贝，能为其他岩岸生物留出生长空间。"],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.015,
+    "alert_distance": 0,
+    "flee_speed_mult": 1
+  },
+  "sources": ["Aquarium of the Pacific", "SeaLifeBase"]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "coryphaena_equiselis",
+  "name_zh": "小鲯鳅",
+  "name_en": "Pompano dolphinfish",
+  "name_latin": "Coryphaena equiselis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Carangiformes",
+    "family": "Coryphaenidae",
+    "genus": "Coryphaena",
+    "species": "equiselis"
+  },
+  "base_mesh": "coryphaena_equiselis",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "dolphinfish",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#69776F",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    400
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50,
+    50
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察小鲯鳅的背鳍从头后一直延伸到尾部，再对照体表的点斑。",
+  "features": [
+    "背鳍从头后一直延伸到尾部",
+    "模型配色为蓝色、灰绿色、黄色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "鲯鳅常在外海漂浮物附近追逐小鱼。",
+    "FishBase 收录的小鲯鳅最大全长为 1.457 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.89,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7"
+}

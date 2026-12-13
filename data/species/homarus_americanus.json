@@ -1,0 +1,77 @@
+{
+  "id": "homarus_americanus",
+  "name_zh": "美洲螯龙虾",
+  "name_en": "American lobster",
+  "name_latin": "Homarus americanus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Nephropidae",
+    "genus": "Homarus",
+    "species": "americanus"
+  },
+  "base_mesh": "homarus_americanus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "clawed",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#FF8726"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    480
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25,
+    25
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察美洲螯龙虾的第一对步足末端有大螯，再对照体表的斑驳纹。",
+  "features": [
+    "第一对步足末端有大螯",
+    "模型配色为棕色、灰绿色、橙色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "螯虾用前螯夹持食物，靠腹部下方的附肢划水。",
+    "SeaLifeBase 收录的美洲螯龙虾最大全长为 1.14 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=26021&lang=English"
+}

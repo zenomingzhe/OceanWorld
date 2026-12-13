@@ -1,0 +1,76 @@
+{
+  "id": "galeocerdo_cuvier",
+  "name_zh": "鼬鲨",
+  "name_en": "Tiger shark",
+  "name_latin": "Galeocerdo cuvier",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes",
+    "family": "Galeocerdonidae",
+    "genus": "Galeocerdo",
+    "species": "cuvier"
+  },
+  "base_mesh": "galeocerdo_cuvier",
+  "body_plan": "shark",
+  "atlas_profile": "tigershark",
+  "atlas_pattern": "v15",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    800
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    500,
+    500
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察鼬鲨的吻短而宽，再对照体表的横带。",
+  "features": [
+    "吻短而宽，体侧有暗纹",
+    "模型配色为灰绿色、黑色、白色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "鼬鲨体侧的深色条纹往往在幼年时更明显。",
+    "FishBase 收录的鼬鲨最大全长为 7.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/886"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "bathytoshia_lata",
+  "edition": "shelf-1000",
+  "name_zh": "棘尾魟",
+  "name_en": "Brown stingray",
+  "name_latin": "Bathytoshia lata",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Dasyatidae",
+    "genus": "Bathytoshia",
+    "species": "lata",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes"
+  },
+  "base_mesh": "bathytoshia_lata",
+  "body_plan": "ray",
+  "atlas_profile": "ray",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#986949",
+    "secondary": "#5E6B63",
+    "accent": "#6A7971"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    1,
+    800
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    182.0,
+    182.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看棘尾魟的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "胸鳍连成扁平体盘，尾部细长",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "魟的眼和喷水孔位于背面，口和鳃裂在腹面。",
+    "FishBase 收录的棘尾魟最大体盘宽为 260 厘米。",
+    "棘尾魟的记录水深为 1 至 800 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.63,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/27065"
+}

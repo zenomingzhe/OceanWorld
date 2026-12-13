@@ -1,0 +1,82 @@
+{
+  "id": "chaetodon_auripes",
+  "edition": "shelf-1000",
+  "name_zh": "叉纹蝴蝶鱼",
+  "name_en": "Oriental butterflyfish",
+  "name_latin": "Chaetodon auripes",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Chaetodontidae",
+    "genus": "Chaetodon",
+    "species": "auripes",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "chaetodon_auripes",
+  "body_plan": "fish_disc",
+  "atlas_profile": "butter",
+  "atlas_pattern": "mottled",
+  "morphology": {
+    "body_depth": 64.5
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#E5E3D4",
+    "secondary": "#F9D63C",
+    "accent": "#161E2D"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.0,
+    14.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看叉纹蝴蝶鱼的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "身体高而扁，口小而突出",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "蝴蝶鱼的小口适合在礁石表面和缝隙间取食。",
+    "FishBase 收录的叉纹蝴蝶鱼最大全长为 20 厘米。",
+    "叉纹蝴蝶鱼的记录水深为 1 至 30 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6648"
+}

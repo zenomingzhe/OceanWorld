@@ -1,0 +1,57 @@
+{
+  "id": "flounder",
+  "name_zh": "褐牙鲆",
+  "name_en": "Olive flounder",
+  "name_latin": "Paralichthys olivaceus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Pleuronectiformes",
+    "family": "Paralichthyidae",
+    "genus": "Paralichthys",
+    "species": "olivaceus"
+  },
+  "base_mesh": "flounder",
+  "body_plan": "fish_lateral_compressed",
+  "variant": {
+    "scale": [0.85, 1.3],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#9B7B4F",
+    "secondary": "#EDE7DA",
+    "accent": "#5A4A2E"
+  },
+  "habitat": ["sandy_flat"],
+  "depth_range_m": [10, 200],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["whitetip_reef_shark", "grouper"],
+  "prey": ["小型鱼类", "虾类"],
+  "iucn": "NE",
+  "size_cm": [40, 100],
+  "observation_zh": "从海床上方向下看，找出扁平身体同一侧的两只眼。",
+  "features": [
+    "俗称比目鱼；身体扁平，两眼都位于头部左侧",
+    "有眼一侧体色灰褐，可随底质改变深浅",
+    "无眼一侧体色白色，没有色素",
+    "背鳍和臀鳍几乎沿整个身体边缘延伸"
+  ],
+  "fun_facts": [
+    "褐牙鲆刚孵化时两眼分列头部两侧，发育过程中右眼逐渐移到左侧。",
+    "它平躺在沙泥底上，用体色和沙子伪装自己，伏击经过的小鱼和虾。"
+  ],
+  "behavior": {
+    "school_radius": 1.0,
+    "max_speed": 1.0,
+    "alert_distance": 2.5,
+    "flee_speed_mult": 2.6
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

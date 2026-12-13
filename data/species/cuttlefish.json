@@ -1,0 +1,58 @@
+{
+  "id": "cuttlefish",
+  "name_zh": "金乌贼",
+  "name_en": "Golden cuttlefish",
+  "name_latin": "Sepia esculenta",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Sepiida",
+    "family": "Sepiidae",
+    "genus": "Sepia",
+    "species": "esculenta"
+  },
+  "base_mesh": "cuttlefish",
+  "body_plan": "squid_cuttlefish",
+  "variant": {
+    "scale": [0.9, 1.15],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "fan",
+    "body_ratio": 1.15,
+    "fin_scale": 1.2
+  },
+  "colors": {
+    "primary": "#C79A5C",
+    "secondary": "#7A4B2A",
+    "accent": "#EADFC6"
+  },
+  "habitat": ["sandy_flat", "seagrass_meadow", "rocky_reef"],
+  "depth_range_m": [10, 150],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["bottlenose_dolphin", "bluefin_tuna"],
+  "prey": ["mantis_shrimp", "goby"],
+  "iucn": "DD",
+  "size_cm": [15, 25],
+  "observation_zh": "从侧面看外套膜边缘，观察波纹怎样沿着鳍移动。",
+  "features": [
+    "身体卵圆形，外套膜两侧有连续的鳍",
+    "体内有石灰质内壳（海螵蛸）",
+    "皮肤色素细胞可瞬间变色，与环境融为一体",
+    "受惊时喷墨，并借漏斗喷水迅速后退"
+  ],
+  "fun_facts": [
+    "海螵蛸内部由许多气室组成，金乌贼通过调节其中的气体与液体比例来控制浮力。",
+    "金乌贼与多数头足类一样，繁殖后亲体很快死亡。",
+    "金乌贼的卵是黑色葡萄串状，雌体把卵产在礁石或海藻上，产卵后不久便死亡。"
+  ],
+  "behavior": {
+    "school_radius": 1.2,
+    "max_speed": 0.6,
+    "alert_distance": 2.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

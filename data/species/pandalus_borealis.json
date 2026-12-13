@@ -1,0 +1,77 @@
+{
+  "id": "pandalus_borealis",
+  "name_zh": "北方长额虾",
+  "name_en": "Northern shrimp",
+  "name_latin": "Pandalus borealis",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Pandalidae",
+    "genus": "Pandalus",
+    "species": "borealis"
+  },
+  "base_mesh": "pandalus_borealis",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F393AF",
+    "secondary": "#D84630",
+    "accent": "#FF8726"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    9,
+    1450
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    8.9,
+    8.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察北方长额虾的身体分节，再对照体表的渐变。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型配色为粉色、红色、橙色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "SeaLifeBase 收录的北方长额虾最大全长为 12 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=25892&lang=English"
+}

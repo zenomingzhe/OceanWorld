@@ -1,0 +1,82 @@
+{
+  "id": "hologymnosus_doliatus",
+  "edition": "shelf-1000",
+  "name_zh": "清尾全裸鹦鲷",
+  "name_en": "Pastel ringwrasse",
+  "name_latin": "Hologymnosus doliatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Labridae",
+    "genus": "Hologymnosus",
+    "species": "doliatus",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "hologymnosus_doliatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "tips",
+  "morphology": {
+    "body_depth": 22.0
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D4452F",
+    "secondary": "#1E5DB5",
+    "accent": "#E3BF36"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    35
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    38.0,
+    38.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看清尾全裸鹦鲷的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的清尾全裸鹦鲷最大全长为 50 厘米。",
+    "清尾全裸鹦鲷的记录水深为 1 至 35 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.63,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5638"
+}

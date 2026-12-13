@@ -1,0 +1,76 @@
+{
+  "id": "seriola_lalandi",
+  "name_zh": "黄尾鰤",
+  "name_en": "Yellowtail amberjack",
+  "name_latin": "Seriola lalandi",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Carangiformes",
+    "family": "Carangidae",
+    "genus": "Seriola",
+    "species": "lalandi"
+  },
+  "base_mesh": "seriola_lalandi",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "h1",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#B7C5CA",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    3,
+    825
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    80,
+    80
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黄尾鰤的身体侧扁，再对照体表的纵纹。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型配色为蓝灰色、银灰色、黄色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的黄尾鰤最大全长为 2.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/382"
+}

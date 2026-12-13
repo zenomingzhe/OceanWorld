@@ -1,0 +1,76 @@
+{
+  "id": "caranx_melampygus",
+  "name_zh": "蓝鳍鲹",
+  "name_en": "Bluefin trevally",
+  "name_latin": "Caranx melampygus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Carangiformes",
+    "family": "Carangidae",
+    "genus": "Caranx",
+    "species": "melampygus"
+  },
+  "base_mesh": "caranx_melampygus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#B7C5CA",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    190
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    60,
+    60
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蓝鳍鲹的身体侧扁，再对照体表的点斑。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型配色为蓝灰色、银灰色、蓝色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的蓝鳍鲹最大叉长为 1.17 米。叉长量到尾鳍分叉处。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.98,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1906"
+}

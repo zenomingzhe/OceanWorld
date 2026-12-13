@@ -1,0 +1,76 @@
+{
+  "id": "penaeus_monodon",
+  "name_zh": "斑节对虾",
+  "name_en": "Giant tiger prawn",
+  "name_latin": "Penaeus monodon",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Penaeidae",
+    "genus": "Penaeus",
+    "species": "monodon"
+  },
+  "base_mesh": "penaeus_monodon",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "v6",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    150
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    24.9,
+    24.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察斑节对虾的身体分节，再对照体表的横带。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型配色为棕色、黑色、白色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "SeaLifeBase 收录的斑节对虾最大全长为 33.6 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=25353&lang=English"
+}

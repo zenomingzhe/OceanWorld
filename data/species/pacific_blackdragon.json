@@ -1,0 +1,76 @@
+{
+  "id": "pacific_blackdragon",
+  "name_zh": "太平洋黑龙鱼",
+  "name_en": "Pacific blackdragon",
+  "name_latin": "Idiacanthus antrostomus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Stomiiformes",
+    "family": "Stomiidae",
+    "genus": "Idiacanthus",
+    "species": "antrostomus"
+  },
+  "base_mesh": "pacific_blackdragon",
+  "body_plan": "fish_eel",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#16203B",
+    "secondary": "#301B35",
+    "accent": "#67DDFF"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    100,
+    1000
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "小鱼",
+    "虾等甲壳类"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    61,
+    61
+  ],
+  "size_basis": "model",
+  "observation_zh": "沿着体侧发光点找到头部，观察雌鱼下颌伸出的长须。",
+  "features": [
+    "模型展示成年雌鱼，身体细长，牙齿突出",
+    "下颌前端伸出一根长须，腹侧有成排发光器"
+  ],
+  "fun_facts": [
+    "雌鱼最长约 61 厘米，雄鱼最长约 8 厘米。",
+    "雄鱼没有雌鱼那样的牙齿和颏须，也没有胃。"
+  ],
+  "behavior": {
+    "school_radius": 1.5,
+    "max_speed": 0.58,
+    "alert_distance": 2.1,
+    "flee_speed_mult": 1.18
+  },
+  "sources": [
+    "Monterey Bay Aquarium"
+  ],
+  "source_url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/pacific-blackdragon"
+}

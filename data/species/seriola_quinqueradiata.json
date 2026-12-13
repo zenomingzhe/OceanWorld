@@ -1,0 +1,76 @@
+{
+  "id": "seriola_quinqueradiata",
+  "name_zh": "日本鰤",
+  "name_en": "Japanese amberjack",
+  "name_latin": "Seriola quinqueradiata",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Carangiformes",
+    "family": "Carangidae",
+    "genus": "Seriola",
+    "species": "quinqueradiata"
+  },
+  "base_mesh": "seriola_quinqueradiata",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "h1",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#B7C5CA",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    111,
+    111
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察日本鰤的身体侧扁，再对照体表的纵纹。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型配色为灰绿色、银灰色、黄色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的日本鰤最大全长为 1.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.44,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/381"
+}

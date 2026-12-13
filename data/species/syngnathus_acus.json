@@ -1,0 +1,76 @@
+{
+  "id": "syngnathus_acus",
+  "name_zh": "针海龙",
+  "name_en": "Greater pipefish",
+  "name_latin": "Syngnathus acus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Syngnathiformes",
+    "family": "Syngnathidae",
+    "genus": "Syngnathus",
+    "species": "acus"
+  },
+  "base_mesh": "syngnathus_acus",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "pipe",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#AC8B75"
+  },
+  "habitat": [
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    110
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    37,
+    37
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察针海龙的吻部呈管状，再对照体表的斑驳纹。",
+  "features": [
+    "吻部呈管状，身躯细长",
+    "模型配色为棕色、灰绿色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "海龙以细长的管状吻吸取小型猎物。",
+    "FishBase 收录的针海龙最大全长为 50 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1770"
+}

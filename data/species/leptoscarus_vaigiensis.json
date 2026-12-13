@@ -1,0 +1,81 @@
+{
+  "id": "leptoscarus_vaigiensis",
+  "edition": "shelf-1000",
+  "name_zh": "纤鹦嘴鱼",
+  "name_en": "Marbled parrotfish",
+  "name_latin": "Leptoscarus vaigiensis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Scaridae",
+    "genus": "Leptoscarus",
+    "species": "vaigiensis",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "leptoscarus_vaigiensis",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "parrot",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 30.0
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#24C9B0",
+    "secondary": "#1F62BE",
+    "accent": "#F9D83D"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    15
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    24.6,
+    24.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看纤鹦嘴鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "吻端钝圆，尾柄结实",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼的齿板适于刮取附着在礁石表面的食物。",
+    "FishBase 收录的纤鹦嘴鱼最大全长为 35.2 厘米。",
+    "纤鹦嘴鱼的记录水深为 1 至 15 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.53,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4360"
+}

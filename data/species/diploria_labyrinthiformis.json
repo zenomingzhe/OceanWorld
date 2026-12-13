@@ -1,0 +1,76 @@
+{
+  "id": "diploria_labyrinthiformis",
+  "name_zh": "迷宫脑珊瑚",
+  "name_en": "Grooved brain coral",
+  "name_latin": "Diploria labyrinthiformis",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleractinia",
+    "family": "Faviidae",
+    "genus": "Diploria",
+    "species": "labyrinthiformis"
+  },
+  "base_mesh": "diploria_labyrinthiformis",
+  "body_plan": "coral_brain",
+  "atlas_profile": "brain",
+  "atlas_pattern": "maze",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#916446",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    45
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    85,
+    85
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察迷宫脑珊瑚的隆起的表面有弯曲沟回，再对照体表的曲线纹。",
+  "features": [
+    "隆起的表面有弯曲沟回",
+    "模型配色为灰绿色、棕色、黄色，留意曲线纹的分布"
+  ],
+  "fun_facts": [
+    "脑珊瑚的沟回由珊瑚虫分泌的碳酸钙骨骼构成。",
+    "迷宫脑珊瑚的学名是 Diploria labyrinthiformis，属名是 Diploria，隶属 Faviidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=46692&lang=English"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "chromodoris_willani",
+  "name_zh": "威氏多彩海蛞蝓",
+  "name_en": "Willan's Chromodoris",
+  "name_latin": "Chromodoris willani",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Nudibranchia",
+    "family": "Chromodorididae",
+    "genus": "Chromodoris",
+    "species": "willani"
+  },
+  "base_mesh": "chromodoris_willani",
+  "body_plan": "sea_slug",
+  "atlas_profile": "slug",
+  "atlas_pattern": "h3",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#F6F4E4",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "sponge_garden",
+    "rocky_reef",
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    1.9,
+    1.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察威氏多彩海蛞蝓的身体柔软，再对照体表的纵纹。",
+  "features": [
+    "身体柔软，头部有一对嗅角",
+    "模型配色为蓝色、白色、黑色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "裸鳃类的嗅角能够感受水中的化学信号。",
+    "SeaLifeBase 收录的威氏多彩海蛞蝓最大全长为 2.5 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=87229&lang=English"
+}

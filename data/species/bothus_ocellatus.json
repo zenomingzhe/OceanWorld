@@ -1,0 +1,79 @@
+{
+  "id": "bothus_ocellatus",
+  "edition": "shelf-1000",
+  "name_zh": "睛斑鲆",
+  "name_en": "Eyed flounder",
+  "name_latin": "Bothus ocellatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Bothidae",
+    "genus": "Bothus",
+    "species": "ocellatus",
+    "class": "Teleostei",
+    "order": "Pleuronectiformes"
+  },
+  "base_mesh": "bothus_ocellatus",
+  "body_plan": "fish_disc",
+  "atlas_profile": "flat",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#616E66",
+    "secondary": "#22C0A9",
+    "accent": "#6D7C74"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    1,
+    110
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    12.0,
+    12.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看睛斑鲆的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "身躯沿海床方向扁平",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲽形目鱼类发育时，一侧的眼睛会逐渐移到另一侧。",
+    "FishBase 收录的睛斑鲆最大全长为 18 厘米。",
+    "睛斑鲆的记录水深为 1 至 110 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4207"
+}

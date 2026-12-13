@@ -1,0 +1,76 @@
+{
+  "id": "phacellophora_camtschatica",
+  "name_zh": "煎蛋水母",
+  "name_en": "Fried egg jellyfish",
+  "name_latin": "Phacellophora camtschatica",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Ulmaridae",
+    "genus": "Phacellophora",
+    "species": "camtschatica"
+  },
+  "base_mesh": "phacellophora_camtschatica",
+  "body_plan": "jellyfish",
+  "atlas_profile": "jelly",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#FBD43C",
+    "accent": "#FFFDF8"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    50,
+    330
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    44.4,
+    44.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "从侧面观察煎蛋水母的伞缘，再比较伞部和下方附属物的长度。",
+  "features": [
+    "伞状身体下垂着柔软的附属物",
+    "伞部以白色为主，注意伞缘的透明度"
+  ],
+  "fun_facts": [
+    "水母通过收缩伞部推动身体，也随海流漂移。",
+    "SeaLifeBase 收录的煎蛋水母最大伞径为 60 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=44411&lang=English"
+}

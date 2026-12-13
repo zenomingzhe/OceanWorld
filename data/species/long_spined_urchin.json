@@ -1,0 +1,59 @@
+{
+  "id": "long_spined_urchin",
+  "name_zh": "刺冠海胆",
+  "name_en": "Black long-spined urchin",
+  "name_latin": "Diadema setosum",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Diadematoida",
+    "family": "Diadematidae",
+    "genus": "Diadema",
+    "species": "setosum"
+  },
+  "base_mesh": "sea_urchin",
+  "variant": {
+    "scale": [0.9, 1.2],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "pointed",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#1A1A21",
+    "secondary": "#EFE9DD",
+    "accent": "#E2732B"
+  },
+  "habitat": ["coral_reef", "rocky_reef", "seagrass_meadow"],
+  "depth_range_m": [0, 70],
+  "activity": "nocturnal",
+  "diet": "herbivore",
+  "social": "colony",
+  "predators": ["鳞鲀", "pufferfish", "猪齿鱼"],
+  "prey": ["藻类", "碎屑"],
+  "iucn": "NE",
+  "size_cm": [38, 38],
+  "size_basis": "model",
+  "observation_zh": "比较棘长和中央圆壳的直径。模型尺寸包含长棘，观察海胆附近有没有邦盖天竺鲷。",
+  "features": [
+    "通体长满黑色或深紫色的细长棘刺，最长可达 30 厘米",
+    "体壳上有 5 个醒目的白色或蓝色斑点",
+    "肛门锥周围有一圈明亮的橙色环",
+    "部分长棘带有黑白相间的环纹",
+    "白天藏在礁石缝中，夜间出来啃食藻类"
+  ],
+  "fun_facts": [
+    "刺冠海胆的棘刺中空易断，断片留在伤口里会引起剧痛和感染。",
+    "海胆的生殖腺被称为海胆黄，是价格不菲的海产品，在不少地区被大量捕捞。",
+    "刺冠海胆的体壳直径可达约 10 厘米，棘刺向外伸出后，整个轮廓会大得多。"
+  ],
+  "behavior": {
+    "school_radius": 3.0,
+    "max_speed": 0.02,
+    "alert_distance": 0.6,
+    "flee_speed_mult": 1.3
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "valenciennea_helsdingenii",
+  "edition": "shelf-1000",
+  "name_zh": "双带凡塘鳢",
+  "name_en": "Twostripe goby",
+  "name_latin": "Valenciennea helsdingenii",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Gobiidae",
+    "genus": "Valenciennea",
+    "species": "helsdingenii",
+    "class": "Teleostei",
+    "order": "Gobiiformes"
+  },
+  "base_mesh": "valenciennea_helsdingenii",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "goby",
+  "atlas_pattern": "mottled",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D9D7C9",
+    "secondary": "#F88324",
+    "accent": "#25CDB4"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    45
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    18.0,
+    18.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看双带凡塘鳢的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "身形较小，腹部靠近底质",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "注意鱼与底质之间的间距，近底生活的鱼常在短游后停留。",
+    "FishBase 收录的双带凡塘鳢最大全长为 25 厘米。",
+    "双带凡塘鳢的记录水深为 1 至 45 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7224"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "sphyrna_tiburo",
+  "name_zh": "窄头双髻鲨",
+  "name_en": "Bonnethead",
+  "name_latin": "Sphyrna tiburo",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes",
+    "family": "Sphyrnidae",
+    "genus": "Sphyrna",
+    "species": "tiburo"
+  },
+  "base_mesh": "sphyrna_tiburo",
+  "body_plan": "hammerhead",
+  "atlas_profile": "hammer",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    10,
+    80
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    80,
+    80
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察窄头双髻鲨的头部向两侧伸展，再对照身体两侧的颜色。",
+  "features": [
+    "头部向两侧伸展，双眼分开",
+    "模型以棕色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "双髻鲨头部的感觉器官可以感知猎物产生的微弱电场。",
+    "FishBase 收录的窄头双髻鲨最大全长为 1.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/915"
+}

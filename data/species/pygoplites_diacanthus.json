@@ -1,0 +1,76 @@
+{
+  "id": "pygoplites_diacanthus",
+  "name_zh": "锦纹棘蝶鱼",
+  "name_en": "Regal angelfish",
+  "name_latin": "Pygoplites diacanthus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Pomacanthidae",
+    "genus": "Pygoplites",
+    "species": "diacanthus"
+  },
+  "base_mesh": "pygoplites_diacanthus",
+  "body_plan": "fish_disc",
+  "atlas_profile": "angel",
+  "atlas_pattern": "v8",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FBD43C",
+    "secondary": "#F6F4E4",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    110
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    18.5,
+    18.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察锦纹棘蝶鱼的体侧宽大，再对照体表的横带。",
+  "features": [
+    "体侧宽大，背鳍和臀鳍向后延伸",
+    "模型配色为黄色、白色、蓝色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "棘蝶鱼的鳃盖附近有棘，可以据此与蝴蝶鱼区分。",
+    "FishBase 收录的锦纹棘蝶鱼最大标准体长为 25 厘米。标准体长量到尾鳍基部。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.61,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6572"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "diadema_antillarum",
+  "name_zh": "大西洋长棘海胆",
+  "name_en": "Long-spined sea urchin",
+  "name_latin": "Diadema antillarum",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Diadematoida",
+    "family": "Diadematidae",
+    "genus": "Diadema",
+    "species": "antillarum"
+  },
+  "base_mesh": "diadema_antillarum",
+  "body_plan": "sea_urchin",
+  "atlas_profile": "urchin",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#8050BD",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    400
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    31,
+    31
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察大西洋长棘海胆的圆拱的壳外长有许多棘，再对照体表的渐变。",
+  "features": [
+    "圆拱的壳外长有许多棘",
+    "模型配色为黑色、紫色、蓝色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "海胆能用口器刮取食物，管足从棘之间伸出。",
+    "大西洋长棘海胆的学名是 Diadema antillarum，属名是 Diadema，隶属 Diadematidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=49970&lang=English"
+}

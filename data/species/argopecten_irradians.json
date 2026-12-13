@@ -1,0 +1,77 @@
+{
+  "id": "argopecten_irradians",
+  "name_zh": "海湾扇贝",
+  "name_en": "Atlantic Bay scallop",
+  "name_latin": "Argopecten irradians",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Pectinida",
+    "family": "Pectinidae",
+    "genus": "Argopecten",
+    "species": "irradians"
+  },
+  "base_mesh": "argopecten_irradians",
+  "body_plan": "brachiopod",
+  "atlas_profile": "scallop",
+  "atlas_pattern": "v15",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#8050BD",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "seagrass_meadow",
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.5,
+    5.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察海湾扇贝的扇形贝壳上具有辐射肋，再对照体表的横带。",
+  "features": [
+    "扇形贝壳上具有辐射肋",
+    "模型配色为棕色、紫色、白色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "扇贝能通过快速开合贝壳短距离游动。",
+    "SeaLifeBase 收录的海湾扇贝最大壳长为 7.5 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=47432&lang=English"
+}

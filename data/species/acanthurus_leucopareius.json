@@ -1,0 +1,80 @@
+{
+  "id": "acanthurus_leucopareius",
+  "edition": "shelf-1000",
+  "name_zh": "白斑刺尾鲷",
+  "name_en": "Whitebar surgeonfish",
+  "name_latin": "Acanthurus leucopareius",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "leucopareius",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "acanthurus_leucopareius",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#151D2B",
+    "secondary": "#CEC9BC",
+    "accent": "#F9AC61"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    85
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    17.5,
+    17.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看白斑刺尾鲷的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的白斑刺尾鲷最大全长为 25 厘米。",
+    "白斑刺尾鲷的记录水深为 1 至 85 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.48,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4737"
+}

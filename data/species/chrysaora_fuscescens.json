@@ -1,0 +1,76 @@
+{
+  "id": "chrysaora_fuscescens",
+  "name_zh": "太平洋海刺水母",
+  "name_en": "Brown jellyfish",
+  "name_latin": "Chrysaora fuscescens",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Pelagiidae",
+    "genus": "Chrysaora",
+    "species": "fuscescens"
+  },
+  "base_mesh": "chrysaora_fuscescens",
+  "body_plan": "jellyfish",
+  "atlas_profile": "jelly",
+  "atlas_pattern": "v12",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FF8726",
+    "secondary": "#FBD43C",
+    "accent": "#D84630"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22.2,
+    22.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "从侧面观察太平洋海刺水母的伞缘，再比较伞部和下方附属物的长度。",
+  "features": [
+    "伞状身体下垂着柔软的附属物",
+    "伞部以橙色为主，注意伞缘的透明度"
+  ],
+  "fun_facts": [
+    "水母通过收缩伞部推动身体，也随海流漂移。",
+    "SeaLifeBase 收录的太平洋海刺水母最大伞径为 30 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=89057&lang=English"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "echidna_polyzona",
+  "edition": "shelf-1000",
+  "name_zh": "多环蝮鯙",
+  "name_en": "Barred moray",
+  "name_latin": "Echidna polyzona",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Muraenidae",
+    "genus": "Echidna",
+    "species": "polyzona",
+    "class": "Teleostei",
+    "order": "Anguilliformes"
+  },
+  "base_mesh": "echidna_polyzona",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "eyelets",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#192233",
+    "accent": "#E9C537"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50.6,
+    50.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看多环蝮鯙的轮廓，再沿着身体寻找环斑。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型以环斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的多环蝮鯙最大全长为 72.3 厘米。",
+    "多环蝮鯙的记录水深为 0 至 20 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.71,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5389"
+}

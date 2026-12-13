@@ -1,0 +1,76 @@
+{
+  "id": "epinephelus_tukula",
+  "name_zh": "土斑石斑鱼",
+  "name_en": "Potato grouper",
+  "name_latin": "Epinephelus tukula",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "tukula"
+  },
+  "base_mesh": "epinephelus_tukula",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "blotch",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#916446",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    10,
+    400
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    148,
+    148
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察土斑石斑鱼的口裂宽大，再对照体表的块斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型配色为灰绿色、棕色、黑色，留意块斑的分布"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的土斑石斑鱼最大全长为 2 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.77,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5525"
+}

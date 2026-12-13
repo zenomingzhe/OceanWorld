@@ -1,0 +1,80 @@
+{
+  "id": "ostrea_lurida",
+  "edition": "shelf-1000",
+  "name_zh": "希腊牡蛎",
+  "name_en": "Yaquina oyster",
+  "name_latin": "Ostrea lurida",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Ostreidae",
+    "genus": "Ostrea",
+    "species": "lurida",
+    "class": "Bivalvia",
+    "order": "Ostreida"
+  },
+  "base_mesh": "ostrea_lurida",
+  "body_plan": "brachiopod",
+  "atlas_profile": "oyster",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#161D2C",
+    "secondary": "#6D7C74",
+    "accent": "#F9F9F0"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    71
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    6.3,
+    6.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看希腊牡蛎的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "两片贝壳包围柔软的身体",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "牡蛎将一侧贝壳固定在基底上，水流会把细小食物送到鳃部。",
+    "SeaLifeBase 收录的希腊牡蛎最大壳长为 9 厘米。",
+    "希腊牡蛎的记录水深为 0 至 71 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/48101"
+}

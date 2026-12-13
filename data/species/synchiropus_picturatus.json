@@ -1,0 +1,76 @@
+{
+  "id": "synchiropus_picturatus",
+  "name_zh": "圆斑青蛙鱼",
+  "name_en": "Picturesque dragonet",
+  "name_latin": "Synchiropus picturatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Callionymiformes",
+    "family": "Callionymidae",
+    "genus": "Synchiropus",
+    "species": "picturatus"
+  },
+  "base_mesh": "synchiropus_picturatus",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "goby",
+  "atlas_pattern": "eyelets",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#FF8726",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.2,
+    5.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察圆斑青蛙鱼的身形较小，再对照体表的环斑。",
+  "features": [
+    "身形较小，腹部靠近底质",
+    "模型配色为灰绿色、橙色、蓝色，留意环斑的分布"
+  ],
+  "fun_facts": [
+    "注意鱼与底质之间的间距，近底生活的鱼常在短游后停留。",
+    "FishBase 收录的圆斑青蛙鱼最大全长为 7 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12740"
+}

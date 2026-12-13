@@ -1,0 +1,75 @@
+{
+  "id": "spiny_star",
+  "name_zh": "棘垫海星",
+  "name_en": "Spiny star",
+  "name_latin": "Hippasteria phrygiana",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "family": "Goniasteridae",
+    "genus": "Hippasteria",
+    "species": "phrygiana"
+  },
+  "base_mesh": "spiny_star",
+  "body_plan": "starfish",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#e76d45",
+    "secondary": "#8f3028",
+    "accent": "#f8de9e"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    20,
+    1300
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "海葵和珊瑚"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    32,
+    32
+  ],
+  "size_basis": "model",
+  "observation_zh": "看粗短的腕如何与中央盘连在一起，再与赭色海星比较。",
+  "features": [
+    "五条粗短的腕围着宽厚的中央盘",
+    "背面有一粒粒突起"
+  ],
+  "fun_facts": [
+    "棘垫海星可取食海葵和珊瑚，海星不只会吃贝类。",
+    "辨认海星可以先数腕，再比较中央盘宽度和表面的棘。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.04,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/spiny-star/"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "magnificent_anemone",
+  "name_zh": "壮丽海葵",
+  "name_en": "Magnificent sea anemone",
+  "name_latin": "Radianthus magnifica",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Actiniaria",
+    "family": "Stichodactylidae",
+    "genus": "Radianthus",
+    "species": "magnifica"
+  },
+  "base_mesh": "magnificent_anemone",
+  "body_plan": "sea_anemone",
+  "variant": {
+    "scale": [0.86, 1.14],
+    "hue_shift": [-0.03, 0.03],
+    "tail_type": "fan",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {"primary": "#AB426A", "secondary": "#988151", "accent": "#F7ED9A"},
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [1, 50],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": ["小型甲壳类", "浮游动物", "小鱼"],
+  "iucn": "NE",
+  "size_cm": [30, 50],
+  "observation_zh": "观察触手和固定的基部，等眼斑双锯鱼游回口盘上方。",
+  "features": [
+    "宽阔的口盘上密布细长触手，触手顶端常比基部浅",
+    "体柱有紫红色等多种颜色，口盘边缘可以卷曲",
+    "常用足盘附着在水流通畅、光照充足的突出礁面"
+  ],
+  "fun_facts": [
+    "眼斑双锯鱼会在壮丽海葵的触手间避险，鱼排出的含氮物质也能为海葵提供养分。",
+    "海葵用触手捕捉小动物，体内的共生藻也能通过光合作用提供部分营养。",
+    "旧资料中常见的 Heteractis magnifica 也是这种海葵的学名。"
+  ],
+  "behavior": {"school_radius": 0.0, "max_speed": 0.0, "alert_distance": 0.5, "flee_speed_mult": 1.0},
+  "sources": ["WoRMS", "Animal Diversity Web", "ICAR-CMFRI"]
+}

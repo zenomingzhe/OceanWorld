@@ -1,0 +1,76 @@
+{
+  "id": "calappa_hepatica",
+  "name_zh": "肝斑馒头蟹",
+  "name_en": "Reef box crab",
+  "name_latin": "Calappa hepatica",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Calappidae",
+    "genus": "Calappa",
+    "species": "hepatica"
+  },
+  "base_mesh": "calappa_hepatica",
+  "body_plan": "crab",
+  "atlas_profile": "spongecrab",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    1,
+    150
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11.8,
+    11.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察肝斑馒头蟹的甲壳圆拱，再对照体表的斑驳纹。",
+  "features": [
+    "甲壳圆拱，双螯宽大",
+    "模型配色为棕色、灰绿色、白色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "馒头蟹能把前螯收在脸前，遇到干扰时藏入沙中。",
+    "SeaLifeBase 收录的肝斑馒头蟹最大甲宽为 8 厘米。伸展的步足会让外观看起来更宽。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=21137&lang=English"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "nematopalaemon_hastatus",
+  "edition": "shelf-1000",
+  "name_zh": "河口线足虾",
+  "name_en": "Estuarine prawn",
+  "name_latin": "Nematopalaemon hastatus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "family": "Palaemonidae",
+    "genus": "Nematopalaemon",
+    "species": "hastatus",
+    "class": "Malacostraca",
+    "order": "Decapoda"
+  },
+  "base_mesh": "nematopalaemon_hastatus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B8734F",
+    "secondary": "#D5BE9E",
+    "accent": "#6B3540"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    3,
+    740
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.2,
+    5.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看河口线足虾的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "SeaLifeBase 收录的河口线足虾最大全长为 7.5 厘米。",
+    "河口线足虾的记录水深为 3 至 740 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/24566"
+}

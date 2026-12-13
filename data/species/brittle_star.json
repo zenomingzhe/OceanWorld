@@ -1,0 +1,57 @@
+{
+  "id": "brittle_star",
+  "name_zh": "刺蛇尾",
+  "name_en": "Common brittle star",
+  "name_latin": "Ophiothrix fragilis",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Ophiuroidea",
+    "order": "Amphilepidida",
+    "family": "Ophiotrichidae",
+    "genus": "Ophiothrix",
+    "species": "fragilis"
+  },
+  "base_mesh": "brittle_star",
+  "variant": {
+    "scale": [0.9, 1.2],
+    "hue_shift": [-0.10, 0.10],
+    "tail_type": "pointed",
+    "body_ratio": 1.2,
+    "fin_scale": 1.2
+  },
+  "colors": {
+    "primary": "#A8543F",
+    "secondary": "#E3C9A5",
+    "accent": "#6E4A6B"
+  },
+  "habitat": ["rocky_reef", "sandy_flat"],
+  "depth_range_m": [0, 1244],
+  "activity": "nocturnal",
+  "diet": "omnivore",
+  "social": "colony",
+  "predators": ["蟹类", "海星", "鱼类"],
+  "prey": ["碎屑", "浮游生物", "有机碎屑"],
+  "iucn": "NE",
+  "size_cm": [10, 20],
+  "observation_zh": "比较中央小圆盘和五条长腕，放大看腕两侧的细棘。",
+  "features": [
+    "中央体盘小，5 条细长多棘的腕呈放射状伸展",
+    "腕上布满细小棘刺和刚毛，颜色多变",
+    "体色常见红褐、橙黄或紫色，腕上常有浅色横带",
+    "靠腕的快速摆动在海底爬行"
+  ],
+  "fun_facts": [
+    "蛇尾是棘皮动物中移动最快的类群，靠腕足划动在海底快速爬行。",
+    "受到攻击时它们会主动断掉腕足逃命，之后再慢慢再生。",
+    "刺蛇尾常成百上千只聚在一起，在海底形成密集的蛇尾床。"
+  ],
+  "behavior": {
+    "school_radius": 2.0,
+    "max_speed": 0.05,
+    "alert_distance": 0.5,
+    "flee_speed_mult": 1.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

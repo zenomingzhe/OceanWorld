@@ -1,0 +1,55 @@
+{
+  "id": "moon_jelly",
+  "name_zh": "海月水母",
+  "name_en": "Moon jelly",
+  "name_latin": "Aurelia aurita",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Ulmaridae",
+    "genus": "Aurelia",
+    "species": "aurita"
+  },
+  "base_mesh": "jellyfish",
+  "variant": {
+    "scale": [0.85, 1.2],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 0.9
+  },
+  "colors": {
+    "primary": "#DCE8F0",
+    "secondary": "#A9C6DA",
+    "accent": "#F3F0E6"
+  },
+  "habitat": ["open_ocean", "shallow_lagoon", "estuary"],
+  "depth_range_m": [0, 200],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "school",
+  "predators": ["leatherback_turtle", "ocean_sunfish"],
+  "prey": ["浮游动物"],
+  "iucn": "NE",
+  "size_cm": [25, 40],
+  "observation_zh": "等伞缘收拢再展开一次，看看口腕的摆动是否同步。",
+  "features": [
+    "伞体半透明，直径约 25–40 厘米，伞缘有一圈细短触手",
+    "伞下有四条褶皱状口腕，透过伞体可见四个马蹄形生殖腺",
+    "漂游时伞体一收一放，像一把慢速开合的伞"
+  ],
+  "fun_facts": [
+    "海月水母主要随海流漂移，伞体收缩一次只能前进几厘米，很难逆流游动。",
+    "它的生活史有“水母体”和“螅状体”两个阶段：精卵结合后的幼体沉到海底长成螅状体，螅状体再横裂出许多小水母。"
+  ],
+  "behavior": {
+    "school_radius": 2.5,
+    "max_speed": 0.15,
+    "alert_distance": 0.8,
+    "flee_speed_mult": 1.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

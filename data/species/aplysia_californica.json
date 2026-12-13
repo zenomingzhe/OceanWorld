@@ -1,0 +1,76 @@
+{
+  "id": "aplysia_californica",
+  "name_zh": "加州海兔",
+  "name_en": "California seahare",
+  "name_latin": "Aplysia californica",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Aplysiida",
+    "family": "Aplysiidae",
+    "genus": "Aplysia",
+    "species": "californica"
+  },
+  "base_mesh": "aplysia_californica",
+  "body_plan": "sea_slug",
+  "atlas_profile": "hare",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#F393AF",
+    "accent": "#D84630"
+  },
+  "habitat": [
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    22
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    51.8,
+    51.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察加州海兔的头部突起如耳，再对照体表的斑驳纹。",
+  "features": [
+    "头部突起如耳，身体两侧有侧足",
+    "模型配色为棕色、粉色、红色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "海兔的耳状结构能感知化学信号，常在藻类附近觅食。",
+    "SeaLifeBase 收录的加州海兔最大全长为 70 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=8433&lang=English"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "humpback_whale",
+  "name_zh": "座头鲸",
+  "name_en": "Humpback whale",
+  "name_latin": "Megaptera novaeangliae",
+  "group": "mammalia",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Mammalia", "order": "Cetartiodactyla", "family": "Balaenopteridae", "genus": "Megaptera", "species": "novaeangliae"},
+  "base_mesh": "humpback_whale",
+  "body_plan": "whale",
+  "variant": {"scale": [0.95, 1.08], "hue_shift": [-0.02, 0.02], "tail_type": "fan", "body_ratio": 1.1, "fin_scale": 1.35},
+  "colors": {"primary": "#2C3338", "secondary": "#E9E9E4", "accent": "#8FA6B2"},
+  "habitat": ["open_ocean", "polar"],
+  "depth_range_m": [0, 300],
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "pair_or_small_group",
+  "predators": ["orca"],
+  "prey": ["antarctic_krill", "atlantic_herring"],
+  "iucn": "LC",
+  "size_cm": [1200, 1600],
+  "observation_zh": "从上方比较胸鳍和躯干的长度，再从侧面看尾叶起伏。",
+  "features": [
+    "胸鳍极长且呈白色，长度可达体长的三分之一",
+    "头部和下颌布满瘤状结节，背鳍小而位置靠后",
+    "喉部至腹部有宽阔的喉腹褶",
+    "尾鳍宽大，下表面斑纹图案独特，可用于个体识别"
+  ],
+  "fun_facts": [
+    "雄性在繁殖季会唱出持续数十分钟的复杂歌曲，并逐年改变曲调。",
+    "会喷出气泡形成气泡网，把鲱鱼和磷虾赶成密集鱼群后一口吞下。",
+    "每年在极地摄食场与热带繁殖场之间迁徙数千公里。"
+  ],
+  "behavior": {"school_radius": 15.0, "max_speed": 4.5, "alert_distance": 40.0, "flee_speed_mult": 2.0},
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

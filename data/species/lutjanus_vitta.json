@@ -1,0 +1,76 @@
+{
+  "id": "lutjanus_vitta",
+  "name_zh": "黑带笛鲷",
+  "name_en": "Brownstripe red snapper",
+  "name_latin": "Lutjanus vitta",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Lutjanidae",
+    "genus": "Lutjanus",
+    "species": "vitta"
+  },
+  "base_mesh": "lutjanus_vitta",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "snap",
+  "atlas_pattern": "h1",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B7C5CA",
+    "secondary": "#192132",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    10,
+    72
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35,
+    35
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黑带笛鲷的头部略尖，再对照体表的纵纹。",
+  "features": [
+    "头部略尖，尾柄有力",
+    "模型配色为银灰色、黑色、黄色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "笛鲷常利用礁体作掩护，也会离开礁区觅食。",
+    "FishBase 收录的黑带笛鲷最大全长为 40 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.76,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/184"
+}

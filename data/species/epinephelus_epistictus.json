@@ -1,0 +1,81 @@
+{
+  "id": "epinephelus_epistictus",
+  "edition": "shelf-1000",
+  "name_zh": "小纹石斑鱼",
+  "name_en": "Dotted grouper",
+  "name_latin": "Epinephelus epistictus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "epistictus",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "epinephelus_epistictus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 31.8
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#6D7C73",
+    "secondary": "#926546",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    90,
+    800
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    70.0,
+    70.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看小纹石斑鱼的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的小纹石斑鱼最大全长为 80 厘米。",
+    "小纹石斑鱼的记录水深为 90 至 800 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.85,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7341"
+}

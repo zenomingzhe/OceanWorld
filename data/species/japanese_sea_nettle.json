@@ -1,0 +1,75 @@
+{
+  "id": "japanese_sea_nettle",
+  "name_zh": "日本海刺水母",
+  "name_en": "Japanese sea nettle",
+  "name_latin": "Chrysaora pacifica",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Pelagiidae",
+    "genus": "Chrysaora",
+    "species": "pacifica"
+  },
+  "base_mesh": "japanese_sea_nettle",
+  "body_plan": "jellyfish",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84926",
+    "secondary": "#F7CB7A",
+    "accent": "#FE7628"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "小型浮游动物",
+    "其他水母"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    75,
+    120
+  ],
+  "observation_zh": "俯视伞面上的放射状红纹，再看伞下口腕和细触手的差别。",
+  "features": [
+    "金黄至红褐色的圆伞上有放射状条纹",
+    "伞缘垂下八簇细长触手，中央有褶皱状口腕"
+  ],
+  "fun_facts": [
+    "常见于日本周边海域。成体通过收缩伞体推进，也随水流漂移。",
+    "触手和口腕形态不同，前者能捕捉猎物，后者把食物送向口部。"
+  ],
+  "behavior": {
+    "school_radius": 1.9,
+    "max_speed": 0.18,
+    "alert_distance": 0.5,
+    "flee_speed_mult": 1
+  },
+  "sources": [
+    "Aquarium of the Pacific"
+  ],
+  "source_url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/japanese_sea_nettle"
+}

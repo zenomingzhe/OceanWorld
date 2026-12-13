@@ -1,0 +1,82 @@
+{
+  "id": "anisotremus_virginicus",
+  "edition": "shelf-1000",
+  "name_zh": "枝异孔石鲈",
+  "name_en": "Porkfish",
+  "name_latin": "Anisotremus virginicus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Haemulidae",
+    "genus": "Anisotremus",
+    "species": "virginicus",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "anisotremus_virginicus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "sweet",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#976849",
+    "secondary": "#F7F5E5",
+    "accent": "#F9F9EB"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    2,
+    70
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25.0,
+    25.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看枝异孔石鲈的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "口唇厚实，背部隆起",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "胡椒鲷常在白天靠近礁体休息，天色渐暗后外出觅食。",
+    "FishBase 收录的枝异孔石鲈最大全长为 40.6 厘米。",
+    "枝异孔石鲈的记录水深为 2 至 70 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1124"
+}

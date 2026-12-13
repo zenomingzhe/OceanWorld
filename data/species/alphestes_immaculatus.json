@@ -1,0 +1,82 @@
+{
+  "id": "alphestes_immaculatus",
+  "edition": "shelf-1000",
+  "name_zh": "无斑鸳鸳鮨",
+  "name_en": "Pacific mutton hamlet",
+  "name_latin": "Alphestes immaculatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Epinephelidae",
+    "genus": "Alphestes",
+    "species": "immaculatus",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "alphestes_immaculatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 39.2
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#82593E",
+    "secondary": "#1F61BD",
+    "accent": "#226CD2"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    18.0,
+    18.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看无斑鸳鸳鮨的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的无斑鸳鸳鮨最大全长为 30 厘米。",
+    "无斑鸳鸳鮨的记录水深为 1 至 50 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.49,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/8727"
+}

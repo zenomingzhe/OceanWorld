@@ -1,0 +1,77 @@
+{
+  "id": "abudefduf_vaigiensis",
+  "name_zh": "条纹豆娘鱼",
+  "name_en": "Indo-Pacific sergeant",
+  "name_latin": "Abudefduf vaigiensis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc",
+    "family": "Pomacentridae",
+    "genus": "Abudefduf",
+    "species": "vaigiensis"
+  },
+  "base_mesh": "abudefduf_vaigiensis",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "v5",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#545966",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    15
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.8,
+    14.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察条纹豆娘鱼的体形小巧，再对照体表的横带。",
+  "features": [
+    "身体侧扁，体侧有五条深色横带",
+    "模型配色为白色、黑色、黄色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的条纹豆娘鱼最大全长为 20 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07",
+    "台湾鱼类资料库"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6630"
+}

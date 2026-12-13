@@ -1,0 +1,80 @@
+{
+  "id": "octopus_tehuelchus",
+  "edition": "shelf-1000",
+  "name_zh": "德华蛸",
+  "name_en": "Tehuelche octopus",
+  "name_latin": "Octopus tehuelchus",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Octopodidae",
+    "genus": "Octopus",
+    "species": "tehuelchus",
+    "class": "Cephalopoda",
+    "order": "Octopoda"
+  },
+  "base_mesh": "octopus_tehuelchus",
+  "body_plan": "octopus",
+  "atlas_profile": "octopus",
+  "atlas_pattern": "mottled",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C97D57",
+    "secondary": "#F3D9B4",
+    "accent": "#64313C"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    90
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    21.0,
+    21.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看德华蛸的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "八条腕围绕口部展开",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "章鱼的腕上有吸盘，能探查缝隙并抓取食物。",
+    "SeaLifeBase 收录的德华蛸最大全长为 30 厘米。",
+    "德华蛸的记录水深为 0 至 90 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.51,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/57287"
+}

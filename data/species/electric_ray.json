@@ -1,0 +1,35 @@
+{
+  "id": "electric_ray",
+  "name_zh": "云纹电鳐",
+  "name_en": "Marbled electric ray",
+  "name_latin": "Torpedo marmorata",
+  "group": "chondrichthyes",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Elasmobranchii", "order": "Torpediniformes", "family": "Torpedinidae", "genus": "Torpedo", "species": "marmorata"},
+  "base_mesh": "electric_ray",
+  "body_plan": "ray",
+  "variant": {"scale": [0.9, 1.15], "hue_shift": [-0.05, 0.05], "tail_type": "pointed", "body_ratio": 1.15, "fin_scale": 1.1},
+  "colors": {"primary": "#6E4F3A", "secondary": "#C2A277", "accent": "#33241A"},
+  "habitat": ["seagrass_meadow", "rocky_reef", "sandy_flat"],
+  "depth_range_m": [2, 370],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["大型鲨类"],
+  "prey": ["小型鱼类", "甲壳类", "多毛类"],
+  "iucn": "VU",
+  "size_cm": [40, 80],
+  "observation_zh": "俯视近圆形体盘，比较它与美洲南方魟的尾巴长短。",
+  "features": [
+    "体盘近圆形，皮肤光滑，体背棕褐色并布满深色云状斑纹",
+    "头侧与胸鳍之间有一对发达的发电器官",
+    "尾部粗短，具两片小背鳍和宽大的尾鳍",
+    "眼小，喷水孔位于眼后"
+  ],
+  "fun_facts": [
+    "能放出高达约 200 伏的电流，用来击晕小鱼或防御捕食者。",
+    "白天常把身体埋进沙里，只露出眼睛和喷水孔，夜间出来捕食。",
+    "胚胎在母体内就开始发育发电器官，幼鱼出生前已能放电。"
+  ],
+  "behavior": {"school_radius": 2.0, "max_speed": 1.0, "alert_distance": 3.0, "flee_speed_mult": 1.5},
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

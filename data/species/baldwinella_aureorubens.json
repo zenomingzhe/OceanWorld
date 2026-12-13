@@ -1,0 +1,79 @@
+{
+  "id": "baldwinella_aureorubens",
+  "edition": "shelf-1000",
+  "name_zh": "金色银花鮨",
+  "name_en": "Streamer bass",
+  "name_latin": "Baldwinella aureorubens",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Anthiadidae",
+    "genus": "Baldwinella",
+    "species": "aureorubens",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "baldwinella_aureorubens",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "school",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#7B4DB6",
+    "secondary": "#BF9034",
+    "accent": "#DDBA34"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    120,
+    610
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25.0,
+    25.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看金色银花鮨的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "尾鳍分叉，身体小而侧扁",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "花鮨常在礁坡上方的水流中截取浮游动物。",
+    "FishBase 收录的金色银花鮨最大全长为 30 厘米。",
+    "金色银花鮨的记录水深为 120 至 610 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/3324"
+}

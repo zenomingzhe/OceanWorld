@@ -1,0 +1,79 @@
+{
+  "id": "negaprion_acutidens",
+  "edition": "shelf-1000",
+  "name_zh": "昆士兰柠檬鲨",
+  "name_en": "Sicklefin lemon shark",
+  "name_latin": "Negaprion acutidens",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Carcharhinidae",
+    "genus": "Negaprion",
+    "species": "acutidens",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes"
+  },
+  "base_mesh": "negaprion_acutidens",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2E4A5D",
+    "secondary": "#DCE6E3",
+    "accent": "#94ABBF"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    92
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    266.0,
+    266.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看昆士兰柠檬鲨的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的昆士兰柠檬鲨最大全长为 380 厘米。",
+    "昆士兰柠檬鲨的记录水深为 0 至 92 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.1,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/896"
+}

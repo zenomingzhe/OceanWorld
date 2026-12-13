@@ -1,0 +1,77 @@
+{
+  "id": "perna_viridis",
+  "name_zh": "翡翠贻贝",
+  "name_en": "Asian brown mussel",
+  "name_latin": "Perna viridis",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Mytilida",
+    "family": "Mytilidae",
+    "genus": "Perna",
+    "species": "viridis"
+  },
+  "base_mesh": "perna_viridis",
+  "body_plan": "brachiopod",
+  "atlas_profile": "mussel",
+  "atlas_pattern": "rim",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#25CDB4",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    8,
+    8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察翡翠贻贝的贝壳狭长，再对照体表的镶边。",
+  "features": [
+    "贝壳狭长，前端较窄",
+    "模型配色为灰绿色、青绿色、白色，留意镶边的分布"
+  ],
+  "fun_facts": [
+    "贻贝分泌足丝黏附在坚硬表面，用鳃滤取食物。",
+    "SeaLifeBase 收录的翡翠贻贝最大壳长为 16.5 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83835&lang=English"
+}

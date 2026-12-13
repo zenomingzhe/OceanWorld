@@ -1,0 +1,80 @@
+{
+  "id": "canthigaster_rostrata",
+  "edition": "shelf-1000",
+  "name_zh": "尖吻扁背鲀",
+  "name_en": "Caribbean sharpnose-puffer",
+  "name_latin": "Canthigaster rostrata",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Tetraodontidae",
+    "genus": "Canthigaster",
+    "species": "rostrata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "canthigaster_rostrata",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "puffer",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#80583E",
+    "secondary": "#F2F0E1",
+    "accent": "#69786F"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    8.4,
+    8.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看尖吻扁背鲀的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "吻部钝圆，身体浑厚",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲀鱼遇险时能吞入水使身体膨胀。",
+    "FishBase 收录的尖吻扁背鲀最大全长为 12 厘米。",
+    "尖吻扁背鲀的记录水深为 1 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.42,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4291"
+}

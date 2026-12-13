@@ -1,0 +1,76 @@
+{
+  "id": "nemateleotris_magnifica",
+  "name_zh": "火焰虾虎鱼",
+  "name_en": "Fire goby",
+  "name_latin": "Nemateleotris magnifica",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Gobiiformes",
+    "family": "Microdesmidae",
+    "genus": "Nemateleotris",
+    "species": "magnifica"
+  },
+  "base_mesh": "nemateleotris_magnifica",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "goby",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#D84630",
+    "accent": "#FF8726"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    70
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    6.7,
+    6.7
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察火焰虾虎鱼的身形较小，再对照体表的渐变。",
+  "features": [
+    "身形较小，腹部靠近底质",
+    "模型配色为白色、红色、橙色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "注意鱼与底质之间的间距，近底生活的鱼常在短游后停留。",
+    "FishBase 收录的火焰虾虎鱼最大全长为 9 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6629"
+}

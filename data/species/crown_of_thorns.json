@@ -1,0 +1,57 @@
+{
+  "id": "crown_of_thorns",
+  "name_zh": "棘冠海星",
+  "name_en": "Crown-of-thorns starfish",
+  "name_latin": "Acanthaster planci",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "family": "Acanthasteridae",
+    "genus": "Acanthaster",
+    "species": "planci"
+  },
+  "base_mesh": "starfish",
+  "variant": {
+    "scale": [1.1, 1.4],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "pointed",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#7B3B34",
+    "secondary": "#B0705A",
+    "accent": "#5C4A7D"
+  },
+  "habitat": ["coral_reef"],
+  "depth_range_m": [0, 65],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["大法螺", "鳞鲀", "pufferfish"],
+  "prey": ["硬珊瑚", "软珊瑚"],
+  "iucn": "NE",
+  "size_cm": [25, 40],
+  "observation_zh": "从上方数一圈腕，再与五条腕的赭色海星比较。",
+  "features": [
+    "腕的数量多，通常有 12–19 条，明显多于常见的五腕海星",
+    "全身覆盖带毒的尖刺，被刺伤会红肿疼痛",
+    "体色多变，从红褐色、灰绿色到蓝紫色都有",
+    "以珊瑚为食，取食后留下白色的珊瑚骨骼"
+  ],
+  "fun_facts": [
+    "棘冠海星会把胃翻出体外覆盖在珊瑚上，消化珊瑚虫后只留下白色骨壳。",
+    "暴发时大量棘冠海星能在短时间内啃光大片珊瑚礁，是珊瑚礁面临的主要威胁之一。",
+    "它们昼伏夜出，白天藏在珊瑚缝隙中，夜间出来啃食珊瑚。"
+  ],
+  "behavior": {
+    "school_radius": 3.0,
+    "max_speed": 0.02,
+    "alert_distance": 1.0,
+    "flee_speed_mult": 1.2
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

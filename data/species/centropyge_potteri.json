@@ -1,0 +1,76 @@
+{
+  "id": "centropyge_potteri",
+  "name_zh": "波氏刺尻鱼",
+  "name_en": "Russet angelfish",
+  "name_latin": "Centropyge potteri",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Pomacanthidae",
+    "genus": "Centropyge",
+    "species": "potteri"
+  },
+  "base_mesh": "centropyge_potteri",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "dwarf",
+  "atlas_pattern": "h10",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FF8726",
+    "secondary": "#2167C8",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    5,
+    138
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    9.2,
+    9.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察波氏刺尻鱼的小型高身鱼，再对照体表的纵纹。",
+  "features": [
+    "小型高身鱼，背鳍连续",
+    "模型配色为橙色、蓝色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "小型神仙鱼常在礁石缝隙附近寻找食物和庇护。",
+    "FishBase 收录的波氏刺尻鱼最大全长为 12.5 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.52,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7812"
+}

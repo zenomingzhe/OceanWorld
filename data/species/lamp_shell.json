@@ -1,0 +1,57 @@
+{
+  "id": "lamp_shell",
+  "name_zh": "海豆芽",
+  "name_en": "Lamp shell",
+  "name_latin": "Lingula anatina",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Brachiopoda",
+    "class": "Lingulata",
+    "order": "Lingulida",
+    "family": "Lingulidae",
+    "genus": "Lingula",
+    "species": "anatina"
+  },
+  "base_mesh": "brachiopod",
+  "variant": {
+    "scale": [0.7, 0.9],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "pointed",
+    "body_ratio": 1.25,
+    "fin_scale": 0.7
+  },
+  "colors": {
+    "primary": "#7A7440",
+    "secondary": "#C2B583",
+    "accent": "#403C26"
+  },
+  "habitat": ["sandy_flat", "estuary", "shallow_lagoon"],
+  "depth_range_m": [0, 20],
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": ["蟹类", "flounder"],
+  "prey": ["浮游生物", "碎屑"],
+  "iucn": "NE",
+  "size_cm": [2, 5],
+  "observation_zh": "从侧面观察两枚壳瓣合拢的边线，再看它在底质上的位置。",
+  "features": [
+    "具两枚舌形壳，绿褐色至黄褐色，表面光滑有光泽",
+    "两壳分背腹而非左右，无铰合齿，靠肌肉开合",
+    "一条肉质壳柄从壳后端伸出，钻入沙泥中固定身体",
+    "涨潮时伸出羽状触手冠滤食，受扰动立即缩回洞中"
+  ],
+  "fun_facts": [
+    "海豆芽是腕足动物而不是双壳软体动物：它的两壳分背腹，蛤蜊的两壳分左右。",
+    "海豆芽属的形态在数亿年间变化很小，常被称为“活化石”。",
+    "它终生栖居在沙泥中的垂直洞穴里，靠壳柄固定、几乎不移动，遇扰动只会缩回洞中。"
+  ],
+  "behavior": {
+    "school_radius": 0.0,
+    "max_speed": 0.0,
+    "alert_distance": 0.3,
+    "flee_speed_mult": 1.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "OBIS"]
+}

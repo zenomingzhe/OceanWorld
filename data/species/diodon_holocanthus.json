@@ -1,0 +1,76 @@
+{
+  "id": "diodon_holocanthus",
+  "name_zh": "长刺鲀",
+  "name_en": "Longspined porcupinefish",
+  "name_latin": "Diodon holocanthus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes",
+    "family": "Diodontidae",
+    "genus": "Diodon",
+    "species": "holocanthus"
+  },
+  "base_mesh": "diodon_holocanthus",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "spiny",
+  "atlas_pattern": "blotch",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#916446",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    2,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15,
+    15
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察长刺鲀的圆钝的身体上分布硬刺，再对照体表的块斑。",
+  "features": [
+    "圆钝的身体上分布硬刺",
+    "模型配色为白色、棕色、黑色，留意块斑的分布"
+  ],
+  "fun_facts": [
+    "刺鲀身体膨胀时，体表的棘会向外竖起。",
+    "FishBase 收录的长刺鲀最大全长为 50 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4659"
+}

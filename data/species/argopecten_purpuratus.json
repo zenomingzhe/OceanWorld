@@ -1,0 +1,76 @@
+{
+  "id": "argopecten_purpuratus",
+  "name_zh": "紫扇贝",
+  "name_en": "Peruvian calico scallop",
+  "name_latin": "Argopecten purpuratus",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Pectinida",
+    "family": "Pectinidae",
+    "genus": "Argopecten",
+    "species": "purpuratus"
+  },
+  "base_mesh": "argopecten_purpuratus",
+  "body_plan": "brachiopod",
+  "atlas_profile": "scallop",
+  "atlas_pattern": "v12",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8050BD",
+    "secondary": "#F6F4E4",
+    "accent": "#F393AF"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    500
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    8.9,
+    8.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察紫扇贝的扇形贝壳上具有辐射肋，再对照体表的横带。",
+  "features": [
+    "扇形贝壳上具有辐射肋",
+    "模型配色为紫色、白色、粉色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "扇贝能通过快速开合贝壳短距离游动。",
+    "SeaLifeBase 收录的紫扇贝最大壳长为 12 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83691&lang=English"
+}

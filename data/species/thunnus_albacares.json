@@ -1,0 +1,76 @@
+{
+  "id": "thunnus_albacares",
+  "name_zh": "黄鳍金枪鱼",
+  "name_en": "Yellowfin tuna",
+  "name_latin": "Thunnus albacares",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Scombriformes",
+    "family": "Scombridae",
+    "genus": "Thunnus",
+    "species": "albacares"
+  },
+  "base_mesh": "thunnus_albacares",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "swift",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#B7C5CA",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    1,
+    1602
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    150,
+    150
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黄鳍金枪鱼的流线形躯干，再对照身体两侧的颜色。",
+  "features": [
+    "流线形躯干，深叉尾鳍",
+    "模型以蓝色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "鲭科鱼的尾柄前方排列着小离鳍，适于持续游泳。",
+    "FishBase 收录的黄鳍金枪鱼最大叉长为 2.39 米。叉长量到尾鳍分叉处。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.79,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/143"
+}

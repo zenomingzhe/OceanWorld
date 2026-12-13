@@ -1,0 +1,76 @@
+{
+  "id": "stenella_coeruleoalba",
+  "name_zh": "条纹海豚",
+  "name_en": "Striped dolphin",
+  "name_latin": "Stenella coeruleoalba",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Delphinidae",
+    "genus": "Stenella",
+    "species": "coeruleoalba"
+  },
+  "base_mesh": "stenella_coeruleoalba",
+  "body_plan": "dolphin",
+  "atlas_profile": "dolphin",
+  "atlas_pattern": "h2",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    192.4,
+    192.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察条纹海豚的额隆明显，再对照体表的纵纹。",
+  "features": [
+    "额隆明显，吻部前伸",
+    "模型配色为蓝灰色、黑色、白色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "海豚通过回声定位探测周围物体，用水平尾叶上下摆动推进。",
+    "SeaLifeBase 收录的条纹海豚最大全长为 2.6 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.17,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69379&lang=English"
+}

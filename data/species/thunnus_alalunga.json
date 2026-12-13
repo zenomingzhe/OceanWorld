@@ -1,0 +1,76 @@
+{
+  "id": "thunnus_alalunga",
+  "name_zh": "长鳍金枪鱼",
+  "name_en": "Albacore",
+  "name_latin": "Thunnus alalunga",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Scombriformes",
+    "family": "Scombridae",
+    "genus": "Thunnus",
+    "species": "alalunga"
+  },
+  "base_mesh": "thunnus_alalunga",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "swift",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#B7C5CA",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    600
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    100,
+    100
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察长鳍金枪鱼的流线形躯干，再对照身体两侧的颜色。",
+  "features": [
+    "流线形躯干，深叉尾鳍",
+    "模型以蓝灰色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "鲭科鱼的尾柄前方排列着小离鳍，适于持续游泳。",
+    "FishBase 收录的长鳍金枪鱼最大叉长为 1.4 米。叉长量到尾鳍分叉处。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.34,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/142"
+}

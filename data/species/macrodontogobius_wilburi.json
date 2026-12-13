@@ -1,0 +1,79 @@
+{
+  "id": "macrodontogobius_wilburi",
+  "edition": "shelf-1000",
+  "name_zh": "威氏壮牙鰕虎鱼",
+  "name_en": "Largetooth goby",
+  "name_latin": "Macrodontogobius wilburi",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Gobiidae",
+    "genus": "Macrodontogobius",
+    "species": "wilburi",
+    "class": "Teleostei",
+    "order": "Gobiiformes"
+  },
+  "base_mesh": "macrodontogobius_wilburi",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "goby",
+  "atlas_pattern": "v5",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#DCBA34",
+    "secondary": "#1C58AC",
+    "accent": "#F4CE3A"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.1,
+    5.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看威氏壮牙鰕虎鱼的轮廓，再沿着身体寻找横带。",
+  "features": [
+    "身形较小，腹部靠近底质",
+    "模型以横带作为辨认线索"
+  ],
+  "fun_facts": [
+    "注意鱼与底质之间的间距，近底生活的鱼常在短游后停留。",
+    "FishBase 收录的威氏壮牙鰕虎鱼最大标准体长为 6.5 厘米。",
+    "威氏壮牙鰕虎鱼的记录水深为 0 至 20 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1246"
+}

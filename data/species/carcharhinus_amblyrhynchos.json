@@ -1,0 +1,76 @@
+{
+  "id": "carcharhinus_amblyrhynchos",
+  "name_zh": "灰礁鲨",
+  "name_en": "Blacktail reef shark",
+  "name_latin": "Carcharhinus amblyrhynchos",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes",
+    "family": "Carcharhinidae",
+    "genus": "Carcharhinus",
+    "species": "amblyrhynchos"
+  },
+  "base_mesh": "carcharhinus_amblyrhynchos",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "rim",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#B7C5CA",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    1000
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    188.7,
+    188.7
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察灰礁鲨的尾鳍上下叶不对称，再对照体表的镶边。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型配色为灰绿色、银灰色、黑色，留意镶边的分布"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的灰礁鲨最大全长为 2.55 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.14,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/861"
+}

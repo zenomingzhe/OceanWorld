@@ -1,0 +1,76 @@
+{
+  "id": "sepioteuthis_sepioidea",
+  "name_zh": "加勒比礁鱿",
+  "name_en": "Caribbean reef squid",
+  "name_latin": "Sepioteuthis sepioidea",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Myopsida",
+    "family": "Loliginidae",
+    "genus": "Sepioteuthis",
+    "species": "sepioidea"
+  },
+  "base_mesh": "sepioteuthis_sepioidea",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "squid",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#25CDB4",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25.2,
+    25.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察加勒比礁鱿的外套膜细长，再对照体表的点斑。",
+  "features": [
+    "外套膜细长，末端有成对的鳍",
+    "模型配色为蓝色、青绿色、黄色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "鱿鱼有八条腕和两条捕食用的触腕。",
+    "SeaLifeBase 收录的加勒比礁鱿最大外套膜长为 20 厘米。这个长度不含腕和触腕。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.67,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=57414&lang=English"
+}

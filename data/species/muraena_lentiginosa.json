@@ -1,0 +1,79 @@
+{
+  "id": "muraena_lentiginosa",
+  "edition": "shelf-1000",
+  "name_zh": "雀斑海鳝",
+  "name_en": "Jewel moray",
+  "name_latin": "Muraena lentiginosa",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Muraenidae",
+    "genus": "Muraena",
+    "species": "lentiginosa",
+    "class": "Teleostei",
+    "order": "Anguilliformes"
+  },
+  "base_mesh": "muraena_lentiginosa",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F9F9F1",
+    "secondary": "#171F2F",
+    "accent": "#F0CB39"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    5,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35.0,
+    35.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看雀斑海鳝的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的雀斑海鳝最大全长为 61 厘米。",
+    "雀斑海鳝的记录水深为 5 至 25 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.6,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/8207"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "heniochus_singularius",
+  "edition": "shelf-1000",
+  "name_zh": "单棘立旗鲷",
+  "name_en": "Singular bannerfish",
+  "name_latin": "Heniochus singularius",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Chaetodontidae",
+    "genus": "Heniochus",
+    "species": "singularius",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "heniochus_singularius",
+  "body_plan": "fish_disc",
+  "atlas_profile": "banner",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#E0DECF",
+    "secondary": "#182031",
+    "accent": "#E7C337"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    2,
+    250
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    21.0,
+    21.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看单棘立旗鲷的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "背鳍前部高耸，鳍条拖成飘带",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "背鳍上的长丝是辨认马夫鱼的线索，观察它在转弯时的弧度。",
+    "FishBase 收录的单棘立旗鲷最大全长为 30 厘米。",
+    "单棘立旗鲷的记录水深为 2 至 250 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.51,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5591"
+}

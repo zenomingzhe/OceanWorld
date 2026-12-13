@@ -1,0 +1,48 @@
+{
+  "id": "yellow_tube_sponge",
+  "name_zh": "黄色管海绵",
+  "name_en": "Yellow tube sponge",
+  "name_latin": "Aplysina fistularis",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Porifera",
+    "class": "Demospongiae",
+    "order": "Verongiida",
+    "family": "Aplysinidae",
+    "genus": "Aplysina",
+    "species": "fistularis"
+  },
+  "base_mesh": "yellow_tube_sponge",
+  "body_plan": "coral_brain",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#E6A620",
+    "secondary": "#FFDE6D",
+    "accent": "#F5C641"
+  },
+  "habitat": ["sponge_garden"],
+  "depth_range_m": [3, 40],
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "pair_or_small_group",
+  "predators": ["queen_angelfish", "french_angelfish"],
+  "prey": ["细菌", "悬浮颗粒"],
+  "iucn": "NE",
+  "size_cm": [15, 120],
+  "observation_zh": "从上方数管口，再从侧面看多根长管如何连在一起。",
+  "features": ["金黄色的长管成簇生长", "管壁略有起伏", "每根管子的末端都有圆形开口"],
+  "fun_facts": ["几根高矮不同的管体常在基部相连。", "海绵靠过滤水中的微小颗粒获取食物，管口是水流排出的地方。"],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1
+  },
+  "sources": ["UNCW Sponge Guide", "SeaLifeBase"]
+}

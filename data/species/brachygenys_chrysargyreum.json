@@ -1,0 +1,79 @@
+{
+  "id": "brachygenys_chrysargyreum",
+  "edition": "shelf-1000",
+  "name_zh": "小口短颏鲈",
+  "name_en": "Smallmouth grunt",
+  "name_latin": "Brachygenys chrysargyreum",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Haemulidae",
+    "genus": "Brachygenys",
+    "species": "chrysargyreum",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "brachygenys_chrysargyreum",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "sweet",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#966748",
+    "secondary": "#E4E3D4",
+    "accent": "#ECEADB"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    17.0,
+    17.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看小口短颏鲈的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "口唇厚实，背部隆起",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "胡椒鲷常在白天靠近礁体休息，天色渐暗后外出觅食。",
+    "FishBase 收录的小口短颏鲈最大全长为 23 厘米。",
+    "小口短颏鲈的记录水深为 0 至 25 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.48,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1134"
+}

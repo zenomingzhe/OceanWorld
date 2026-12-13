@@ -1,0 +1,81 @@
+{
+  "id": "turrum_coeruleopinnatum",
+  "edition": "shelf-1000",
+  "name_zh": "广裸若鲹",
+  "name_en": "Coastal trevally",
+  "name_latin": "Turrum coeruleopinnatum",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Carangidae",
+    "genus": "Turrum",
+    "species": "coeruleopinnatum",
+    "class": "Teleostei",
+    "order": "Carangiformes"
+  },
+  "base_mesh": "turrum_coeruleopinnatum",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#36586E",
+    "secondary": "#D8E2DF",
+    "accent": "#94ABBF"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    1,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    30.0,
+    30.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看广裸若鲹的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的广裸若鲹最大全长为 41 厘米。",
+    "广裸若鲹的记录水深为 1 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1924"
+}

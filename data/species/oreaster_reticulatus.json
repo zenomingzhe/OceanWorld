@@ -1,0 +1,76 @@
+{
+  "id": "oreaster_reticulatus",
+  "name_zh": "网纹海星",
+  "name_en": "Cushioned star",
+  "name_latin": "Oreaster reticulatus",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "family": "Oreasteridae",
+    "genus": "Oreaster",
+    "species": "reticulatus"
+  },
+  "base_mesh": "oreaster_reticulatus",
+  "body_plan": "starfish",
+  "atlas_profile": "star",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FF8726",
+    "secondary": "#FBD43C",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    69
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    32,
+    32
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察网纹海星的五条腕从中心向外辐射，再对照体表的网纹。",
+  "features": [
+    "五条腕从中心向外辐射",
+    "模型配色为橙色、黄色、棕色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "海星依靠腹面的管足贴附和移动。",
+    "网纹海星的学名是 Oreaster reticulatus，属名是 Oreaster，隶属 Oreasteridae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=49317&lang=English"
+}

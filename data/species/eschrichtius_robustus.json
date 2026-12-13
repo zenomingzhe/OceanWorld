@@ -1,0 +1,76 @@
+{
+  "id": "eschrichtius_robustus",
+  "name_zh": "灰鲸",
+  "name_en": "Gray whale",
+  "name_latin": "Eschrichtius robustus",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Eschrichtiidae",
+    "genus": "Eschrichtius",
+    "species": "robustus"
+  },
+  "base_mesh": "eschrichtius_robustus",
+  "body_plan": "whale",
+  "atlas_profile": "gray",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#B7C5CA",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    1110,
+    1110
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察灰鲸的背部有低矮的隆起，再对照体表的斑驳纹。",
+  "features": [
+    "背部有低矮的隆起",
+    "模型配色为灰绿色、银灰色、白色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "灰鲸常侧身在海底吸取沉积物，再滤出小型动物。",
+    "SeaLifeBase 收录的灰鲸最大全长为 15 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69002&lang=English"
+}

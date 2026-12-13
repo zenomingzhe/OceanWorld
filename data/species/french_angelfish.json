@@ -1,0 +1,48 @@
+{
+  "id": "french_angelfish",
+  "name_zh": "法国神仙鱼",
+  "name_en": "French angelfish",
+  "name_latin": "Pomacanthus paru",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Acanthuriformes",
+    "family": "Pomacanthidae",
+    "genus": "Pomacanthus",
+    "species": "paru"
+  },
+  "base_mesh": "french_angelfish",
+  "body_plan": "fish_lateral_compressed",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#293246",
+    "secondary": "#677484",
+    "accent": "#F5C849"
+  },
+  "habitat": ["sponge_garden"],
+  "depth_range_m": [3, 80],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": ["大型石斑鱼"],
+  "prey": ["giant_barrel_sponge", "藻类"],
+  "iucn": "LC",
+  "size_cm": [20, 40],
+  "observation_zh": "在侧光下看深色体侧，寻找一排排金色鳞缘。",
+  "features": ["深灰色体侧布满金色鳞缘", "体形近圆，尾鳍末端圆钝", "胸鳍基部带有醒目的黄色"],
+  "fun_facts": ["成鱼经常成对在礁石附近活动，取食海绵等附着生物。", "幼鱼的黄色竖带会随成长被细小的金色斑纹取代。"],
+  "behavior": {
+    "school_radius": 4,
+    "max_speed": 0.78,
+    "alert_distance": 2,
+    "flee_speed_mult": 1.65
+  },
+  "sources": ["Florida Museum", "FishBase"]
+}

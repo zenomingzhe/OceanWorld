@@ -1,0 +1,224 @@
+[
+  {
+    "id": "red_mangrove",
+    "name_zh": "美洲红树",
+    "name_en": "Red mangrove",
+    "name_latin": "Rhizophora mangle",
+    "family": "Rhizophoraceae",
+    "order": "Malpighiales",
+    "form": "root",
+    "height": 4.9,
+    "color": "#397148",
+    "feature": "弓形支柱根从树干伸向泥面",
+    "observation_zh": "从侧面寻找架在水面以上的根。",
+    "fact": "支柱根可以固定植株，密集的根间空隙也给小鱼提供了藏身处。",
+    "habitat": [
+      "tidal_isle"
+    ]
+  },
+  {
+    "id": "black_mangrove",
+    "name_zh": "黑红树",
+    "name_en": "Black mangrove",
+    "name_latin": "Avicennia germinans",
+    "family": "Acanthaceae",
+    "order": "Lamiales",
+    "form": "air",
+    "height": 4.2,
+    "color": "#637945",
+    "feature": "泥面上有许多短小直立的呼吸根",
+    "observation_zh": "沿树冠投影寻找铅笔状的小根。",
+    "fact": "泥滩下氧气有限，露出地面的呼吸根能帮助地下组织交换气体。",
+    "habitat": [
+      "tidal_isle"
+    ]
+  },
+  {
+    "id": "white_mangrove",
+    "name_zh": "白红树",
+    "name_en": "White mangrove",
+    "name_latin": "Laguncularia racemosa",
+    "family": "Combretaceae",
+    "order": "Myrtales",
+    "form": "white",
+    "height": 3.9,
+    "color": "#7d984f",
+    "feature": "圆钝的椭圆叶成对排列",
+    "observation_zh": "比较叶片的形状和树下的根。",
+    "fact": "在叶柄靠近叶片的位置，白红树有一对小腺体。观察野生植株时可用来辅助辨认。",
+    "habitat": [
+      "tidal_isle"
+    ]
+  },
+  {
+    "id": "buttonwood",
+    "name_zh": "银叶钮扣树",
+    "name_en": "Silver buttonwood",
+    "name_latin": "Conocarpus erectus",
+    "family": "Combretaceae",
+    "order": "Myrtales",
+    "form": "button",
+    "height": 3.4,
+    "color": "#9caa8c",
+    "feature": "小叶互生，枝头有钮扣状果序",
+    "observation_zh": "在泥滩向干地过渡的地方找浅色树冠。",
+    "fact": "钮扣树常和红树林相邻生长，名字取自聚集成小球的果实。",
+    "habitat": [
+      "caldera_isle",
+      "tidal_isle",
+      "sunring_atoll"
+    ]
+  },
+  {
+    "id": "seagrape",
+    "name_zh": "海葡萄树",
+    "name_en": "Seagrape",
+    "name_latin": "Coccoloba uvifera",
+    "family": "Polygonaceae",
+    "order": "Caryophyllales",
+    "form": "grape",
+    "height": 3.1,
+    "color": "#507549",
+    "feature": "宽圆的叶片之间有成串的小果实",
+    "observation_zh": "从侧面比较圆叶和果穗的大小。",
+    "fact": "海葡萄树是蓼科木本植物。海里也有俗称海葡萄的藻类，两者亲缘很远。",
+    "habitat": [
+      "sunring_atoll",
+      "tidal_isle",
+      "caldera_isle"
+    ]
+  },
+  {
+    "id": "saw_palmetto",
+    "name_zh": "锯叶棕",
+    "name_en": "Saw palmetto",
+    "name_latin": "Serenoa repens",
+    "family": "Arecaceae",
+    "order": "Arecales",
+    "form": "fan",
+    "height": 1.7,
+    "color": "#728552",
+    "feature": "叶片从一点向外展开成扇形",
+    "observation_zh": "对比扇形叶片和椰子的羽状叶。",
+    "fact": "锯叶棕的叶柄边缘有细小的齿，茎常沿着地面延伸。",
+    "habitat": [
+      "sunring_atoll",
+      "tidal_isle",
+      "caldera_isle"
+    ]
+  },
+  {
+    "id": "spanish_bayonet",
+    "name_zh": "丝兰",
+    "name_en": "Spanish bayonet",
+    "name_latin": "Yucca aloifolia",
+    "family": "Asparagaceae",
+    "order": "Asparagales",
+    "form": "blade",
+    "height": 1.8,
+    "color": "#436743",
+    "feature": "尖长的叶围绕短茎形成莲座",
+    "observation_zh": "找一找花序从哪里伸出。",
+    "fact": "坚韧的叶片和较厚的表皮有助于在排水很快的沙地上减少失水。",
+    "habitat": [
+      "caldera_isle",
+      "tidal_isle",
+      "sunring_atoll"
+    ]
+  },
+  {
+    "id": "coconut_palm",
+    "name_zh": "椰子",
+    "name_en": "Coconut palm",
+    "name_latin": "Cocos nucifera",
+    "family": "Arecaceae",
+    "order": "Arecales",
+    "form": "palm",
+    "height": 8.8,
+    "color": "#45783a",
+    "feature": "环纹树干顶端展开大型羽状叶",
+    "observation_zh": "抬头寻找叶柄基部的椰果。",
+    "fact": "椰果的纤维层包裹着坚硬的内果皮，可以随海水漂浮传播。",
+    "habitat": [
+      "sunring_atoll",
+      "tidal_isle",
+      "caldera_isle"
+    ]
+  },
+  {
+    "id": "sea_purslane",
+    "name_zh": "海马齿",
+    "name_en": "Sea purslane",
+    "name_latin": "Sesuvium portulacastrum",
+    "family": "Aizoaceae",
+    "order": "Caryophyllales",
+    "form": "succulent",
+    "height": 0.27,
+    "color": "#69994c",
+    "feature": "肉质小叶成对生在贴地的茎上",
+    "observation_zh": "在沙地边缘寻找红色匍匐茎。",
+    "fact": "海马齿的肉质叶能储存水分，匍匐茎在节上生根，有利于覆盖海滩沙面。",
+    "habitat": [
+      "sunring_atoll",
+      "tidal_isle",
+      "caldera_isle"
+    ]
+  },
+  {
+    "id": "beach_glory",
+    "name_zh": "厚藤",
+    "name_en": "Railroad vine",
+    "name_latin": "Ipomoea pes-caprae",
+    "family": "Convolvulaceae",
+    "order": "Solanales",
+    "form": "vine",
+    "height": 0.35,
+    "color": "#507938",
+    "feature": "匍匐藤上的粉紫色漏斗花",
+    "observation_zh": "留意叶片顶端像蹄印的缺口。",
+    "fact": "厚藤的长茎沿海滩蔓延，叶片顶端向内凹，种加词有山羊脚的含义。",
+    "habitat": [
+      "sunring_atoll",
+      "tidal_isle",
+      "caldera_isle"
+    ]
+  },
+  {
+    "id": "beach_sunflower",
+    "name_zh": "海滨向日葵",
+    "name_en": "Beach sunflower",
+    "name_latin": "Helianthus debilis",
+    "family": "Asteraceae",
+    "order": "Asterales",
+    "form": "sun",
+    "height": 0.67,
+    "color": "#54743f",
+    "feature": "黄色舌状花围着深色的花心",
+    "observation_zh": "靠近花盘观察花心和外围的差别。",
+    "fact": "看似一朵大花的头状花序实际由很多小花组成，中央的管状花会结出果实。",
+    "habitat": [
+      "caldera_isle",
+      "tidal_isle",
+      "sunring_atoll"
+    ]
+  },
+  {
+    "id": "sea_oats",
+    "name_zh": "海燕麦",
+    "name_en": "Sea oats",
+    "name_latin": "Uniola paniculata",
+    "family": "Poaceae",
+    "order": "Poales",
+    "form": "oats",
+    "height": 1.35,
+    "color": "#a69b55",
+    "feature": "细长叶片上方伸出扁平的金色小穗",
+    "observation_zh": "从沙丘的侧面看小穗的弧线。",
+    "fact": "海燕麦的地下茎能向外扩展，地上部分会拦住随风移动的沙粒。",
+    "habitat": [
+      "sunring_atoll",
+      "tidal_isle",
+      "caldera_isle"
+    ]
+  }
+]

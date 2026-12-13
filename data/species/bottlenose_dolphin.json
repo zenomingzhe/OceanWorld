@@ -1,0 +1,34 @@
+{
+  "id": "bottlenose_dolphin",
+  "name_zh": "宽吻海豚",
+  "name_en": "Common bottlenose dolphin",
+  "name_latin": "Tursiops truncatus",
+  "group": "mammalia",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Mammalia", "order": "Cetartiodactyla", "family": "Delphinidae", "genus": "Tursiops", "species": "truncatus"},
+  "base_mesh": "dolphin",
+  "variant": {"scale": [0.9, 1.12], "hue_shift": [-0.03, 0.03], "tail_type": "fan", "body_ratio": 1.0, "fin_scale": 1.05},
+  "colors": {"primary": "#6F7D85", "secondary": "#DCE1E2", "accent": "#414F57"},
+  "habitat": ["open_ocean", "estuary", "shallow_lagoon"],
+  "depth_range_m": [0, 300],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": ["虎鲨", "orca"],
+  "prey": ["sardine", "atlantic_herring", "squid"],
+  "iucn": "LC",
+  "size_cm": [200, 400],
+  "observation_zh": "从侧面看额头和长吻的交界，留意尾鳍摆动的方向。",
+  "features": [
+    "喙部突出，与额隆之间有明显的界线",
+    "体色背部深灰，体侧渐浅，腹部灰白",
+    "背鳍呈镰刀形，位于体背中部",
+    "体形粗壮，成年体长 2–4 米"
+  ],
+  "fun_facts": [
+    "每只海豚都有独特的签名哨声，相当于自我介绍。",
+    "澳大利亚鲨鱼湾的海豚会把海绵套在吻端，用来在沙底翻找猎物。",
+    "睡眠时两个大脑半球交替休息，可一边闭眼一边游动和呼吸。"
+  ],
+  "behavior": {"school_radius": 15.0, "max_speed": 10.0, "alert_distance": 25.0, "flee_speed_mult": 2.5},
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

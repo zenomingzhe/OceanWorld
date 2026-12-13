@@ -1,0 +1,83 @@
+{
+  "id": "microspathodon_chrysurus",
+  "edition": "shelf-1000",
+  "name_zh": "金色小叶齿鲷",
+  "name_en": "Yellowtail damselfish",
+  "name_latin": "Microspathodon chrysurus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacentridae",
+    "genus": "Microspathodon",
+    "species": "chrysurus",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc"
+  },
+  "base_mesh": "microspathodon_chrysurus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 54.0,
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#BB8E33",
+    "secondary": "#1A2234",
+    "accent": "#F9D83D"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    120
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15.0,
+    15.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看金色小叶齿鲷的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的金色小叶齿鲷最大全长为 21 厘米。",
+    "金色小叶齿鲷的记录水深为 0 至 120 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1122"
+}

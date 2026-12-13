@@ -1,0 +1,76 @@
+{
+  "id": "grampus_griseus",
+  "name_zh": "里氏海豚",
+  "name_en": "Risso's dolphin",
+  "name_latin": "Grampus griseus",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Delphinidae",
+    "genus": "Grampus",
+    "species": "griseus"
+  },
+  "base_mesh": "grampus_griseus",
+  "body_plan": "dolphin",
+  "atlas_profile": "porpoise",
+  "atlas_pattern": "scratches",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#F6F4E4",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    281.2,
+    281.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察里氏海豚的吻短，再对照体表的细线纹。",
+  "features": [
+    "吻短，前额圆钝",
+    "模型配色为灰绿色、白色，留意细线纹的分布"
+  ],
+  "fun_facts": [
+    "齿鲸用肺呼吸，背上的呼吸孔在潜水时关闭。",
+    "SeaLifeBase 收录的里氏海豚最大全长为 3.8 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.97,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69395&lang=English"
+}

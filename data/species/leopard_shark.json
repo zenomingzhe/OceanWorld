@@ -1,0 +1,78 @@
+{
+  "id": "leopard_shark",
+  "name_zh": "豹纹三齿鲨",
+  "name_en": "Leopard shark",
+  "name_latin": "Triakis semifasciata",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Chondrichthyes",
+    "order": "Carcharhiniformes",
+    "family": "Triakidae",
+    "genus": "Triakis",
+    "species": "semifasciata"
+  },
+  "base_mesh": "leopard_shark",
+  "body_plan": "shark",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#A49887",
+    "secondary": "#EDE1C9",
+    "accent": "#43332E"
+  },
+  "habitat": [
+    "kelp_forest",
+    "sandy_flat",
+    "rocky_reef"
+  ],
+  "depth_range_m": [
+    0,
+    156
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [
+    "蟹",
+    "双壳类",
+    "小鱼"
+  ],
+  "iucn": "LC",
+  "size_cm": [
+    120,
+    180
+  ],
+  "observation_zh": "观察背部的鞍斑，比较它与蓝鲨巡游时离海床的高度。",
+  "features": [
+    "灰褐背部有成排的深色鞍斑和圆斑",
+    "吻较短，两枚背鳍的大小差异比蓝鲨小"
+  ],
+  "fun_facts": [
+    "常见于东北太平洋沿岸的沙泥底海湾，也会游进海藻林。",
+    "它能利用涨潮进入浅滩觅食，食物包括蟹和蛤的水管。游戏中潮线固定。"
+  ],
+  "behavior": {
+    "school_radius": 6,
+    "max_speed": 2.4,
+    "alert_distance": 7,
+    "flee_speed_mult": 1.2
+  },
+  "sources": [
+    "Monterey Bay Aquarium"
+  ],
+  "source_url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/leopard-shark"
+}

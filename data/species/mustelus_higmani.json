@@ -1,0 +1,79 @@
+{
+  "id": "mustelus_higmani",
+  "edition": "shelf-1000",
+  "name_zh": "小眼星鲨",
+  "name_en": "Smalleye smooth-hound",
+  "name_latin": "Mustelus higmani",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Triakidae",
+    "genus": "Mustelus",
+    "species": "higmani",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes"
+  },
+  "base_mesh": "mustelus_higmani",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#315064",
+    "secondary": "#D5DFDC",
+    "accent": "#9AB2C7"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    1,
+    900
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    55.0,
+    55.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看小眼星鲨的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的小眼星鲨最大全长为 77.4 厘米。",
+    "小眼星鲨的记录水深为 1 至 900 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.74,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5932"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "brevitrygon_walga",
+  "edition": "shelf-1000",
+  "name_zh": "沃尔窄尾魟",
+  "name_en": "Bengal whipray",
+  "name_latin": "Brevitrygon walga",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Dasyatidae",
+    "genus": "Brevitrygon",
+    "species": "walga",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes"
+  },
+  "base_mesh": "brevitrygon_walga",
+  "body_plan": "ray",
+  "atlas_profile": "ray",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#936547",
+    "secondary": "#5F6C65",
+    "accent": "#68766E"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.2,
+    14.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看沃尔窄尾魟的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "胸鳍连成扁平体盘，尾部细长",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "魟的眼和喷水孔位于背面，口和鳃裂在腹面。",
+    "FishBase 收录的沃尔窄尾魟最大体盘宽为 20.3 厘米。",
+    "沃尔窄尾魟的记录水深为 0 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/15484"
+}

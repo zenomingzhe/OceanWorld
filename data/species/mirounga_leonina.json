@@ -1,0 +1,76 @@
+{
+  "id": "mirounga_leonina",
+  "name_zh": "南象海豹",
+  "name_en": "Southern elephant seal",
+  "name_latin": "Mirounga leonina",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Carnivora",
+    "family": "Phocidae",
+    "genus": "Mirounga",
+    "species": "leonina"
+  },
+  "base_mesh": "mirounga_leonina",
+  "body_plan": "pinniped",
+  "atlas_profile": "seal",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#B7C5CA",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "polar"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    506.9,
+    506.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察南象海豹的四肢呈鳍状，再对照体表的渐变。",
+  "features": [
+    "四肢呈鳍状，躯干呈梭形",
+    "模型配色为棕色、银灰色、灰绿色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "海豹在水下能借助敏感的胡须感知猎物留下的水流。",
+    "SeaLifeBase 收录的南象海豹最大全长为 6.85 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69575&lang=English"
+}

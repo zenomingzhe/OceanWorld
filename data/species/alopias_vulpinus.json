@@ -1,0 +1,76 @@
+{
+  "id": "alopias_vulpinus",
+  "name_zh": "狐鲨",
+  "name_en": "Thresher",
+  "name_latin": "Alopias vulpinus",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Lamniformes",
+    "family": "Alopiidae",
+    "genus": "Alopias",
+    "species": "vulpinus"
+  },
+  "base_mesh": "alopias_vulpinus",
+  "body_plan": "shark",
+  "atlas_profile": "thresher",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#B7C5CA",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    650
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    450,
+    450
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察狐鲨的尾鳍上叶极长，再对照身体两侧的颜色。",
+  "features": [
+    "尾鳍上叶极长",
+    "模型以蓝灰色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "长尾鲨可以甩动延长的尾鳍上叶打击鱼群。",
+    "FishBase 收录的狐鲨最大全长为 5.733 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/2535"
+}

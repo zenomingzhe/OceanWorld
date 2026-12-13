@@ -1,0 +1,82 @@
+{
+  "id": "haemulon_plumierii",
+  "edition": "shelf-1000",
+  "name_zh": "普氏仿石鲈",
+  "name_en": "White grunt",
+  "name_latin": "Haemulon plumierii",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Haemulidae",
+    "genus": "Haemulon",
+    "species": "plumierii",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "haemulon_plumierii",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "sweet",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8B6043",
+    "secondary": "#F1EFE0",
+    "accent": "#DFDDCF"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    3,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    30.0,
+    30.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看普氏仿石鲈的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "口唇厚实，背部隆起",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "胡椒鲷常在白天靠近礁体休息，天色渐暗后外出觅食。",
+    "FishBase 收录的普氏仿石鲈最大全长为 53 厘米。",
+    "普氏仿石鲈的记录水深为 3 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1140"
+}

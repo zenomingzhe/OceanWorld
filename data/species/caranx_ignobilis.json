@@ -1,0 +1,76 @@
+{
+  "id": "caranx_ignobilis",
+  "name_zh": "浪人鲹",
+  "name_en": "Giant trevally",
+  "name_latin": "Caranx ignobilis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Carangiformes",
+    "family": "Carangidae",
+    "genus": "Caranx",
+    "species": "ignobilis"
+  },
+  "base_mesh": "caranx_ignobilis",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#B7C5CA",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    10,
+    188
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    100,
+    100
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察浪人鲹的身体侧扁，再对照身体两侧的颜色。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型以灰绿色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的浪人鲹最大全长为 1.7 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.34,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1895"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "epinephelus_morio",
+  "edition": "shelf-1000",
+  "name_zh": "黑缘石斑鱼",
+  "name_en": "Red grouper",
+  "name_latin": "Epinephelus morio",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "morio",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "epinephelus_morio",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 40.8
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#65726B",
+    "secondary": "#20242E",
+    "accent": "#171F2F"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    5,
+    330
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50.0,
+    50.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黑缘石斑鱼的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的黑缘石斑鱼最大全长为 125 厘米。",
+    "黑缘石斑鱼的记录水深为 5 至 330 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.71,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/17"
+}

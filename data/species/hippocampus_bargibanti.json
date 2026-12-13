@@ -1,0 +1,76 @@
+{
+  "id": "hippocampus_bargibanti",
+  "name_zh": "豆丁海马",
+  "name_en": "Pygmy seahorse",
+  "name_latin": "Hippocampus bargibanti",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Syngnathiformes",
+    "family": "Syngnathidae",
+    "genus": "Hippocampus",
+    "species": "bargibanti"
+  },
+  "base_mesh": "hippocampus_bargibanti",
+  "body_plan": "fish_seahorse",
+  "atlas_profile": "horse",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F393AF",
+    "secondary": "#D84630",
+    "accent": "#F393AF"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    16,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    1.8,
+    1.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "找柳珊瑚上卷起的小尾巴，再分辨哪些红色突起长在海马身上。",
+  "features": [
+    "吻短，头部和躯干布满圆钝的红色疣突",
+    "尾巴缠住柳珊瑚的细枝，能在水流中固定身体"
+  ],
+  "fun_facts": [
+    "豆丁海马常成对附着在柳珊瑚上。体表的疣突与周围的珊瑚虫形状和颜色相近，能帮助它隐蔽。",
+    "豆丁海马的学名是 Hippocampus bargibanti，属名是 Hippocampus，隶属 Syngnathidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07", "Fishes of Australia, Hippocampus bargibanti", "Australian Museum, Pygmy Seahorse"
+  ],
+  "source_url": "https://fishesofaustralia.net.au/Home/species/1540"
+}

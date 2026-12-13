@@ -1,0 +1,76 @@
+{
+  "id": "protoreaster_nodosus",
+  "name_zh": "巧克力海星",
+  "name_en": "Horned sea star",
+  "name_latin": "Protoreaster nodosus",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "family": "Oreasteridae",
+    "genus": "Protoreaster",
+    "species": "nodosus"
+  },
+  "base_mesh": "protoreaster_nodosus",
+  "body_plan": "starfish",
+  "atlas_profile": "star",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FF8726",
+    "secondary": "#916446",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    37
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22.2,
+    22.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察巧克力海星的五条腕从中心向外辐射，再对照体表的点斑。",
+  "features": [
+    "五条腕从中心向外辐射",
+    "模型配色为橙色、棕色、黑色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "海星依靠腹面的管足贴附和移动。",
+    "SeaLifeBase 收录的巧克力海星最大宽度为 30 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=86714&lang=English"
+}

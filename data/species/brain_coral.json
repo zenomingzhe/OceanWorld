@@ -1,0 +1,55 @@
+{
+  "id": "brain_coral",
+  "name_zh": "脑珊瑚",
+  "name_en": "Symmetrical brain coral",
+  "name_latin": "Pseudodiploria strigosa",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleractinia",
+    "family": "Faviidae",
+    "genus": "Pseudodiploria",
+    "species": "strigosa"
+  },
+  "base_mesh": "coral_brain",
+  "variant": {
+    "scale": [0.85, 1.25],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 0.9
+  },
+  "colors": {
+    "primary": "#A98B4F",
+    "secondary": "#D9C89B",
+    "accent": "#5F7F5A"
+  },
+  "habitat": ["coral_reef", "shallow_lagoon"],
+  "depth_range_m": [1, 40],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "colony",
+  "predators": ["crown_of_thorns", "parrotfish", "pufferfish"],
+  "prey": ["浮游动物"],
+  "iucn": "CR",
+  "size_cm": [50, 200],
+  "observation_zh": "俯视穹顶，沿着一条弯曲的沟槽追踪它的走向。",
+  "features": [
+    "群体呈半球形或穹顶状，表面布满像大脑回沟一样弯曲的沟槽",
+    "沟槽由许多珊瑚虫共同分泌的骨骼连成，群体直径可达 2 米",
+    "白天触手缩在沟槽内，夜间伸出透明触手捕食浮游动物"
+  ],
+  "fun_facts": [
+    "脑珊瑚的每条沟槽里都排列着一排珊瑚虫；它们共用一片骨骼，却各有自己的口和触手。",
+    "珊瑚虫体内的虫黄藻白天进行光合作用，为珊瑚提供大部分能量；夜间珊瑚虫才伸出触手捕食，所以它同时靠“光合”和“捕食”两种方式获取营养。"
+  ],
+  "behavior": {
+    "school_radius": 0.5,
+    "max_speed": 0.0,
+    "alert_distance": 0.0,
+    "flee_speed_mult": 1.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

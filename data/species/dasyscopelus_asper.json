@@ -1,0 +1,81 @@
+{
+  "id": "dasyscopelus_asper",
+  "edition": "shelf-1000",
+  "name_zh": "暗色灯笼鱼",
+  "name_en": "Prickly lanternfish",
+  "name_latin": "Dasyscopelus asper",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Myctophidae",
+    "genus": "Dasyscopelus",
+    "species": "asper",
+    "class": "Teleostei",
+    "order": "Myctophiformes"
+  },
+  "base_mesh": "dasyscopelus_asper",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "deep",
+  "atlas_pattern": "glow",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#182D3A",
+    "secondary": "#7F878F",
+    "accent": "#50BDE2"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    244,
+    1948
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.9,
+    5.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看暗色灯笼鱼的轮廓，再沿着身体寻找发光器。",
+  "features": [
+    "体色偏暗，头部和眼睛轮廓突出",
+    "模型以发光器作为辨认线索"
+  ],
+  "fun_facts": [
+    "海水会吸收阳光，深水鱼的感觉器官与浅海鱼常有差异。",
+    "FishBase 收录的暗色灯笼鱼最大全长为 8.5 厘米。",
+    "暗色灯笼鱼的记录水深为 244 至 1948 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4488"
+}

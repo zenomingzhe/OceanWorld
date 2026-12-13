@@ -1,0 +1,77 @@
+{
+  "id": "holothuria_edulis",
+  "name_zh": "粉红海参",
+  "name_en": "Pinkfish",
+  "name_latin": "Holothuria edulis",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Holothuriida",
+    "family": "Holothuriidae",
+    "genus": "Holothuria",
+    "species": "edulis"
+  },
+  "base_mesh": "holothuria_edulis",
+  "body_plan": "sea_cucumber",
+  "atlas_profile": "cuke",
+  "atlas_pattern": "belly",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#F393AF",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat",
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    45
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "detritivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    20,
+    20
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察粉红海参的身体柔软，再对照体表的腹部色带。",
+  "features": [
+    "身体柔软，呈长筒形",
+    "模型配色为黑色、粉色、白色，留意腹部色带的分布"
+  ],
+  "fun_facts": [
+    "许多海参吞食底部沉积物，从中获取有机碎屑。",
+    "SeaLifeBase 收录的粉红海参最大全长为 35 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83486&lang=English"
+}

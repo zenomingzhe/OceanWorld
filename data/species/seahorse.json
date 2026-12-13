@@ -1,0 +1,57 @@
+{
+  "id": "seahorse",
+  "name_zh": "吻海马",
+  "name_en": "Longsnout seahorse",
+  "name_latin": "Hippocampus reidi",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Syngnathiformes",
+    "family": "Syngnathidae",
+    "genus": "Hippocampus",
+    "species": "reidi"
+  },
+  "base_mesh": "fish_seahorse",
+  "variant": {
+    "scale": [0.85, 1.2],
+    "hue_shift": [-0.12, 0.12],
+    "tail_type": "rounded",
+    "body_ratio": 1.4,
+    "fin_scale": 0.7
+  },
+  "colors": {
+    "primary": "#E8A33D",
+    "secondary": "#F5E6C8",
+    "accent": "#8B4513"
+  },
+  "habitat": ["seagrass_meadow", "coral_reef"],
+  "depth_range_m": [0, 55],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper", "lionfish"],
+  "prey": ["桡足类", "糠虾"],
+  "iucn": "NT",
+  "size_cm": [10, 17],
+  "observation_zh": "看卷曲的尾部和直立的躯干，找出快速扇动的背鳍。",
+  "features": [
+    "身体细长并保持直立姿态，尾可卷曲缠绕海草",
+    "吻部长而呈管状，口位于吻端",
+    "体表覆盖骨质环片，没有普通鱼鳞",
+    "体色多变，可为黄色、橙色或褐色"
+  ],
+  "fun_facts": [
+    "吻海马由雄性育儿：雌鱼把卵产入雄鱼腹部的育儿袋，由雄鱼完成孵化。",
+    "海马没有胃，食物很快通过消化道，因此需要频繁进食。",
+    "吻海马用卷曲的尾巴缠住海草或柳珊瑚固定身体，靠快速振动的背鳍缓慢游动。"
+  ],
+  "behavior": {
+    "school_radius": 1.0,
+    "max_speed": 0.15,
+    "alert_distance": 1.5,
+    "flee_speed_mult": 1.2
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

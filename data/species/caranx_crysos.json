@@ -1,0 +1,76 @@
+{
+  "id": "caranx_crysos",
+  "name_zh": "蓝圆鲹",
+  "name_en": "Blue runner",
+  "name_latin": "Caranx crysos",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Carangiformes",
+    "family": "Carangidae",
+    "genus": "Caranx",
+    "species": "crysos"
+  },
+  "base_mesh": "caranx_crysos",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#B7C5CA",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    40,
+    40
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蓝圆鲹的身体侧扁，再对照身体两侧的颜色。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型以蓝色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的蓝圆鲹最大全长为 70 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.8,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1933"
+}

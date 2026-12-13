@@ -1,0 +1,80 @@
+{
+  "id": "naso_thynnoides",
+  "edition": "shelf-1000",
+  "name_zh": "单板盾尾鱼",
+  "name_en": "Oneknife unicornfish",
+  "name_latin": "Naso thynnoides",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Acanthuridae",
+    "genus": "Naso",
+    "species": "thynnoides",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "naso_thynnoides",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "unicorn",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#5E6A63",
+    "secondary": "#936547",
+    "accent": "#1F63C0"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    2,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25.0,
+    25.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看单板盾尾鱼的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "身体侧扁，头部轮廓向前延伸",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "鼻鱼属的额部形态会随种类和生长阶段变化。",
+    "FishBase 收录的单板盾尾鱼最大叉长为 40 厘米。",
+    "单板盾尾鱼的记录水深为 2 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6932"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "spiny_lobster",
+  "name_zh": "锦绣龙虾",
+  "name_en": "Ornate spiny lobster",
+  "name_latin": "Panulirus ornatus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Palinuridae",
+    "genus": "Panulirus",
+    "species": "ornatus"
+  },
+  "base_mesh": "spiny_lobster",
+  "body_plan": "shrimp_lobster",
+  "variant": {
+    "scale": [0.9, 1.2],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "fan",
+    "body_ratio": 1.4,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#4E6B52",
+    "secondary": "#E68A2E",
+    "accent": "#15181C"
+  },
+  "habitat": ["coral_reef", "rocky_reef", "seagrass_meadow"],
+  "depth_range_m": [1, 50],
+  "activity": "nocturnal",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": ["grouper", "common_octopus", "whitetip_reef_shark"],
+  "prey": ["双壳类", "蟹类", "海胆"],
+  "iucn": "LC",
+  "size_cm": [25, 50],
+  "observation_zh": "观察长触角伸向哪里，再把前方的步足和螯蟹比较。",
+  "features": [
+    "没有大型螯足，靠带棘刺的第二触角和背甲尖刺防御",
+    "背甲呈青绿至橄榄褐色，遍布黑褐色斑点与斑纹",
+    "腹部各节有橙黄色与黑色相间的横带",
+    "两条粗长触角可超过体长，尾扇宽大坚硬",
+    "白天躲在礁石缝隙里，常只露出触角"
+  ],
+  "fun_facts": [
+    "锦绣龙虾迁移时会排成长长的单列纵队，成群在海底行进。",
+    "它没有大螯，遇到危险时靠弹动腹部快速后退逃生。",
+    "锦绣龙虾是印度-太平洋重要的商业捕捞物种。"
+  ],
+  "behavior": {
+    "school_radius": 1.5,
+    "max_speed": 0.5,
+    "alert_distance": 4.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

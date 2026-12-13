@@ -1,0 +1,76 @@
+{
+  "id": "hippocampus_hippocampus",
+  "name_zh": "短吻海马",
+  "name_en": "Short snouted seahorse",
+  "name_latin": "Hippocampus hippocampus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Syngnathiformes",
+    "family": "Syngnathidae",
+    "genus": "Hippocampus",
+    "species": "hippocampus"
+  },
+  "base_mesh": "hippocampus_hippocampus",
+  "body_plan": "fish_seahorse",
+  "atlas_profile": "horse",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11.1,
+    11.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察短吻海马的头颈弯曲，再对照体表的斑驳纹。",
+  "features": [
+    "头颈弯曲，尾端卷起",
+    "模型配色为棕色、灰绿色、白色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "海马用尾部缠住支撑物，雄性有育儿袋。",
+    "FishBase 收录的短吻海马最大全长为 15 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1801"
+}

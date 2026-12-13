@@ -1,0 +1,76 @@
+{
+  "id": "pseudocheilinus_hexataenia",
+  "name_zh": "六线拟唇鱼",
+  "name_en": "Sixline wrasse",
+  "name_latin": "Pseudocheilinus hexataenia",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Labridae",
+    "genus": "Pseudocheilinus",
+    "species": "hexataenia"
+  },
+  "base_mesh": "pseudocheilinus_hexataenia",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "h6",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8050BD",
+    "secondary": "#FEA55D",
+    "accent": "#25CDB4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    35
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    7.4,
+    7.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察六线拟唇鱼的长圆形身体，再对照体表的纵纹。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型配色为紫色、橙色、青绿色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的六线拟唇鱼最大全长为 10 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.51,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5617"
+}

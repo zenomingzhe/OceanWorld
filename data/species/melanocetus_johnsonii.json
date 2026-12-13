@@ -1,0 +1,76 @@
+{
+  "id": "melanocetus_johnsonii",
+  "name_zh": "约氏黑角鮟鱇",
+  "name_en": "Humpback anglerfish",
+  "name_latin": "Melanocetus johnsonii",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Lophiiformes",
+    "family": "Melanocetidae",
+    "genus": "Melanocetus",
+    "species": "johnsonii"
+  },
+  "base_mesh": "melanocetus_johnsonii",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "deep",
+  "atlas_pattern": "lure",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#192132",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    100,
+    4500
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    2.1,
+    2.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察约氏黑角鮟鱇的体形短圆，再对照体表的头顶诱饵。",
+  "features": [
+    "体形短圆，雌鱼头顶有诱饵",
+    "模型配色为黑色、灰绿色，留意头顶诱饵的分布"
+  ],
+  "fun_facts": [
+    "雌鱼可以用发光的诱饵吸引猎物靠近大口。",
+    "FishBase 收录的约氏黑角鮟鱇最大全长为 2.9 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/2292"
+}

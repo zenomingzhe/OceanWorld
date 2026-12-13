@@ -1,0 +1,83 @@
+{
+  "id": "abudefduf_abdominalis",
+  "edition": "shelf-1000",
+  "name_zh": "夏威夷豆娘鱼",
+  "name_en": "Green damselfish",
+  "name_latin": "Abudefduf abdominalis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacentridae",
+    "genus": "Abudefduf",
+    "species": "abdominalis",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc"
+  },
+  "base_mesh": "abudefduf_abdominalis",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 55.6,
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B0BEC3",
+    "secondary": "#1A2234",
+    "accent": "#F9DA3D"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    21.0,
+    21.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看夏威夷豆娘鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的夏威夷豆娘鱼最大全长为 30 厘米。",
+    "夏威夷豆娘鱼的记录水深为 1 至 50 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.51,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6652"
+}

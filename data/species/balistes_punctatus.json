@@ -1,0 +1,80 @@
+{
+  "id": "balistes_punctatus",
+  "edition": "shelf-1000",
+  "name_zh": "蓝点鳞鲀",
+  "name_en": "Bluespotted triggerfish",
+  "name_latin": "Balistes punctatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Balistidae",
+    "genus": "Balistes",
+    "species": "punctatus",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "balistes_punctatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#637068",
+    "secondary": "#206089",
+    "accent": "#1D5CB3"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25.0,
+    25.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看蓝点鳞鲀的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的蓝点鳞鲀最大全长为 60 厘米。",
+    "蓝点鳞鲀的记录水深为 0 至 200 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4931"
+}

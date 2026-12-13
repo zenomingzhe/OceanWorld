@@ -1,0 +1,58 @@
+{
+  "id": "mantis_shrimp",
+  "name_zh": "雀尾螳螂虾",
+  "name_en": "Peacock mantis shrimp",
+  "name_latin": "Odontodactylus scyllarus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Stomatopoda",
+    "family": "Odontodactylidae",
+    "genus": "Odontodactylus",
+    "species": "scyllarus"
+  },
+  "base_mesh": "mantis_shrimp",
+  "body_plan": "shrimp_lobster",
+  "variant": {
+    "scale": [0.8, 1.1],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "fan",
+    "body_ratio": 1.2,
+    "fin_scale": 1.2
+  },
+  "colors": {
+    "primary": "#4E9B45",
+    "secondary": "#E06A2A",
+    "accent": "#2E6FB8"
+  },
+  "habitat": ["coral_reef", "sandy_flat", "shallow_lagoon"],
+  "depth_range_m": [0, 100],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["grouper", "common_octopus"],
+  "prey": ["蟹类", "螺类", "双壳类", "虾类"],
+  "iucn": "NE",
+  "size_cm": [15, 18],
+  "observation_zh": "从前面找突出的眼睛，再辨认头部下方折起的附肢。",
+  "features": [
+    "体色鲜艳，具绿色、橙色与蓝色斑纹",
+    "第二颚足特化成锤状捕肢，能弹射击打猎物",
+    "复眼长在可独立转动的眼柄上，视野广阔",
+    "尾扇边缘呈深蓝色，附肢上布满红色刚毛"
+  ],
+  "fun_facts": [
+    "雀尾螳螂虾的锤击速度可达约 23 米/秒，加速度超过 1 万倍重力，是动物界最快的攻击之一。",
+    "锤击瞬间会在水中产生空化气泡，气泡破裂的冲击还能再次击伤猎物。",
+    "它的复眼拥有 12–16 种光感受器，能看到紫外线和偏振光。"
+  ],
+  "behavior": {
+    "school_radius": 1.0,
+    "max_speed": 0.3,
+    "alert_distance": 3.0,
+    "flee_speed_mult": 1.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

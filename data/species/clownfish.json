@@ -1,0 +1,57 @@
+{
+  "id": "clownfish",
+  "name_zh": "眼斑双锯鱼",
+  "name_en": "Ocellaris clownfish",
+  "name_latin": "Amphiprion ocellaris",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Perciformes",
+    "family": "Pomacentridae",
+    "genus": "Amphiprion",
+    "species": "ocellaris"
+  },
+  "base_mesh": "fish_lateral_compressed",
+  "variant": {
+    "scale": [0.8, 1.1],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#F26B21",
+    "secondary": "#FFFFFF",
+    "accent": "#111111"
+  },
+  "habitat": ["coral_reef", "shallow_lagoon"],
+  "depth_range_m": [1, 15],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper", "giant_moray"],
+  "prey": ["浮游动物", "底栖藻类"],
+  "iucn": "LC",
+  "size_cm": [7, 11],
+  "observation_zh": "在游戏里慢慢靠近，等它躲进海葵后退开，看它从哪里游出。",
+  "features": [
+    "俗称小丑鱼；身体橙红色，体侧有三条白色垂直条纹",
+    "白色条纹边缘有细黑边，背鳍与尾鳍也镶黑边",
+    "各鳍圆润，体表无斑点，虹膜呈橙红色",
+    "常在寄居海葵的触手间活动，遇险立即钻入海葵丛"
+  ],
+  "fun_facts": [
+    "小丑鱼与海葵形成互利共生：海葵提供庇护，小丑鱼则清理海葵附近的残渣并驱赶部分捕食者。",
+    "小丑鱼对海葵触手的刺细胞毒液有免疫，体表黏液能防止被刺伤。",
+    "小丑鱼是雄性先熟的雌雄同体：群体中体型最大的个体为雌性，其余为雄性。"
+  ],
+  "behavior": {
+    "school_radius": 1.5,
+    "max_speed": 0.8,
+    "alert_distance": 3.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

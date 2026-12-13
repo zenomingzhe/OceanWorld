@@ -1,0 +1,76 @@
+{
+  "id": "carcharhinus_falciformis",
+  "name_zh": "丝鲨",
+  "name_en": "Silky shark",
+  "name_latin": "Carcharhinus falciformis",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes",
+    "family": "Carcharhinidae",
+    "genus": "Carcharhinus",
+    "species": "falciformis"
+  },
+  "base_mesh": "carcharhinus_falciformis",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#B7C5CA",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    4000
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    250,
+    250
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察丝鲨的尾鳍上下叶不对称，再对照身体两侧的颜色。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型以灰绿色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的丝鲨最大全长为 3.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.69,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/868"
+}

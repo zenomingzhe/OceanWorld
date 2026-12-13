@@ -1,0 +1,80 @@
+{
+  "id": "asterropteryx_ensifera",
+  "edition": "shelf-1000",
+  "name_zh": "野生星塘鳢",
+  "name_en": "Miller's damsel",
+  "name_latin": "Asterropteryx ensifera",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Gobiidae",
+    "genus": "Asterropteryx",
+    "species": "ensifera",
+    "class": "Teleostei",
+    "order": "Gobiiformes"
+  },
+  "base_mesh": "asterropteryx_ensifera",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "goby",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F9D53C",
+    "secondary": "#1D5BB1",
+    "accent": "#E9C537"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    6,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    2.4,
+    2.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看野生星塘鳢的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "身形较小，腹部靠近底质",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "注意鱼与底质之间的间距，近底生活的鱼常在短游后停留。",
+    "FishBase 收录的野生星塘鳢最大标准体长为 3 厘米。",
+    "野生星塘鳢的记录水深为 6 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7247"
+}

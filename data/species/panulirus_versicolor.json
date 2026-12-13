@@ -1,0 +1,77 @@
+{
+  "id": "panulirus_versicolor",
+  "name_zh": "锦带龙虾",
+  "name_en": "Painted spiny lobster",
+  "name_latin": "Panulirus versicolor",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Palinuridae",
+    "genus": "Panulirus",
+    "species": "versicolor"
+  },
+  "base_mesh": "panulirus_versicolor",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "lobster",
+  "atlas_pattern": "h4",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    29.6,
+    29.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察锦带龙虾的长触角向前伸展，再对照体表的纵纹。",
+  "features": [
+    "长触角向前伸展，腹部分节",
+    "模型配色为青绿色、黑色、白色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "龙虾用长触角探索前方，也能突然屈腹向后逃离。",
+    "SeaLifeBase 收录的锦带龙虾最大全长为 40 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=15040&lang=English"
+}

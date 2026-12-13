@@ -1,0 +1,77 @@
+{
+  "id": "cancer_pagurus",
+  "name_zh": "普通黄道蟹",
+  "name_en": "Edible crab",
+  "name_latin": "Cancer pagurus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Cancridae",
+    "genus": "Cancer",
+    "species": "pagurus"
+  },
+  "base_mesh": "cancer_pagurus",
+  "body_plan": "crab",
+  "atlas_profile": "crab",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84630",
+    "secondary": "#FF8726",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    29.6,
+    29.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察普通黄道蟹的甲壳宽，再对照身体两侧的颜色。",
+  "features": [
+    "甲壳宽，前端有双螯",
+    "模型以红色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "蟹的腹部折叠在头胸部下方，步足适合沿底质移动。",
+    "SeaLifeBase 收录的普通黄道蟹最大甲长为 20 厘米。这个长度只计算甲壳。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=26786&lang=English"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "gymnomuraena_zebra",
+  "name_zh": "斑马蝮鳝",
+  "name_en": "Zebra moray",
+  "name_latin": "Gymnomuraena zebra",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Anguilliformes",
+    "family": "Muraenidae",
+    "genus": "Gymnomuraena",
+    "species": "zebra"
+  },
+  "base_mesh": "gymnomuraena_zebra",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "v18",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#F6F4E4",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    3,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50,
+    50
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察斑马蝮鳝的身体呈长带状，再对照体表的横带。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型配色为棕色、白色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的斑马蝮鳝最大全长为 1.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.89,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7880"
+}

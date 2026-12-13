@@ -1,0 +1,76 @@
+{
+  "id": "gymnothorax_favagineus",
+  "name_zh": "蜂巢裸胸鳝",
+  "name_en": "Laced moray",
+  "name_latin": "Gymnothorax favagineus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Anguilliformes",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "favagineus"
+  },
+  "base_mesh": "gymnothorax_favagineus",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    222,
+    222
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蜂巢裸胸鳝的身体呈长带状，再对照体表的网纹。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型配色为白色、黑色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的蜂巢裸胸鳝最大全长为 3 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.44,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5391"
+}

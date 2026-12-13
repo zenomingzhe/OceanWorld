@@ -1,0 +1,76 @@
+{
+  "id": "acropora_humilis",
+  "name_zh": "矮轴孔珊瑚",
+  "name_en": "Finger coral",
+  "name_latin": "Acropora humilis",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleractinia",
+    "family": "Acroporidae",
+    "genus": "Acropora",
+    "species": "humilis"
+  },
+  "base_mesh": "acropora_humilis",
+  "body_plan": "coral_branching",
+  "atlas_profile": "branch",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8050BD",
+    "secondary": "#F393AF",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    3,
+    10
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    2.5,
+    2.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察矮轴孔珊瑚的多个分枝向上伸展，再对照体表的渐变。",
+  "features": [
+    "多个分枝向上伸展",
+    "模型配色为紫色、粉色、白色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "造礁珊瑚由许多小珊瑚虫组成，枝间能为幼鱼提供庇护。",
+    "矮轴孔珊瑚的学名是 Acropora humilis，属名是 Acropora，隶属 Acroporidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=46404&lang=English"
+}

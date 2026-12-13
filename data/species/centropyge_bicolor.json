@@ -1,0 +1,76 @@
+{
+  "id": "centropyge_bicolor",
+  "name_zh": "双色刺尻鱼",
+  "name_en": "Bicolor angelfish",
+  "name_latin": "Centropyge bicolor",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Pomacanthidae",
+    "genus": "Centropyge",
+    "species": "bicolor"
+  },
+  "base_mesh": "centropyge_bicolor",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "dwarf",
+  "atlas_pattern": "half",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FBD43C",
+    "secondary": "#2167C8",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11.1,
+    11.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察双色刺尻鱼的小型高身鱼，再对照体表的双色。",
+  "features": [
+    "小型高身鱼，背鳍连续",
+    "模型配色为黄色、蓝色，留意双色的分布"
+  ],
+  "fun_facts": [
+    "小型神仙鱼常在礁石缝隙附近寻找食物和庇护。",
+    "FishBase 收录的双色刺尻鱼最大全长为 15 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5454"
+}

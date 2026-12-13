@@ -1,0 +1,57 @@
+{
+  "id": "blue_tang",
+  "name_zh": "黄尾副刺尾鱼",
+  "name_en": "Blue tang",
+  "name_latin": "Paracanthurus hepatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Paracanthurus",
+    "species": "hepatus"
+  },
+  "base_mesh": "blue_tang",
+  "body_plan": "fish_lateral_compressed",
+  "variant": {
+    "scale": [0.85, 1.2],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "fan",
+    "body_ratio": 1.1,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#1E5BC6",
+    "secondary": "#F7D117",
+    "accent": "#101820"
+  },
+  "habitat": ["coral_reef"],
+  "depth_range_m": [2, 40],
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "school",
+  "predators": ["grouper", "lionfish"],
+  "prey": ["浮游动物"],
+  "iucn": "LC",
+  "size_cm": [12, 31],
+  "observation_zh": "从胸鳍沿着黑色花纹看到尾柄，找出黄色尾鳍的起点。",
+  "features": [
+    "俗称蓝吊；身体呈宝蓝色，体侧有黑色宽纹组成类似调色板的图案",
+    "尾鳍鲜黄色，呈三角形",
+    "尾柄两侧各有一枚白色锋利的骨质尾棘",
+    "背鳍和臀鳍蓝色，边缘镶黑边"
+  ],
+  "fun_facts": [
+    "蓝吊白天成群在礁坡上方的水流中捕食浮游动物，遇到危险会迅速钻入珊瑚枝间躲藏。",
+    "尾柄上的白色尾棘像手术刀一样锋利，受威胁时会侧身甩尾划伤对手。"
+  ],
+  "behavior": {
+    "school_radius": 4.0,
+    "max_speed": 1.5,
+    "alert_distance": 4.0,
+    "flee_speed_mult": 2.5
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

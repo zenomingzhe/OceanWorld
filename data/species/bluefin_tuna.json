@@ -1,0 +1,58 @@
+{
+  "id": "bluefin_tuna",
+  "name_zh": "大西洋蓝鳍金枪鱼",
+  "name_en": "Atlantic bluefin tuna",
+  "name_latin": "Thunnus thynnus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Scombriformes",
+    "family": "Scombridae",
+    "genus": "Thunnus",
+    "species": "thynnus"
+  },
+  "base_mesh": "bluefin_tuna",
+  "body_plan": "fish_fusiform",
+  "variant": {
+    "scale": [1.0, 1.4],
+    "hue_shift": [-0.04, 0.04],
+    "tail_type": "lunate",
+    "body_ratio": 0.75,
+    "fin_scale": 0.8
+  },
+  "colors": {
+    "primary": "#1F3F6E",
+    "secondary": "#D9E2E8",
+    "accent": "#F2C744"
+  },
+  "habitat": ["open_ocean"],
+  "depth_range_m": [0, 1000],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": ["orca", "hammerhead_shark"],
+  "prey": ["sardine", "atlantic_herring", "squid"],
+  "iucn": "LC",
+  "size_cm": [150, 300],
+  "observation_zh": "盯住尾柄，比较鱼头和尾鳍左右摆动的幅度。",
+  "features": [
+    "身体呈流线型鱼雷状，背部深蓝色、腹部银白色",
+    "第二背鳍和臀鳍后方各有数枚黄色小离鳍",
+    "胸鳍短小，尾柄两侧有隆起的棱脊",
+    "尾鳍巨大呈新月形，适合高速巡游"
+  ],
+  "fun_facts": [
+    "大西洋蓝鳍金枪鱼是温血鱼类，能把肌肉温度维持在高于周围海水的水平，在冷水中保持敏捷。",
+    "它会跨越大西洋进行长距离洄游，部分个体一年可移动数千公里。",
+    "新月形的尾鳍是它长时间高速巡游的推进器，短距离冲刺时速度极快。"
+  ],
+  "behavior": {
+    "school_radius": 12.0,
+    "max_speed": 10.0,
+    "alert_distance": 15.0,
+    "flee_speed_mult": 3.0
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

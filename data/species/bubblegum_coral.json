@@ -1,0 +1,75 @@
+{
+  "id": "bubblegum_coral",
+  "name_zh": "泡泡糖珊瑚",
+  "name_en": "Bubblegum coral",
+  "name_latin": "Paragorgia arborea",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleralcyonacea",
+    "family": "Paragorgiidae",
+    "genus": "Paragorgia",
+    "species": "arborea"
+  },
+  "base_mesh": "bubblegum_coral",
+  "body_plan": "coral_branching",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#e17189",
+    "secondary": "#9d4268",
+    "accent": "#ffb090"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    50,
+    1800
+  ],
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "colony",
+  "predators": [],
+  "prey": [
+    "浮游生物和有机颗粒"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    300,
+    300
+  ],
+  "size_basis": "model",
+  "observation_zh": "从正面转到侧面，看树枝状群体怎样展开成扇形。",
+  "features": [
+    "树枝状的群体向两侧展开成扇形",
+    "枝端圆钝，表面有许多结节"
+  ],
+  "fun_facts": [
+    "它把枝条展开在水流里，珊瑚虫从中捕获浮游生物和有机颗粒。",
+    "深水中也能形成珊瑚林，枝条之间为其他动物提供藏身处。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/bubblegum-coral/"
+}

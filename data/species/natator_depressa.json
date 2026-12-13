@@ -1,0 +1,76 @@
+{
+  "id": "natator_depressa",
+  "name_zh": "平背龟",
+  "name_en": "Flatback turtle",
+  "name_latin": "Natator depressa",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Not assigned",
+    "order": "Testudines",
+    "family": "Cheloniidae",
+    "genus": "Natator",
+    "species": "depressa"
+  },
+  "base_mesh": "natator_depressa",
+  "body_plan": "sea_turtle",
+  "atlas_profile": "turtle",
+  "atlas_pattern": "rim",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#FBD43C",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    95.9,
+    95.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察平背龟的背甲呈椭圆形，再对照体表的镶边。",
+  "features": [
+    "背甲呈椭圆形，前肢长而扁",
+    "模型配色为灰绿色、黄色、白色，留意镶边的分布"
+  ],
+  "fun_facts": [
+    "海龟用前肢划水，靠肺呼吸，需要定期浮出水面。",
+    "SeaLifeBase 收录的平背龟最大甲长为 96 厘米。这个长度只计算甲壳。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.3,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=67292&lang=English"
+}

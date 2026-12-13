@@ -1,0 +1,76 @@
+{
+  "id": "carpilius_convexus",
+  "name_zh": "隆背爱洁蟹",
+  "name_en": "Marbled stone crab",
+  "name_latin": "Carpilius convexus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Carpiliidae",
+    "genus": "Carpilius",
+    "species": "convexus"
+  },
+  "base_mesh": "carpilius_convexus",
+  "body_plan": "crab",
+  "atlas_profile": "crab",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84630",
+    "secondary": "#916446",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    95
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22.2,
+    22.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察隆背爱洁蟹的甲壳宽，再对照体表的渐变。",
+  "features": [
+    "甲壳宽，前端有双螯",
+    "模型配色为红色、棕色、白色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "蟹的腹部折叠在头胸部下方，步足适合沿底质移动。",
+    "SeaLifeBase 收录的隆背爱洁蟹最大甲宽为 15 厘米。伸展的步足会让外观看起来更宽。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=21379&lang=English"
+}

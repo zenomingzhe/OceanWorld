@@ -1,0 +1,82 @@
+{
+  "id": "hipposcarus_longiceps",
+  "edition": "shelf-1000",
+  "name_zh": "长头马鹦嘴鱼",
+  "name_en": "Pacific longnose parrotfish",
+  "name_latin": "Hipposcarus longiceps",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Scaridae",
+    "genus": "Hipposcarus",
+    "species": "longiceps",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "hipposcarus_longiceps",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "parrot",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 37.0
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#23C7AE",
+    "secondary": "#1E60BA",
+    "accent": "#F6D03B"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    48.0,
+    48.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看长头马鹦嘴鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "吻端钝圆，尾柄结实",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼的齿板适于刮取附着在礁石表面的食物。",
+    "FishBase 收录的长头马鹦嘴鱼最大全长为 60 厘米。",
+    "长头马鹦嘴鱼的记录水深为 0 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.7,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5539"
+}

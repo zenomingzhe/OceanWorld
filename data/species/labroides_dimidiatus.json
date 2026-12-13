@@ -1,0 +1,76 @@
+{
+  "id": "labroides_dimidiatus",
+  "name_zh": "裂唇鱼",
+  "name_en": "Bluestreak cleaner wrasse",
+  "name_latin": "Labroides dimidiatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Labridae",
+    "genus": "Labroides",
+    "species": "dimidiatus"
+  },
+  "base_mesh": "labroides_dimidiatus",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "cleaner",
+  "atlas_pattern": "h1",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#F6F4E4",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    10.4,
+    10.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察裂唇鱼的身形细长，再对照体表的纵纹。",
+  "features": [
+    "身形细长，口小而前伸",
+    "模型配色为蓝色、白色、黑色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "清洁鱼会取食来访鱼类体表的寄生物。",
+    "FishBase 收录的裂唇鱼最大全长为 14 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.53,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5459"
+}

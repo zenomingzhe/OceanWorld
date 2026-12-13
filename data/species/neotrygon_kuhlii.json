@@ -1,0 +1,76 @@
+{
+  "id": "neotrygon_kuhlii",
+  "name_zh": "古氏新魟",
+  "name_en": "Blue-spotted stingray",
+  "name_latin": "Neotrygon kuhlii",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes",
+    "family": "Dasyatidae",
+    "genus": "Neotrygon",
+    "species": "kuhlii"
+  },
+  "base_mesh": "neotrygon_kuhlii",
+  "body_plan": "ray",
+  "atlas_profile": "ray",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#2167C8",
+    "accent": "#25CDB4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    170
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    51.8,
+    51.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察古氏新魟的胸鳍连成扁平体盘，再对照体表的点斑。",
+  "features": [
+    "胸鳍连成扁平体盘，尾部细长",
+    "模型配色为棕色、蓝色、青绿色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "魟的眼和喷水孔位于背面，口和鳃裂在腹面。",
+    "FishBase 收录的古氏新魟最大全长为 70 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.91,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4508"
+}

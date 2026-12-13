@@ -1,0 +1,76 @@
+{
+  "id": "acanthosepion_pharaonis",
+  "name_zh": "虎斑乌贼",
+  "name_en": "Pharaoh cuttlefish",
+  "name_latin": "Acanthosepion pharaonis",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Sepiida",
+    "family": "Sepiidae",
+    "genus": "Acanthosepion",
+    "species": "pharaonis"
+  },
+  "base_mesh": "acanthosepion_pharaonis",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "cuttle",
+  "atlas_pattern": "v10",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    130
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    54.1,
+    54.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察虎斑乌贼的外套膜宽，再对照体表的横带。",
+  "features": [
+    "外套膜宽，侧缘具有波动的鳍",
+    "模型配色为棕色、黑色、白色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "乌贼用体内的海螵蛸调节浮力，也能喷射水流推进。",
+    "SeaLifeBase 收录的虎斑乌贼最大外套膜长为 43 厘米。这个长度不含腕和触腕。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.93,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=57301&lang=English"
+}

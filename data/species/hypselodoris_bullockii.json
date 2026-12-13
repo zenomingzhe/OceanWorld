@@ -1,0 +1,78 @@
+{
+  "id": "hypselodoris_bullockii",
+  "name_zh": "布氏海蛞蝓",
+  "name_en": "Bullock's Hypselodoris",
+  "name_latin": "Hypselodoris bullockii",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Nudibranchia",
+    "family": "Chromodorididae",
+    "genus": "Hypselodoris",
+    "species": "bullockii"
+  },
+  "base_mesh": "hypselodoris_bullockii",
+  "body_plan": "sea_slug",
+  "atlas_profile": "slug",
+  "atlas_pattern": "rim",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F393AF",
+    "secondary": "#F6F4E4",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "sponge_garden",
+    "rocky_reef",
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    3,
+    3
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察布氏海蛞蝓的身体柔软，再对照体表的镶边。",
+  "features": [
+    "身体柔软，头部有一对嗅角",
+    "模型配色为粉色、白色、黄色，留意镶边的分布"
+  ],
+  "fun_facts": [
+    "裸鳃类的嗅角能够感受水中的化学信号。",
+    "SeaLifeBase 收录的布氏海蛞蝓最大全长为 4 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=87338&lang=English"
+}

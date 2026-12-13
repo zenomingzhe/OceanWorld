@@ -1,0 +1,57 @@
+{
+  "id": "blue_green_chromis",
+  "name_zh": "绿光鳃鱼",
+  "name_en": "Blue green chromis",
+  "name_latin": "Chromis viridis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Perciformes",
+    "family": "Pomacentridae",
+    "genus": "Chromis",
+    "species": "viridis"
+  },
+  "base_mesh": "blue_green_chromis",
+  "body_plan": "fish_fusiform",
+  "variant": {
+    "scale": [0.7, 1.0],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "forked",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#7FE0D4",
+    "secondary": "#B8F0FF",
+    "accent": "#8C7FD1"
+  },
+  "habitat": ["coral_reef", "shallow_lagoon"],
+  "depth_range_m": [1, 20],
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "school",
+  "predators": ["lionfish", "grouper"],
+  "prey": ["浮游动物"],
+  "iucn": "LC",
+  "size_cm": [4, 10],
+  "observation_zh": "在鱼群边缘停下来，观察相邻个体怎样一起改变方向。",
+  "features": [
+    "俗称蓝魔；身体呈浅蓝绿色，鳞片边缘泛淡紫光泽",
+    "身体侧扁、卵圆形，体色随光线角度变化",
+    "背鳍棘细长，游动时背鳍轻轻摆动",
+    "常成群悬停在分枝珊瑚上方捕食浮游动物"
+  ],
+  "fun_facts": [
+    "蓝绿光鳃鱼会成群悬停在珊瑚枝上方，遇险时整群迅速缩进珊瑚丛。",
+    "繁殖时雄鱼会清理一小块珊瑚或礁石作为产卵巢，并守护受精卵。"
+  ],
+  "behavior": {
+    "school_radius": 2.0,
+    "max_speed": 1.0,
+    "alert_distance": 2.5,
+    "flee_speed_mult": 2.5
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

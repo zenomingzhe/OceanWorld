@@ -1,0 +1,77 @@
+{
+  "id": "perna_canaliculus",
+  "name_zh": "绿唇贻贝",
+  "name_en": "New Zealand green mussels",
+  "name_latin": "Perna canaliculus",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Mytilida",
+    "family": "Mytilidae",
+    "genus": "Perna",
+    "species": "canaliculus"
+  },
+  "base_mesh": "perna_canaliculus",
+  "body_plan": "brachiopod",
+  "atlas_profile": "mussel",
+  "atlas_pattern": "rim",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#69776F",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11.1,
+    11.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察绿唇贻贝的贝壳狭长，再对照体表的镶边。",
+  "features": [
+    "贝壳狭长，前端较窄",
+    "模型配色为黑色、灰绿色、棕色，留意镶边的分布"
+  ],
+  "fun_facts": [
+    "贻贝分泌足丝黏附在坚硬表面，用鳃滤取食物。",
+    "SeaLifeBase 收录的绿唇贻贝最大壳长为 15 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83833&lang=English"
+}

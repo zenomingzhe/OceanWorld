@@ -1,0 +1,75 @@
+{
+  "id": "weedy_seadragon",
+  "name_zh": "草海龙",
+  "name_en": "Common seadragon",
+  "name_latin": "Phyllopteryx taeniolatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Syngnathiformes",
+    "family": "Syngnathidae",
+    "genus": "Phyllopteryx",
+    "species": "taeniolatus"
+  },
+  "base_mesh": "weedy_seadragon",
+  "body_plan": "fish_elongate",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B65128",
+    "secondary": "#F79828",
+    "accent": "#E6EB83"
+  },
+  "habitat": [
+    "kelp_forest",
+    "rocky_reef"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "糠虾等小型甲壳类"
+  ],
+  "iucn": "LC",
+  "size_cm": [
+    30,
+    45
+  ],
+  "observation_zh": "对照叶海龙，看草海龙身上的叶状突起更集中在哪些部位。",
+  "features": [
+    "细长的管状吻，身体呈红褐色并带浅色斑点",
+    "背部、头部和尾部有少量叶片状突起"
+  ],
+  "fun_facts": [
+    "它生活在澳大利亚南部海岸一带的藻丛和岩礁。",
+    "雄鱼在尾部下方的育卵区携带鱼卵，直到幼鱼孵化。"
+  ],
+  "behavior": {
+    "school_radius": 0.95,
+    "max_speed": 0.27,
+    "alert_distance": 2.3,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "Australian Museum"
+  ],
+  "source_url": "https://australian.museum/learn/animals/fishes/weedy-seadragon-phyllopteryx-taeniolatus/"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "anchoa_ischana",
+  "edition": "shelf-1000",
+  "name_zh": "墨西哥小鳀",
+  "name_en": "Sharpnose anchovy",
+  "name_latin": "Anchoa ischana",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Engraulidae",
+    "genus": "Anchoa",
+    "species": "ischana",
+    "class": "Teleostei",
+    "order": "Clupeiformes"
+  },
+  "base_mesh": "anchoa_ischana",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "bait",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 17.8,
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2D495B",
+    "secondary": "#D6E0DD",
+    "accent": "#8397A9"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    9.5,
+    9.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看墨西哥小鳀的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "细窄的鱼身配分叉尾鳍",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鱼群转向时，侧面鳞片反射的亮度也会变化。",
+    "FishBase 收录的墨西哥小鳀最大全长为 17 厘米。",
+    "墨西哥小鳀的记录水深为 0 至 50 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.43,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1127"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "buenia_jeffreysii",
+  "edition": "shelf-1000",
+  "name_zh": "冰岛鰕虎鱼",
+  "name_en": "Jeffrey's goby",
+  "name_latin": "Buenia jeffreysii",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Gobiidae",
+    "genus": "Buenia",
+    "species": "jeffreysii",
+    "class": "Teleostei",
+    "order": "Gobiiformes"
+  },
+  "base_mesh": "buenia_jeffreysii",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "goby",
+  "atlas_pattern": "v5",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F9DA3D",
+    "secondary": "#1D5BB0",
+    "accent": "#F9D73D"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    5,
+    330
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    4.2,
+    4.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看冰岛鰕虎鱼的轮廓，再沿着身体寻找横带。",
+  "features": [
+    "身形较小，腹部靠近底质",
+    "模型以横带作为辨认线索"
+  ],
+  "fun_facts": [
+    "注意鱼与底质之间的间距，近底生活的鱼常在短游后停留。",
+    "FishBase 收录的冰岛鰕虎鱼最大全长为 6 厘米。",
+    "冰岛鰕虎鱼的记录水深为 5 至 330 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/52"
+}

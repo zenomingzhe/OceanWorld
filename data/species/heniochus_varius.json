@@ -1,0 +1,80 @@
+{
+  "id": "heniochus_varius",
+  "edition": "shelf-1000",
+  "name_zh": "白带马夫鱼",
+  "name_en": "Horned bannerfish",
+  "name_latin": "Heniochus varius",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Chaetodontidae",
+    "genus": "Heniochus",
+    "species": "varius",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "heniochus_varius",
+  "body_plan": "fish_disc",
+  "atlas_profile": "banner",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#EEE8D9",
+    "secondary": "#192132",
+    "accent": "#EFCA39"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    13.3,
+    13.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看白带马夫鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "背鳍前部高耸，鳍条拖成飘带",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "背鳍上的长丝是辨认马夫鱼的线索，观察它在转弯时的弧度。",
+    "FishBase 收录的白带马夫鱼最大全长为 19 厘米。",
+    "白带马夫鱼的记录水深为 0 至 30 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.45,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5592"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "octopus_maya",
+  "name_zh": "玛雅蛸",
+  "name_en": "Mexican four-eyed octopus",
+  "name_latin": "Octopus maya",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "family": "Octopodidae",
+    "genus": "Octopus",
+    "species": "maya"
+  },
+  "base_mesh": "octopus_maya",
+  "body_plan": "octopus",
+  "atlas_profile": "octopus",
+  "atlas_pattern": "blotch",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84630",
+    "secondary": "#916446",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    27.5,
+    27.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察玛雅蛸的八条腕围绕口部展开，再对照体表的块斑。",
+  "features": [
+    "八条腕围绕口部展开",
+    "模型配色为红色、棕色、白色，留意块斑的分布"
+  ],
+  "fun_facts": [
+    "章鱼的腕上有吸盘，能探查缝隙并抓取食物。",
+    "SeaLifeBase 收录的玛雅蛸最大外套膜长为 12 厘米。这个长度不含腕和触腕。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.69,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=58208&lang=English"
+}

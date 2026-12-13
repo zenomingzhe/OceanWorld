@@ -1,0 +1,57 @@
+{
+  "id": "green_sea_turtle",
+  "name_zh": "绿海龟",
+  "name_en": "Green sea turtle",
+  "name_latin": "Chelonia mydas",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Testudines",
+    "family": "Cheloniidae",
+    "genus": "Chelonia",
+    "species": "mydas"
+  },
+  "base_mesh": "sea_turtle",
+  "variant": {
+    "scale": [0.9, 1.2],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#5C6B3C",
+    "secondary": "#D8D2B0",
+    "accent": "#2A2C1C"
+  },
+  "habitat": ["coral_reef", "seagrass_meadow", "shallow_lagoon"],
+  "depth_range_m": [0, 40],
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": ["虎鲨", "沙蟹"],
+  "prey": ["海草", "藻类"],
+  "iucn": "EN",
+  "size_cm": [80, 120],
+  "observation_zh": "看两侧前鳍肢同时划水时，背甲能否保持稳定。",
+  "features": [
+    "心形背甲呈橄榄绿至棕褐色，盾片上有放射状浅色条纹",
+    "四肢为桨状鳍足，前肢远长于后肢，用于划水",
+    "头部仅有一对前额鳞，可与玳瑁的两对区分",
+    "腹甲淡黄白色，皮肤覆有细鳞"
+  ],
+  "fun_facts": [
+    "绿海龟成体以海草和藻类为主食，是少数成年后转为植食的海龟；其体脂因食物而呈淡绿色，“绿海龟”之名由此而来。",
+    "海龟能感应地球磁场，成体可跨越数千公里回到自己出生的海滩产卵。",
+    "绿海龟幼体的性别由孵化期的沙温决定：沙温偏高时孵出雌龟。"
+  ],
+  "behavior": {
+    "school_radius": 3.0,
+    "max_speed": 2.2,
+    "alert_distance": 8.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "IUCN", "OBIS"]
+}

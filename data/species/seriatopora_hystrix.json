@@ -1,0 +1,76 @@
+{
+  "id": "seriatopora_hystrix",
+  "name_zh": "鸟巢珊瑚",
+  "name_en": "Thin birdsnest coral",
+  "name_latin": "Seriatopora hystrix",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleractinia",
+    "family": "Pocilloporidae",
+    "genus": "Seriatopora",
+    "species": "hystrix"
+  },
+  "base_mesh": "seriatopora_hystrix",
+  "body_plan": "coral_branching",
+  "atlas_profile": "branch",
+  "atlas_pattern": "tips",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8050BD",
+    "secondary": "#F393AF",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    183
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22.2,
+    22.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察鸟巢珊瑚的多个分枝向上伸展，再对照体表的鳍端或末端色斑。",
+  "features": [
+    "多个分枝向上伸展",
+    "模型配色为紫色、粉色、白色，留意末端色斑的分布"
+  ],
+  "fun_facts": [
+    "造礁珊瑚由许多小珊瑚虫组成，枝间能为幼鱼提供庇护。",
+    "鸟巢珊瑚的学名是 Seriatopora hystrix，属名是 Seriatopora，隶属 Pocilloporidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=45642&lang=English"
+}

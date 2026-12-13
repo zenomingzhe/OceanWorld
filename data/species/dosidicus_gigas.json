@@ -1,0 +1,76 @@
+{
+  "id": "dosidicus_gigas",
+  "name_zh": "美洲大赤鱿",
+  "name_en": "Jumbo flying squid",
+  "name_latin": "Dosidicus gigas",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Oegopsida",
+    "family": "Ommastrephidae",
+    "genus": "Dosidicus",
+    "species": "gigas"
+  },
+  "base_mesh": "dosidicus_gigas",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "squid",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84630",
+    "secondary": "#916446",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    1200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    155,
+    155
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察美洲大赤鱿的外套膜细长，再对照体表的渐变。",
+  "features": [
+    "外套膜细长，末端有成对的鳍",
+    "模型配色为红色、棕色、白色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "鱿鱼有八条腕和两条捕食用的触腕。",
+    "美洲大赤鱿的学名是 Dosidicus gigas，属名是 Dosidicus，隶属 Ommastrephidae。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.83,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=58134&lang=English"
+}

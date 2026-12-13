@@ -1,0 +1,82 @@
+{
+  "id": "abudefduf_notatus",
+  "edition": "shelf-1000",
+  "name_zh": "少带金翅雀鲷",
+  "name_en": "Yellowtail sergeant",
+  "name_latin": "Abudefduf notatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacentridae",
+    "genus": "Abudefduf",
+    "species": "notatus",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc"
+  },
+  "base_mesh": "abudefduf_notatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 55.6,
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C09134",
+    "secondary": "#192233",
+    "accent": "#E9C537"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    12
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11.9,
+    11.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看少带金翅雀鲷的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的少带金翅雀鲷最大全长为 17 厘米。",
+    "少带金翅雀鲷的记录水深为 1 至 12 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.44,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5686"
+}

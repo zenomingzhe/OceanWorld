@@ -1,0 +1,58 @@
+{
+  "id": "box_jellyfish",
+  "name_zh": "澳洲箱水母",
+  "name_en": "Australian box jellyfish",
+  "name_latin": "Chironex fleckeri",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Cubozoa",
+    "order": "Chirodropida",
+    "family": "Chirodropidae",
+    "genus": "Chironex",
+    "species": "fleckeri"
+  },
+  "base_mesh": "box_jellyfish",
+  "body_plan": "jellyfish",
+  "variant": {
+    "scale": [0.85, 1.15],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 0.9,
+    "fin_scale": 0.9
+  },
+  "colors": {
+    "primary": "#D6E9F0",
+    "secondary": "#89B3CC",
+    "accent": "#F0E6D6"
+  },
+  "habitat": ["shallow_lagoon", "open_ocean"],
+  "depth_range_m": [0, 20],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["green_sea_turtle", "leatherback_turtle"],
+  "prey": ["goby", "cleaner_shrimp"],
+  "iucn": "LC",
+  "size_cm": [15, 25],
+  "observation_zh": "从下方观察伞体的四角，找出触手从哪里垂下。",
+  "features": [
+    "伞体呈立方形（箱形），直径约 15–25 厘米",
+    "伞体四角各伸出一组触手，触手可长达数米",
+    "触手布满刺细胞，是捕食与防御的武器",
+    "伞体半透明，略带淡蓝色"
+  ],
+  "fun_facts": [
+    "澳洲箱水母被认为是世界上毒性最强的海洋动物之一，其刺细胞毒液可致人剧痛甚至死亡。",
+    "箱水母的每个触手上密布数千个刺细胞，触到皮肤的瞬间会弹出刺丝并注入毒液。",
+    "海龟能捕食箱水母，其厚实的皮肤对刺细胞有一定耐受能力。"
+  ],
+  "behavior": {
+    "school_radius": 1.0,
+    "max_speed": 0.3,
+    "alert_distance": 1.2,
+    "flee_speed_mult": 1.2
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

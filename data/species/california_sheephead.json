@@ -1,0 +1,48 @@
+{
+  "id": "california_sheephead",
+  "name_zh": "加州羊头隆头鱼",
+  "name_en": "California sheephead",
+  "name_latin": "Bodianus pulcher",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Labriformes",
+    "family": "Labridae",
+    "genus": "Bodianus",
+    "species": "pulcher"
+  },
+  "base_mesh": "california_sheephead",
+  "body_plan": "fish_fusiform",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D95648",
+    "secondary": "#FFFFF0",
+    "accent": "#261F2A"
+  },
+  "habitat": ["rocky_reef"],
+  "depth_range_m": [1, 85],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["海狮", "鲨鱼"],
+  "prey": ["purple_sea_urchin", "甲壳类"],
+  "iucn": "VU",
+  "size_cm": [30, 90],
+  "observation_zh": "沿着鱼身看深色头尾和中间红色区域的边界。",
+  "features": ["成年雄鱼有深色头部和尾部", "体侧中间有宽阔的红色带", "白色下颌前端露出大齿"],
+  "fun_facts": ["一些雌鱼会在成长过程中转变为雄鱼。", "坚硬的牙齿能咬开海胆等猎物的外壳。"],
+  "behavior": {
+    "school_radius": 4,
+    "max_speed": 1.3,
+    "alert_distance": 2,
+    "flee_speed_mult": 1.65
+  },
+  "sources": ["California Ocean Protection Council", "FishBase"]
+}

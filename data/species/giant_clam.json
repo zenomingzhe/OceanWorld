@@ -1,0 +1,76 @@
+{
+  "id": "giant_clam",
+  "name_zh": "大砗磲",
+  "name_en": "Giant clam",
+  "name_latin": "Tridacna gigas",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "family": "Cardiidae",
+    "genus": "Tridacna",
+    "species": "gigas"
+  },
+  "base_mesh": "giant_clam",
+  "body_plan": "brachiopod",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#E3CA9D",
+    "secondary": "#094451",
+    "accent": "#41EFE1"
+  },
+  "habitat": [
+    "coral_reef",
+    "shallow_lagoon"
+  ],
+  "depth_range_m": [
+    0,
+    35
+  ],
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "浮游生物",
+    "悬浮颗粒"
+  ],
+  "iucn": "CR",
+  "size_cm": [
+    80,
+    120
+  ],
+  "observation_zh": "从侧上方靠近，观察彩色外套膜和两片厚壳的变化。",
+  "features": [
+    "左右两扇贝壳厚重，边缘起伏很大",
+    "壳缘之间伸出带斑点的彩色外套膜"
+  ],
+  "fun_facts": [
+    "外套膜中的共生藻借光合作用提供营养，砗磲也会滤食。",
+    "疾掠而过的阴影能引起外套膜回缩。游戏用潜水员接近来近似这种刺激。"
+  ],
+  "behavior": {
+    "school_radius": 0.75,
+    "max_speed": 0,
+    "alert_distance": 2.6,
+    "flee_speed_mult": 1
+  },
+  "sources": [
+    "SeaLifeBase"
+  ],
+  "source_url": "https://sealifebase.org/FieldGuide/FieldGuideSummary.php?c_code=184&genusname=Tridacna&speciesname=gigas"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "holacanthus_passer",
+  "edition": "shelf-1000",
+  "name_zh": "雀点刺蝶鱼",
+  "name_en": "King angelfish",
+  "name_latin": "Holacanthus passer",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacanthidae",
+    "genus": "Holacanthus",
+    "species": "passer",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "holacanthus_passer",
+  "body_plan": "fish_disc",
+  "atlas_profile": "angel",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#405D79",
+    "secondary": "#2064C2",
+    "accent": "#F0CA39"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    4,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15.0,
+    15.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看雀点刺蝶鱼的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "体侧宽大，背鳍和臀鳍向后延伸",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "棘蝶鱼的鳃盖附近有棘，可以据此与蝴蝶鱼区分。",
+    "FishBase 收录的雀点刺蝶鱼最大全长为 35.6 厘米。",
+    "雀点刺蝶鱼的记录水深为 4 至 30 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/8294"
+}

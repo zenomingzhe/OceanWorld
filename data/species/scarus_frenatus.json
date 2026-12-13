@@ -1,0 +1,76 @@
+{
+  "id": "scarus_frenatus",
+  "name_zh": "颊带鹦嘴鱼",
+  "name_en": "Bridled parrotfish",
+  "name_latin": "Scarus frenatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Scaridae",
+    "genus": "Scarus",
+    "species": "frenatus"
+  },
+  "base_mesh": "scarus_frenatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "parrot",
+  "atlas_pattern": "cheek",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#69776F",
+    "accent": "#FF8726"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    34.8,
+    34.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察颊带鹦嘴鱼的吻端钝圆，再对照体表的颊纹。",
+  "features": [
+    "吻端钝圆，尾柄结实",
+    "模型配色为青绿色、灰绿色、橙色，留意颊纹的分布"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼的齿板适于刮取附着在礁石表面的食物。",
+    "FishBase 收录的颊带鹦嘴鱼最大全长为 47 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.75,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5546"
+}

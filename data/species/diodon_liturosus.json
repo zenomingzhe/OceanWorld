@@ -1,0 +1,80 @@
+{
+  "id": "diodon_liturosus",
+  "edition": "shelf-1000",
+  "name_zh": "布氏刺鲀",
+  "name_en": "Black-blotched porcupinefish",
+  "name_latin": "Diodon liturosus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Diodontidae",
+    "genus": "Diodon",
+    "species": "liturosus",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "diodon_liturosus",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "spiny",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#DBD9CB",
+    "secondary": "#8A5F42",
+    "accent": "#1A2234"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    90
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    45.5,
+    45.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看布氏刺鲀的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "圆钝的身体上分布硬刺",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "刺鲀身体膨胀时，体表的棘会向外竖起。",
+    "FishBase 收录的布氏刺鲀最大全长为 65 厘米。",
+    "布氏刺鲀的记录水深为 1 至 90 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.68,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6552"
+}

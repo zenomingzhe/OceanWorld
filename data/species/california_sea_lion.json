@@ -1,0 +1,35 @@
+{
+  "id": "california_sea_lion",
+  "name_zh": "加州海狮",
+  "name_en": "California sea lion",
+  "name_latin": "Zalophus californianus",
+  "group": "mammalia",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Mammalia", "order": "Carnivora", "family": "Otariidae", "genus": "Zalophus", "species": "californianus"},
+  "base_mesh": "california_sea_lion",
+  "body_plan": "pinniped",
+  "variant": {"scale": [0.9, 1.15], "hue_shift": [-0.05, 0.05], "tail_type": "fan", "body_ratio": 0.95, "fin_scale": 1.1},
+  "colors": {"primary": "#6F563D", "secondary": "#B09370", "accent": "#3B2D20"},
+  "habitat": ["open_ocean", "rocky_reef", "sandy_flat"],
+  "depth_range_m": [0, 300],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "large_herd",
+  "predators": ["orca", "大白鲨"],
+  "prey": ["sardine", "squid", "common_octopus"],
+  "iucn": "LC",
+  "size_cm": [180, 250],
+  "observation_zh": "留意前鳍肢的划动，再与港海豹后半身的摆动比较。",
+  "features": [
+    "有明显的外耳廓，前肢为宽大的鳍状肢",
+    "雄性头顶有隆起的矢状嵴，体型明显大于雌性",
+    "后肢可向前翻转，在陆地上能用四肢行走",
+    "体色深棕至浅黄褐色，湿水时呈黑色"
+  ],
+  "fun_facts": [
+    "是北太平洋沿岸常见的海狮，也是海洋馆中最常被训练表演的种类。",
+    "雄性颈部和肩部肌肉发达，并会发出响亮的吠叫声。",
+    "母海狮产后几天即下海觅食，幼崽在岸上等待数天。"
+  ],
+  "behavior": {"school_radius": 8.0, "max_speed": 5.5, "alert_distance": 15.0, "flee_speed_mult": 3.0},
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

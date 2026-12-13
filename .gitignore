@@ -1,0 +1,42 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific ignores
+.import/
+export.cfg
+*.blend1
+*.blend2
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Mono / .NET (unused here, kept for safety)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Build / export artefacts
+/exports/*
+!/exports/.gitkeep
+!/exports/.gdignore
+
+# Local tooling
+/tools/gpu-index.local
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (Blender export scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS folders
+.vscode/
+.idea/
+.rider/

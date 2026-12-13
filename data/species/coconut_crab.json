@@ -1,0 +1,57 @@
+{
+  "id": "coconut_crab",
+  "name_zh": "椰子蟹",
+  "name_en": "Coconut crab",
+  "name_latin": "Birgus latro",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Coenobitidae",
+    "genus": "Birgus",
+    "species": "latro"
+  },
+  "base_mesh": "crab",
+  "variant": {
+    "scale": [1.1, 1.4],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 1.1,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#4A5AA0",
+    "secondary": "#D9642C",
+    "accent": "#20202A"
+  },
+  "habitat": ["coastal_land"],
+  "depth_range_m": [0, 0],
+  "activity": "nocturnal",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": ["人类", "鼠类", "陆生蟹类"],
+  "prey": ["果实", "椰子", "腐肉"],
+  "iucn": "VU",
+  "size_cm": [30, 100],
+  "observation_zh": "在岛岸观察两只螯和步足，找一找背部有没有螺壳。",
+  "features": [
+    "现存最大的陆生节肢动物之一，步足展开可达 1 米",
+    "体色蓝紫至橙红，两只大螯粗壮有力",
+    "幼体用螺壳保护柔软腹部，成体腹部硬化不再负壳",
+    "鳃腔特化成肺状结构，可长时间离水生活"
+  ],
+  "fun_facts": [
+    "椰子蟹是杂食性动物，落果和腐肉都是它的食物。",
+    "它嗅觉灵敏，能循着气味找到果实和腐肉，体重可达 4 千克。",
+    "雌蟹产卵时回到海边，幼体在海中漂浮约一个月后才上岸。在灯塔岛，夜间可以到岸边林缘寻找成蟹。"
+  ],
+  "behavior": {
+    "school_radius": 2.5,
+    "max_speed": 0.5,
+    "alert_distance": 6.0,
+    "flee_speed_mult": 1.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN", "Animal Diversity Web"]
+}

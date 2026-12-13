@@ -1,0 +1,58 @@
+{
+  "id": "giant_squid",
+  "name_zh": "大王乌贼",
+  "name_en": "Giant squid",
+  "name_latin": "Architeuthis dux",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Oegopsida",
+    "family": "Architeuthidae",
+    "genus": "Architeuthis",
+    "species": "dux"
+  },
+  "base_mesh": "giant_squid",
+  "body_plan": "squid_cuttlefish",
+  "variant": {
+    "scale": [0.85, 1.1],
+    "hue_shift": [-0.04, 0.04],
+    "tail_type": "fan",
+    "body_ratio": 1.4,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#A64B3C",
+    "secondary": "#D98C74",
+    "accent": "#5E2C25"
+  },
+  "habitat": ["deep_sea", "open_ocean"],
+  "depth_range_m": [200, 1000],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["sperm_whale"],
+  "prey": ["lanternfish"],
+  "iucn": "LC",
+  "size_cm": [1000, 1300],
+  "observation_zh": "将两条特别长的触腕和头部周围的短腕分开辨认。",
+  "features": [
+    "眼睛直径约 27 厘米，是动物界最大的眼睛",
+    "外套膜呈圆锥形，末端有一对鳍",
+    "八条腕和两条长触腕上布满带齿环的吸盘",
+    "体表呈红褐色到粉红色"
+  ],
+  "fun_facts": [
+    "大王乌贼的视网膜面积很大，在几乎无光的深海也能捕捉到猎物发出的微弱生物光。",
+    "抹香鲸是它的主要天敌，科学家常从抹香鲸胃里找到大王乌贼的角质颚。",
+    "人类直到 2004 年才首次拍到活体大王乌贼的照片。原型展示注记：本作以约 60 米深的展示区代表其 200–1000 米的真实栖息深度。"
+  ],
+  "behavior": {
+    "school_radius": 1.5,
+    "max_speed": 1.2,
+    "alert_distance": 5.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

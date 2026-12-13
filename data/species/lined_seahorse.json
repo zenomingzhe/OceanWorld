@@ -1,0 +1,48 @@
+{
+  "id": "lined_seahorse",
+  "name_zh": "线纹海马",
+  "name_en": "Lined seahorse",
+  "name_latin": "Hippocampus erectus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Syngnathiformes",
+    "family": "Syngnathidae",
+    "genus": "Hippocampus",
+    "species": "erectus"
+  },
+  "base_mesh": "lined_seahorse",
+  "body_plan": "fish_seahorse",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C96529",
+    "secondary": "#FFF4C6",
+    "accent": "#88472C"
+  },
+  "habitat": ["seagrass_meadow"],
+  "depth_range_m": [1, 55],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper"],
+  "prey": ["小型甲壳类"],
+  "iucn": "VU",
+  "size_cm": [10, 18],
+  "observation_zh": "转到侧面看颈部条纹，留意直立时背鳍的快速扇动。",
+  "features": ["颈部有顺着轮廓延伸的浅色条纹", "颈部弯曲，躯干有一圈圈骨板", "尾巴末端向腹侧卷起"],
+  "fun_facts": ["尾巴能缠住海草，让它在水流中保持位置。", "雄性用腹部的育儿袋孵育幼体。"],
+  "behavior": {
+    "school_radius": 4,
+    "max_speed": 0.23,
+    "alert_distance": 2,
+    "flee_speed_mult": 1.65
+  },
+  "sources": ["Florida Museum", "NY State DEC"]
+}

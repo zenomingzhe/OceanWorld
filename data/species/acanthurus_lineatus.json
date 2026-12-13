@@ -1,0 +1,76 @@
+{
+  "id": "acanthurus_lineatus",
+  "name_zh": "纵纹刺尾鱼",
+  "name_en": "Lined surgeonfish",
+  "name_latin": "Acanthurus lineatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "lineatus"
+  },
+  "base_mesh": "acanthurus_lineatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "h7",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FBD43C",
+    "secondary": "#2167C8",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    15
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25,
+    25
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察纵纹刺尾鱼的侧扁的椭圆形身体，再对照体表的纵纹。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型配色为黄色、蓝色、黑色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的纵纹刺尾鱼最大全长为 38 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.67,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1258"
+}

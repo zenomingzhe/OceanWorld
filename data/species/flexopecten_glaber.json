@@ -1,0 +1,79 @@
+{
+  "id": "flexopecten_glaber",
+  "edition": "shelf-1000",
+  "name_zh": "光滑扇形凹口扇贝",
+  "name_en": "Smooth scallop",
+  "name_latin": "Flexopecten glaber",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Pectinidae",
+    "genus": "Flexopecten",
+    "species": "glaber",
+    "class": "Bivalvia",
+    "order": "Pectinida"
+  },
+  "base_mesh": "flexopecten_glaber",
+  "body_plan": "brachiopod",
+  "atlas_profile": "scallop",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#946647",
+    "secondary": "#8452C3",
+    "accent": "#F9F9EE"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    215
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    6.1,
+    6.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看光滑扇形凹口扇贝的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "扇形贝壳上具有辐射肋",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "扇贝能通过快速开合贝壳短距离游动。",
+    "SeaLifeBase 收录的光滑扇形凹口扇贝最大壳长为 8.66 厘米。",
+    "光滑扇形凹口扇贝的记录水深为 0 至 215 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/89848"
+}

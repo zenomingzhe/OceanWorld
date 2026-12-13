@@ -1,0 +1,76 @@
+{
+  "id": "globicephala_melas",
+  "name_zh": "长肢领航鲸",
+  "name_en": "Long-finned pilot whale",
+  "name_latin": "Globicephala melas",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Delphinidae",
+    "genus": "Globicephala",
+    "species": "melas"
+  },
+  "base_mesh": "globicephala_melas",
+  "body_plan": "dolphin",
+  "atlas_profile": "porpoise",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    495.8,
+    495.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察长肢领航鲸的吻短，再对照身体两侧的颜色。",
+  "features": [
+    "吻短，前额圆钝",
+    "模型以黑色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "齿鲸用肺呼吸，背上的呼吸孔在潜水时关闭。",
+    "SeaLifeBase 收录的长肢领航鲸最大全长为 6.7 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69721&lang=English"
+}

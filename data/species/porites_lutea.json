@@ -1,0 +1,76 @@
+{
+  "id": "porites_lutea",
+  "name_zh": "黄滨珊瑚",
+  "name_en": "Hump coral",
+  "name_latin": "Porites lutea",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleractinia",
+    "family": "Poritidae",
+    "genus": "Porites",
+    "species": "lutea"
+  },
+  "base_mesh": "porites_lutea",
+  "body_plan": "coral_brain",
+  "atlas_profile": "boulder",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FBD43C",
+    "secondary": "#916446",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    59
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    89,
+    89
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黄滨珊瑚的群体成团块状，再对照体表的斑驳纹。",
+  "features": [
+    "群体成团块状，表面有密集小孔",
+    "模型配色为黄色、棕色、白色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "团块状珊瑚的表面分布着许多珊瑚虫，能从水中捕食。",
+    "黄滨珊瑚的学名是 Porites lutea，属名是 Porites，隶属 Poritidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=45721&lang=English"
+}

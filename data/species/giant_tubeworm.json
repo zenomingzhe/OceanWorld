@@ -1,0 +1,73 @@
+{
+  "id": "giant_tubeworm",
+  "name_zh": "巨型管虫",
+  "name_en": "Giant tubeworm",
+  "name_latin": "Riftia pachyptila",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Annelida",
+    "class": "Polychaeta",
+    "order": "Sabellida",
+    "family": "Siboglinidae",
+    "genus": "Riftia",
+    "species": "pachyptila"
+  },
+  "base_mesh": "giant_tubeworm",
+  "body_plan": "brachiopod",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#f4e5c9",
+    "secondary": "#d13b38",
+    "accent": "#ff532a"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    1900,
+    3600
+  ],
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    200,
+    200
+  ],
+  "size_basis": "model",
+  "observation_zh": "在热液区观察红色羽冠和白色硬管，哪部分会随水流摆动？",
+  "features": [
+    "白色硬管上端露出鲜红羽冠",
+    "许多个体会在热液喷口附近聚集"
+  ],
+  "fun_facts": [
+    "成体没有消化道，体内共生细菌利用硫化物提供的能量制造有机物。",
+    "喷口附近没有阳光，化能合成仍能为这里的食物网提供能量。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/giant-tubeworm/"
+}

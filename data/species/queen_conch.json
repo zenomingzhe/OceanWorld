@@ -1,0 +1,48 @@
+{
+  "id": "queen_conch",
+  "name_zh": "女王凤凰螺",
+  "name_en": "Queen conch",
+  "name_latin": "Aliger gigas",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Littorinimorpha",
+    "family": "Strombidae",
+    "genus": "Aliger",
+    "species": "gigas"
+  },
+  "base_mesh": "queen_conch",
+  "body_plan": "brachiopod",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#BC824E",
+    "secondary": "#FFE2C1",
+    "accent": "#F48892"
+  },
+  "habitat": ["seagrass_meadow"],
+  "depth_range_m": [0, 30],
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": ["章鱼", "海龟"],
+  "prey": ["藻类", "有机碎屑"],
+  "iucn": "NT",
+  "size_cm": [15, 30],
+  "observation_zh": "找到壳上的角状突起，以旁边的岩石为参照观察缓慢移动。",
+  "features": ["厚重的螺壳带有一排角状突起", "成体外唇宽大，内侧常呈粉红色", "两只眼睛长在可伸缩的眼柄上"],
+  "fun_facts": ["幼螺常在浅水海草床生活，取食藻类和有机碎屑。", "长到一定大小后，螺壳开口处会向外扩展，形成宽阔的外唇。"],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.04,
+    "alert_distance": 0,
+    "flee_speed_mult": 1
+  },
+  "sources": ["NOAA Fisheries", "SeaLifeBase"]
+}

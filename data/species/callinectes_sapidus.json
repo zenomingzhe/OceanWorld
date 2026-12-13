@@ -1,0 +1,76 @@
+{
+  "id": "callinectes_sapidus",
+  "name_zh": "蓝蟹",
+  "name_en": "Blue crab",
+  "name_latin": "Callinectes sapidus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Portunidae",
+    "genus": "Callinectes",
+    "species": "sapidus"
+  },
+  "base_mesh": "callinectes_sapidus",
+  "body_plan": "crab",
+  "atlas_profile": "swimcrab",
+  "atlas_pattern": "rim",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#2167C8",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    90
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    33.6,
+    33.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蓝蟹的甲壳向两侧延伸，再对照体表的镶边。",
+  "features": [
+    "甲壳向两侧延伸，末对足扁平",
+    "模型配色为灰绿色、蓝色、白色，留意镶边的分布"
+  ],
+  "fun_facts": [
+    "梭子蟹的末对步足像桨，可以帮助它游泳。",
+    "SeaLifeBase 收录的蓝蟹最大宽度为 22.7 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=26794&lang=English"
+}

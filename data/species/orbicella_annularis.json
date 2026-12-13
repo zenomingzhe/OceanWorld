@@ -1,0 +1,76 @@
+{
+  "id": "orbicella_annularis",
+  "name_zh": "环星珊瑚",
+  "name_en": "Carribean star coral",
+  "name_latin": "Orbicella annularis",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleractinia",
+    "family": "Merulinidae",
+    "genus": "Orbicella",
+    "species": "annularis"
+  },
+  "base_mesh": "orbicella_annularis",
+  "body_plan": "coral_brain",
+  "atlas_profile": "boulder",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#25CDB4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    73,
+    73
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察环星珊瑚的群体成团块状，再对照体表的点斑。",
+  "features": [
+    "群体成团块状，表面有密集小孔",
+    "模型配色为棕色、灰绿色、青绿色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "团块状珊瑚的表面分布着许多珊瑚虫，能从水中捕食。",
+    "环星珊瑚的学名是 Orbicella annularis，属名是 Orbicella，隶属 Merulinidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=46772&lang=English"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "lionfish",
+  "name_zh": "魔鬼蓑鲉",
+  "name_en": "Red lionfish",
+  "name_latin": "Pterois volitans",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Perciformes",
+    "family": "Scorpaenidae",
+    "genus": "Pterois",
+    "species": "volitans"
+  },
+  "base_mesh": "lionfish",
+  "variant": {
+    "scale": [0.8, 1.2],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 0.9,
+    "fin_scale": 1.4
+  },
+  "colors": {
+    "primary": "#B03A2E",
+    "secondary": "#F2E8DA",
+    "accent": "#5B241B"
+  },
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [1, 60],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["grouper", "whitetip_reef_shark"],
+  "prey": ["小型鱼类", "虾类"],
+  "iucn": "LC",
+  "size_cm": [25, 45],
+  "observation_zh": "沿着背部数长棘，再看条纹如何延伸到展开的胸鳍。",
+  "features": [
+    "俗称狮子鱼；体侧有红褐色与白色相间的垂直条纹",
+    "胸鳍宽大呈扇形，鳍条细长如羽毛",
+    "背鳍棘长而尖锐，遇敌时竖立",
+    "头部有皮瓣，体表无明显鳞片"
+  ],
+  "fun_facts": [
+    "狮子鱼的背鳍棘基部有毒腺，被刺中会剧痛，伤口可能肿胀、恶心，严重时需就医。",
+    "狮子鱼捕食时张开宽大的胸鳍把小鱼逼进角落，再一口吞下。",
+    "狮子鱼原产于印度-太平洋，被带入大西洋后成为当地入侵物种，对珊瑚礁鱼类造成威胁。"
+  ],
+  "behavior": {
+    "school_radius": 1.5,
+    "max_speed": 1.0,
+    "alert_distance": 3.5,
+    "flee_speed_mult": 1.8
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

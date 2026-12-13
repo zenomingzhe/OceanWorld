@@ -1,0 +1,77 @@
+{
+  "id": "moorish_idol",
+  "name_zh": "镰鱼",
+  "name_en": "Moorish idol",
+  "name_latin": "Zanclus cornutus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Acanthuriformes",
+    "family": "Zanclidae",
+    "genus": "Zanclus",
+    "species": "cornutus"
+  },
+  "base_mesh": "moorish_idol",
+  "body_plan": "fish_disc",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FFE160",
+    "secondary": "#FFEDD1",
+    "accent": "#121822"
+  },
+  "habitat": [
+    "coral_reef",
+    "rocky_reef"
+  ],
+  "depth_range_m": [
+    0,
+    182
+  ],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [
+    "海绵",
+    "藻类",
+    "小型底栖动物"
+  ],
+  "iucn": "LC",
+  "size_cm": [
+    15,
+    23
+  ],
+  "observation_zh": "从吻端看到尾鳍，留意从背鳍向后拖出的白色长丝。",
+  "features": [
+    "侧扁的高体上排列着黑白黄相间的色带",
+    "吻部向前突出，背鳍前部向后延伸成细长的镰状丝"
+  ],
+  "fun_facts": [
+    "也常被称为角蝶鱼。细长的吻便于从礁石缝隙中取食。",
+    "对照钻嘴鱼，看看两种长吻鱼的背鳍有什么不同。"
+  ],
+  "behavior": {
+    "school_radius": 2.1,
+    "max_speed": 1.25,
+    "alert_distance": 4,
+    "flee_speed_mult": 1.3
+  },
+  "sources": [
+    "FishBase"
+  ],
+  "source_url": "https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=570&genusname=Zanclus&speciesname=cornutus"
+}

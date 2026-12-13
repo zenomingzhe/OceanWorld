@@ -1,0 +1,79 @@
+{
+  "id": "acanthurus_albipectoralis",
+  "edition": "shelf-1000",
+  "name_zh": "白胸鳍刺尾鱼",
+  "name_en": "Whitefin surgeonfish",
+  "name_latin": "Acanthurus albipectoralis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "albipectoralis",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "acanthurus_albipectoralis",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#171E2E",
+    "secondary": "#F6F0E0",
+    "accent": "#F9A65D"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    5,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    23.1,
+    23.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看白胸鳍刺尾鱼的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的白胸鳍刺尾鱼最大全长为 33 厘米。",
+    "白胸鳍刺尾鱼的记录水深为 5 至 20 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.52,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/13770"
+}

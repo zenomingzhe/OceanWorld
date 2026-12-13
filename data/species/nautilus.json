@@ -1,0 +1,57 @@
+{
+  "id": "nautilus",
+  "name_zh": "鹦鹉螺",
+  "name_en": "Chambered nautilus",
+  "name_latin": "Nautilus pompilius",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Nautilida",
+    "family": "Nautilidae",
+    "genus": "Nautilus",
+    "species": "pompilius"
+  },
+  "base_mesh": "nautilus",
+  "variant": {
+    "scale": [0.9, 1.15],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#F0E4CC",
+    "secondary": "#8A3A2C",
+    "accent": "#C9A26B"
+  },
+  "habitat": ["deep_sea", "coral_reef"],
+  "depth_range_m": [0, 750],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["common_octopus", "grouper"],
+  "prey": ["crustaceans", "carrion"],
+  "iucn": "EN",
+  "size_cm": [15, 25],
+  "observation_zh": "转动模型看螺壳纹路，再找到触手伸出的壳口。",
+  "features": [
+    "螺旋状外壳，壳径约 15–25 厘米",
+    "壳表有红褐色放射状条纹",
+    "约有 90 条没有吸盘的触手",
+    "针孔状眼睛，视力很弱"
+  ],
+  "fun_facts": [
+    "鹦鹉螺没有墨囊，遇到危险时会缩回壳内，并用特化的触手覆盖壳口。",
+    "壳内被分隔成多个气室，它通过虹吸管调节气体与液体的比例来控制浮力、实现垂直移动。",
+    "鹦鹉螺常沿礁坡近底活动，夜间可以移到较浅处寻找食物，也会取食腐肉。"
+  ],
+  "behavior": {
+    "school_radius": 1.0,
+    "max_speed": 0.3,
+    "alert_distance": 2.0,
+    "flee_speed_mult": 1.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN", "NOAA Fisheries"]
+}

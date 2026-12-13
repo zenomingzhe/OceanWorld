@@ -1,0 +1,58 @@
+{
+  "id": "blue_ringed_octopus",
+  "name_zh": "蓝环章鱼",
+  "name_en": "Greater blue-ringed octopus",
+  "name_latin": "Hapalochlaena lunulata",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "family": "Octopodidae",
+    "genus": "Hapalochlaena",
+    "species": "lunulata"
+  },
+  "base_mesh": "blue_ringed_octopus",
+  "body_plan": "octopus",
+  "variant": {
+    "scale": [0.85, 1.15],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "rounded",
+    "body_ratio": 0.9,
+    "fin_scale": 0.8
+  },
+  "colors": {
+    "primary": "#C8A44A",
+    "secondary": "#1F4FA5",
+    "accent": "#F2E8CC"
+  },
+  "habitat": ["coral_reef", "rocky_reef", "shallow_lagoon"],
+  "depth_range_m": [0, 50],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["grouper", "giant_moray"],
+  "prey": ["shrimp", "crabs"],
+  "iucn": "NE",
+  "size_cm": [12, 20],
+  "observation_zh": "沿着一条腕从根部看到末端，找出蓝环的分布。",
+  "features": [
+    "体表黄褐色，受威胁时蓝色环纹会变得鲜艳醒目",
+    "体型很小，臂展约 12–20 厘米",
+    "皮肤可快速变色，善于在礁石间隐蔽",
+    "常躲在礁石缝隙、空壳或碎石堆中"
+  ],
+  "fun_facts": [
+    "蓝环章鱼的唾液含河鲀毒素（TTX），能阻断神经细胞的钠离子通道，目前没有抗毒血清。",
+    "被它咬到往往感觉不到疼痛，但毒素可导致呼吸麻痹，必须立即就医。",
+    "蓝环是警戒色，只有在受到威胁时才会闪亮显示。"
+  ],
+  "behavior": {
+    "school_radius": 0.5,
+    "max_speed": 0.3,
+    "alert_distance": 1.0,
+    "flee_speed_mult": 1.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "doryteuthis_pleii",
+  "edition": "shelf-1000",
+  "name_zh": "细柔枪乌贼",
+  "name_en": "Slender inshore squid",
+  "name_latin": "Doryteuthis pleii",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Loliginidae",
+    "genus": "Doryteuthis",
+    "species": "pleii",
+    "class": "Cephalopoda",
+    "order": "Myopsida"
+  },
+  "base_mesh": "doryteuthis_pleii",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "squid",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#A96949",
+    "secondary": "#F1D7B3",
+    "accent": "#62313B"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    370
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    40.9,
+    40.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看细柔枪乌贼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "外套膜细长，末端有成对的鳍",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鱿鱼有八条腕和两条捕食用的触腕。",
+    "SeaLifeBase 收录的细柔枪乌贼最大外套膜长为 35 厘米。",
+    "细柔枪乌贼的记录水深为 0 至 370 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.65,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/57478"
+}

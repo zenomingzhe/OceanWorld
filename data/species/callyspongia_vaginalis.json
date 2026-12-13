@@ -1,0 +1,78 @@
+{
+  "id": "callyspongia_vaginalis",
+  "name_zh": "管状海绵",
+  "name_en": "Branching vase sponge",
+  "name_latin": "Callyspongia vaginalis",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Porifera",
+    "class": "Demospongiae",
+    "order": "Haplosclerida",
+    "family": "Callyspongiidae",
+    "genus": "Callyspongia",
+    "species": "vaginalis"
+  },
+  "base_mesh": "callyspongia_vaginalis",
+  "body_plan": "coral_brain",
+  "atlas_profile": "sponge",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#8050BD",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sponge_garden",
+    "rocky_reef",
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    2,
+    70
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22.2,
+    22.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察管状海绵的顶部有明显的出水口，再对照体表的点斑。",
+  "features": [
+    "顶部有明显的出水口",
+    "模型配色为蓝灰色、紫色、白色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "海绵让水流通过体内的通道，从水中过滤微小食物。",
+    "SeaLifeBase 收录的管状海绵最大高度为 30 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=51432&lang=English"
+}

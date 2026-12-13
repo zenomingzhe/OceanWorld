@@ -1,0 +1,80 @@
+{
+  "id": "hypoplectrodes_maccullochi",
+  "edition": "shelf-1000",
+  "name_zh": "马氏穴鮨",
+  "name_en": "Halfbanded seaperch",
+  "name_latin": "Hypoplectrodes maccullochi",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Anthiadidae",
+    "genus": "Hypoplectrodes",
+    "species": "maccullochi",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "hypoplectrodes_maccullochi",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "school",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#7C4DB8",
+    "secondary": "#F9D63C",
+    "accent": "#E0BE35"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    31.5,
+    31.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看马氏穴鮨的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "尾鳍分叉，身体小而侧扁",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "花鮨常在礁坡上方的水流中截取浮游动物。",
+    "FishBase 收录的马氏穴鮨最大全长为 45 厘米。",
+    "马氏穴鮨的记录水深为 1 至 50 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.58,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/15095"
+}

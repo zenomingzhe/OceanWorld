@@ -1,0 +1,80 @@
+{
+  "id": "melichthys_vidua",
+  "edition": "shelf-1000",
+  "name_zh": "黑边角鳞鲀",
+  "name_en": "Pinktail triggerfish",
+  "name_latin": "Melichthys vidua",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Balistidae",
+    "genus": "Melichthys",
+    "species": "vidua",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "melichthys_vidua",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#20232D",
+    "secondary": "#F98826",
+    "accent": "#E79654"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    28.0,
+    28.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黑边角鳞鲀的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的黑边角鳞鲀最大全长为 40 厘米。",
+    "黑边角鳞鲀的记录水深为 0 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.56,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5838"
+}

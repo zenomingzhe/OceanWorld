@@ -1,0 +1,76 @@
+{
+  "id": "hydrophis_curtus",
+  "name_zh": "短尾海蛇",
+  "name_en": "Hardwicke's spine-bellied seasnake",
+  "name_latin": "Hydrophis curtus",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Not assigned",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Hydrophis",
+    "species": "curtus"
+  },
+  "base_mesh": "hydrophis_curtus",
+  "body_plan": "sea_snake",
+  "atlas_profile": "snake",
+  "atlas_pattern": "v16",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#192132",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    38
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    100,
+    100
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察短尾海蛇的侧扁尾部，跟随它上浮换气，再看身体如何弯曲下潜。",
+  "features": [
+    "尾端侧扁呈桨状",
+    "模型配色为灰绿色、黑色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "海蛇以肺呼吸，在水中游动时用扁尾帮助推进。",
+    "SeaLifeBase 收录的短尾海蛇最大吻肛长为 1.28 米。测量时不计尾长。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.34,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83966&lang=English"
+}

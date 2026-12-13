@@ -1,0 +1,76 @@
+{
+  "id": "hydrophis_platura",
+  "name_zh": "长吻海蛇",
+  "name_en": "Pelagic sea snake",
+  "name_latin": "Hydrophis platura",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Not assigned",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Hydrophis",
+    "species": "platura"
+  },
+  "base_mesh": "hydrophis_platura",
+  "body_plan": "sea_snake",
+  "atlas_profile": "snake",
+  "atlas_pattern": "belly",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#FBD43C",
+    "accent": "#FBDE6D"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    38
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    90,
+    90
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察长吻海蛇的侧扁尾部，跟随它上浮换气，再看身体如何弯曲下潜。",
+  "features": [
+    "尾端侧扁呈桨状",
+    "模型配色为黑色、黄色，留意腹部色带的分布"
+  ],
+  "fun_facts": [
+    "这种海蛇能随海流漂移，常在海面附近活动，也需要浮出水面呼吸。",
+    "SeaLifeBase 收录的长吻海蛇最大吻肛长为 1.13 米。测量时不计尾长。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.25,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=67462&lang=English"
+}

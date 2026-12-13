@@ -1,0 +1,75 @@
+{
+  "id": "pink_urchin",
+  "name_zh": "脆壳粉海胆",
+  "name_en": "Fragile pink sea urchin",
+  "name_latin": "Strongylocentrotus fragilis",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "family": "Strongylocentrotidae",
+    "genus": "Strongylocentrotus",
+    "species": "fragilis"
+  },
+  "base_mesh": "pink_urchin",
+  "body_plan": "sea_urchin",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#da8295",
+    "secondary": "#94425b",
+    "accent": "#ffe2ba"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    100,
+    1000
+  ],
+  "activity": "cathemeral",
+  "diet": "detritivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "海带碎屑"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    10,
+    10
+  ],
+  "size_basis": "model",
+  "observation_zh": "注意浅色短棘之间露出的粉色外壳。",
+  "features": [
+    "粉色球壳上密布浅色短棘",
+    "壳比许多其他海胆更薄"
+  ],
+  "fun_facts": [
+    "浅水的海带碎片沉到海底后，能成为这种海胆的食物。",
+    "海胆的硬壳由许多小骨板组成，棘附着在壳上。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.02,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/fragile-pink-sea-urchin/"
+}

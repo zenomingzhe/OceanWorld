@@ -1,0 +1,82 @@
+{
+  "id": "epinephelus_flavocaeruleus",
+  "edition": "shelf-1000",
+  "name_zh": "黄鳍石斑鱼",
+  "name_en": "Blue-and-yellow grouper",
+  "name_latin": "Epinephelus flavocaeruleus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "flavocaeruleus",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "epinephelus_flavocaeruleus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 40.0
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#5A665F",
+    "secondary": "#F6C135",
+    "accent": "#192233"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    10,
+    150
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    45.0,
+    45.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黄鳍石斑鱼的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的黄鳍石斑鱼最大全长为 90 厘米。",
+    "黄鳍石斑鱼的记录水深为 10 至 150 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.68,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7345"
+}

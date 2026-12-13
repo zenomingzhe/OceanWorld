@@ -1,0 +1,80 @@
+{
+  "id": "mirolabrichthys_pascalus",
+  "edition": "shelf-1000",
+  "name_zh": "叉尾异唇鱼",
+  "name_en": "Amethyst anthias",
+  "name_latin": "Mirolabrichthys pascalus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Anthiadidae",
+    "genus": "Mirolabrichthys",
+    "species": "pascalus",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "mirolabrichthys_pascalus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "school",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#764AAF",
+    "secondary": "#E6C237",
+    "accent": "#F9DF3F"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    70
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.0,
+    14.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看叉尾异唇鱼的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "尾鳍分叉，身体小而侧扁",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "花鮨常在礁坡上方的水流中截取浮游动物。",
+    "FishBase 收录的叉尾异唇鱼最大全长为 20 厘米。",
+    "叉尾异唇鱼的记录水深为 0 至 70 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6934"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "centropyge_acanthops",
+  "edition": "shelf-1000",
+  "name_zh": "荆眼刺尻鱼",
+  "name_en": "Orangeback angelfish",
+  "name_latin": "Centropyge acanthops",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacanthidae",
+    "genus": "Centropyge",
+    "species": "acanthops",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "centropyge_acanthops",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "dwarf",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F0CB39",
+    "secondary": "#2169CC",
+    "accent": "#F9D73C"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    6,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.6,
+    5.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看荆眼刺尻鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "小型高身鱼，背鳍连续",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "小型神仙鱼常在礁石缝隙附近寻找食物和庇护。",
+    "FishBase 收录的荆眼刺尻鱼最大全长为 8 厘米。",
+    "荆眼刺尻鱼的记录水深为 6 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/9222"
+}

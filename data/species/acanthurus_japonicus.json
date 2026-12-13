@@ -1,0 +1,76 @@
+{
+  "id": "acanthurus_japonicus",
+  "name_zh": "日本刺尾鱼",
+  "name_en": "Japan surgeonfish",
+  "name_latin": "Acanthurus japonicus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "japonicus"
+  },
+  "base_mesh": "acanthurus_japonicus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "cheek",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#F6F4E4",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    17,
+    17
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察日本刺尾鱼的侧扁的椭圆形身体，再对照体表的颊纹。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型配色为棕色、白色、黄色，留意颊纹的分布"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的日本刺尾鱼最大全长为 23 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.59,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/23375"
+}

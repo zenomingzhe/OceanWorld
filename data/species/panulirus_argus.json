@@ -1,0 +1,77 @@
+{
+  "id": "panulirus_argus",
+  "name_zh": "加勒比龙虾",
+  "name_en": "Caribbean spiny lobster",
+  "name_latin": "Panulirus argus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Palinuridae",
+    "genus": "Panulirus",
+    "species": "argus"
+  },
+  "base_mesh": "panulirus_argus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "lobster",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#F6F4E4",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    90
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    20,
+    20
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察加勒比龙虾的长触角向前伸展，再对照体表的点斑。",
+  "features": [
+    "长触角向前伸展，腹部分节",
+    "模型配色为棕色、白色、黄色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "龙虾用长触角探索前方，也能突然屈腹向后逃离。",
+    "SeaLifeBase 收录的加勒比龙虾最大全长为 45 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=26102&lang=English"
+}

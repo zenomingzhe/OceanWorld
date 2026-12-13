@@ -1,0 +1,34 @@
+{
+  "id": "harbor_seal",
+  "name_zh": "港海豹",
+  "name_en": "Harbor seal",
+  "name_latin": "Phoca vitulina",
+  "group": "mammalia",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Mammalia", "order": "Carnivora", "family": "Phocidae", "genus": "Phoca", "species": "vitulina"},
+  "base_mesh": "pinniped",
+  "variant": {"scale": [0.9, 1.15], "hue_shift": [-0.05, 0.05], "tail_type": "fan", "body_ratio": 0.95, "fin_scale": 0.9},
+  "colors": {"primary": "#8B8276", "secondary": "#C7BEAF", "accent": "#4A443C"},
+  "habitat": ["open_ocean", "estuary", "rocky_reef", "sandy_flat"],
+  "depth_range_m": [0, 200],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["orca", "大白鲨"],
+  "prey": ["atlantic_herring", "sardine", "squid", "common_octopus"],
+  "iucn": "LC",
+  "size_cm": [120, 190],
+  "observation_zh": "看身体后半段怎样左右摆动，再对照海狮的长前鳍肢。",
+  "features": [
+    "体表灰褐色至浅灰色，密布深色斑点",
+    "没有外耳廓，头部圆滑",
+    "前后肢均为鳍状，后肢向后伸展",
+    "体形纺锤状，成年体长 1.2–1.9 米"
+  ],
+  "fun_facts": [
+    "在陆地上只能靠身体蠕动前进，在水中却十分灵活，可潜至 200 米深。",
+    "每年秋季换毛，换毛期间需要长时间停留在岸上。",
+    "幼崽出生后几小时就能下水游泳，哺乳期约 4 周。"
+  ],
+  "behavior": {"school_radius": 5.0, "max_speed": 5.0, "alert_distance": 15.0, "flee_speed_mult": 3.0},
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

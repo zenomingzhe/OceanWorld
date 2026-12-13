@@ -1,0 +1,57 @@
+{
+  "id": "comb_jelly",
+  "name_zh": "淡海栉水母",
+  "name_en": "Sea walnut",
+  "name_latin": "Mnemiopsis leidyi",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Ctenophora",
+    "class": "Tentaculata",
+    "order": "Lobata",
+    "family": "Bolinopsidae",
+    "genus": "Mnemiopsis",
+    "species": "leidyi"
+  },
+  "base_mesh": "ctenophore",
+  "variant": {
+    "scale": [0.8, 1.1],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#D3EDE7",
+    "secondary": "#8FBFC7",
+    "accent": "#6FB6D9"
+  },
+  "habitat": ["estuary", "shallow_lagoon"],
+  "depth_range_m": [0, 30],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "large_herd",
+  "predators": ["瓜水母"],
+  "prey": ["浮游动物", "鱼卵", "鱼苗"],
+  "iucn": "NE",
+  "size_cm": [3, 12],
+  "observation_zh": "沿栉板追踪彩光，再和海月水母的伞缘收缩比较。",
+  "features": [
+    "身体半透明、略呈瓜形，可透见内部结构",
+    "体表有 8 列纵向栉板，纤毛摆动时呈现彩虹色反光",
+    "口端有两个大而透明的口叶，游泳时像耳朵一样摆动",
+    "夜间受扰动时可发出蓝绿色荧光"
+  ],
+  "fun_facts": [
+    "栉水母不是水母：它属于栉水母动物门，没有刺细胞，靠身体上 8 列由融合纤毛构成的栉板划水前进。",
+    "淡海栉水母随压载水进入黑海后大量繁殖，捕食鱼卵和鱼苗，曾造成当地渔业严重减产；后来另一种栉水母瓜水母（Beroe）随船到来，成为它的主要捕食者。",
+    "受扰动时，栉板上的纤毛会反射出彩虹般的闪光，身体也会发出蓝绿色生物荧光。"
+  ],
+  "behavior": {
+    "school_radius": 3.0,
+    "max_speed": 0.05,
+    "alert_distance": 0.5,
+    "flee_speed_mult": 1.1
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "OBIS"]
+}

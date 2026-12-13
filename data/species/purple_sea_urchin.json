@@ -1,0 +1,48 @@
+{
+  "id": "purple_sea_urchin",
+  "name_zh": "太平洋紫海胆",
+  "name_en": "Purple sea urchin",
+  "name_latin": "Strongylocentrotus purpuratus",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "family": "Strongylocentrotidae",
+    "genus": "Strongylocentrotus",
+    "species": "purpuratus"
+  },
+  "base_mesh": "purple_sea_urchin",
+  "body_plan": "sea_urchin",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#622992",
+    "secondary": "#9E65C0",
+    "accent": "#C58FEA"
+  },
+  "habitat": ["rocky_reef"],
+  "depth_range_m": [0, 70],
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": ["california_sheephead", "海獭"],
+  "prey": ["巨藻", "附生藻"],
+  "iucn": "NE",
+  "size_cm": [5, 10],
+  "observation_zh": "从侧面观察棘刺的长短，再从上方看它们的放射状排列。",
+  "features": ["外壳圆而略扁", "密集的紫色短棘向外辐射", "棘之间伸出纤细的管足"],
+  "fun_facts": ["紫海胆会用管足和棘抓住漂来的海藻。", "它的口位于身体下方，五枚牙齿可以刮取岩石表面的藻类。"],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.018,
+    "alert_distance": 0,
+    "flee_speed_mult": 1
+  },
+  "sources": ["Monterey Bay Aquarium", "SeaLifeBase"]
+}

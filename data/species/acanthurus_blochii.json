@@ -1,0 +1,79 @@
+{
+  "id": "acanthurus_blochii",
+  "edition": "shelf-1000",
+  "name_zh": "布氏刺尾鱼",
+  "name_en": "Ringtail surgeonfish",
+  "name_latin": "Acanthurus blochii",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "blochii",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "acanthurus_blochii",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#171E2E",
+    "secondary": "#F4F2E2",
+    "accent": "#F9AA60"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    2,
+    15
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35.3,
+    35.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看布氏刺尾鱼的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的布氏刺尾鱼最大标准体长为 45 厘米。",
+    "布氏刺尾鱼的记录水深为 2 至 15 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.61,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4750"
+}

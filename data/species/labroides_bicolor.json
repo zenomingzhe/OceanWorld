@@ -1,0 +1,76 @@
+{
+  "id": "labroides_bicolor",
+  "name_zh": "双色裂唇鱼",
+  "name_en": "Bicolor cleaner wrasse",
+  "name_latin": "Labroides bicolor",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Labridae",
+    "genus": "Labroides",
+    "species": "bicolor"
+  },
+  "base_mesh": "labroides_bicolor",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "cleaner",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#2167C8",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11.1,
+    11.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察双色裂唇鱼的身形细长，再对照体表的渐变。",
+  "features": [
+    "身形细长，口小而前伸",
+    "模型配色为黑色、蓝色、黄色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "清洁鱼会取食来访鱼类体表的寄生物。",
+    "FishBase 收录的双色裂唇鱼最大全长为 15 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5650"
+}

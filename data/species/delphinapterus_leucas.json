@@ -1,0 +1,76 @@
+{
+  "id": "delphinapterus_leucas",
+  "name_zh": "白鲸",
+  "name_en": "Beluga",
+  "name_latin": "Delphinapterus leucas",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Monodontidae",
+    "genus": "Delphinapterus",
+    "species": "leucas"
+  },
+  "base_mesh": "delphinapterus_leucas",
+  "body_plan": "dolphin",
+  "atlas_profile": "beluga",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#B7C5CA",
+    "accent": "#B7C5CA"
+  },
+  "habitat": [
+    "polar"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    430,
+    430
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察白鲸的头部圆隆，再对照身体两侧的颜色。",
+  "features": [
+    "头部圆隆，缺少高背鳍",
+    "模型以白色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "白鲸幼年时体色较深，长大后逐渐变浅。",
+    "SeaLifeBase 收录的白鲸最大全长为 5.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69408&lang=English"
+}

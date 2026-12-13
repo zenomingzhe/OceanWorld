@@ -1,0 +1,56 @@
+{
+  "id": "yellow_tang",
+  "name_zh": "黄高鳍刺尾鱼",
+  "name_en": "Yellow tang",
+  "name_latin": "Zebrasoma flavescens",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Zebrasoma",
+    "species": "flavescens"
+  },
+  "base_mesh": "fish_disc",
+  "variant": {
+    "scale": [0.8, 1.15],
+    "hue_shift": [-0.04, 0.04],
+    "tail_type": "fan",
+    "body_ratio": 0.9,
+    "fin_scale": 1.2
+  },
+  "colors": {
+    "primary": "#F7D117",
+    "secondary": "#FFF2A8",
+    "accent": "#FFFFFF"
+  },
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [1, 60],
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "school",
+  "predators": ["grouper", "giant_moray"],
+  "prey": ["底栖藻类"],
+  "iucn": "LC",
+  "size_cm": [10, 20],
+  "observation_zh": "从侧面看圆盘状躯体，再从正前方看身体有多薄。",
+  "features": [
+    "全身鲜黄色，体侧扁呈圆盘形",
+    "吻部前突、口小，适合啄食礁石表面的藻类",
+    "背鳍高而宽，几乎覆盖整个背部边缘",
+    "尾柄两侧各有一枚白色骨质尾棘，尾鳍截形略圆"
+  ],
+  "fun_facts": [
+    "黄高鳍刺尾鱼每天啄食礁石上的藻类，能防止藻类过度覆盖珊瑚。",
+    "它的白色尾棘锋利，受惊或争夺领域时会竖尾划向对手。"
+  ],
+  "behavior": {
+    "school_radius": 3.0,
+    "max_speed": 1.2,
+    "alert_distance": 3.5,
+    "flee_speed_mult": 2.3
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

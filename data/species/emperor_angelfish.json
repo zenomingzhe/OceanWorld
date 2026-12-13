@@ -1,0 +1,58 @@
+{
+  "id": "emperor_angelfish",
+  "name_zh": "主刺盖鱼",
+  "name_en": "Emperor angelfish",
+  "name_latin": "Pomacanthus imperator",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Chaetodontiformes",
+    "family": "Pomacanthidae",
+    "genus": "Pomacanthus",
+    "species": "imperator"
+  },
+  "base_mesh": "emperor_angelfish",
+  "body_plan": "fish_lateral_compressed",
+  "variant": {
+    "scale": [0.85, 1.3],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 1.1,
+    "fin_scale": 1.15
+  },
+  "colors": {
+    "primary": "#1F3F8F",
+    "secondary": "#F2C230",
+    "accent": "#0F1720"
+  },
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [1, 100],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper", "whitetip_reef_shark"],
+  "prey": ["海绵", "被囊动物", "底栖藻类"],
+  "iucn": "LC",
+  "size_cm": [20, 40],
+  "observation_zh": "从眼部深色带往后看，观察蓝黄条纹在背鳍附近的走向。",
+  "features": [
+    "俗称皇帝神仙；成鱼体侧有蓝黄相间的波浪状纵纹，图案复杂",
+    "成鱼眼后有一块深蓝色斑块，鳃盖后缘呈亮蓝色",
+    "背鳍与臀鳍深蓝色并带黄色边缘，尾鳍黄色",
+    "幼鱼体色深蓝，体侧有白色同心环纹"
+  ],
+  "fun_facts": [
+    "皇帝神仙幼鱼与成鱼体色差别极大，幼鱼是深蓝底带白色同心环，长大后变成蓝黄波浪纹。",
+    "成鱼用坚硬的牙齿啃食海绵和被囊动物，也会啄食礁石上的藻类。",
+    "皇帝神仙是珊瑚礁中体型最大的神仙鱼之一，成鱼体长可达 40 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 2.0,
+    "max_speed": 1.2,
+    "alert_distance": 4.0,
+    "flee_speed_mult": 2.5
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

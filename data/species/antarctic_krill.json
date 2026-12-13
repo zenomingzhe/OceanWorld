@@ -1,0 +1,59 @@
+{
+  "id": "antarctic_krill",
+  "name_zh": "南极磷虾",
+  "name_en": "Antarctic krill",
+  "name_latin": "Euphausia superba",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Euphausiacea",
+    "family": "Euphausiidae",
+    "genus": "Euphausia",
+    "species": "superba"
+  },
+  "base_mesh": "antarctic_krill",
+  "body_plan": "shrimp_lobster",
+  "variant": {
+    "scale": [0.7, 0.9],
+    "hue_shift": [-0.04, 0.04],
+    "tail_type": "fan",
+    "body_ratio": 1.4,
+    "fin_scale": 1.1
+  },
+  "colors": {
+    "primary": "#E8B3A8",
+    "secondary": "#B03A2E",
+    "accent": "#141420"
+  },
+  "habitat": ["polar", "open_ocean"],
+  "depth_range_m": [0, 300],
+  "activity": "nocturnal",
+  "diet": "planktivore",
+  "social": "large_herd",
+  "predators": ["blue_whale", "humpback_whale", "lanternfish", "squid"],
+  "prey": ["硅藻", "浮游植物", "浮游动物"],
+  "iucn": "LC",
+  "size_cm": [4, 6],
+  "observation_zh": "观察虾群里单只磷虾的腹部和足，它们怎样配合摆动？",
+  "features": [
+    "身体半透明略带粉红色，体表散布红色斑点",
+    "复眼大而黑，长在可转动的眼柄上",
+    "腹部腹面有成对的发光器，可发出蓝绿色光",
+    "胸足细密如梳，用来滤食水中的浮游植物",
+    "成群密集时，海面会显现大片红色或褐色的磷虾群"
+  ],
+  "fun_facts": [
+    "南极磷虾能结成直径数百米、密度极高的巨大群体，是蓝鲸等鲸类的主要食物。",
+    "它们的总生物量估计可达数亿吨，是南大洋食物网的核心环节。",
+    "磷虾白天待在较深的水层，夜间上浮到表层觅食，参与全球规模最大的昼夜垂直迁移之一。"
+  ],
+  "behavior": {
+    "school_radius": 30.0,
+    "max_speed": 0.1,
+    "alert_distance": 2.0,
+    "flee_speed_mult": 1.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

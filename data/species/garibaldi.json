@@ -1,0 +1,48 @@
+{
+  "id": "garibaldi",
+  "name_zh": "加州金色雀鲷",
+  "name_en": "Garibaldi",
+  "name_latin": "Hypsypops rubicundus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Perciformes",
+    "family": "Pomacentridae",
+    "genus": "Hypsypops",
+    "species": "rubicundus"
+  },
+  "base_mesh": "garibaldi",
+  "body_plan": "fish_lateral_compressed",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F25A0C",
+    "secondary": "#FFA020",
+    "accent": "#FFBE42"
+  },
+  "habitat": ["rocky_reef"],
+  "depth_range_m": [1, 30],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["大型鱼类"],
+  "prey": ["海绵", "小型无脊椎动物"],
+  "iucn": "LC",
+  "size_cm": [18, 35],
+  "observation_zh": "比较橙色背鳍和尾鳍的外形，留意它出没的岩礁。",
+  "features": ["成鱼全身鲜橙色", "体高而侧扁，背鳍连成一片", "尾鳍末端浅叉"],
+  "fun_facts": ["雄鱼会在岩石上清理出藻类筑成的巢，并守护其中的鱼卵。", "幼鱼身上的蓝色斑点会随成长逐渐消退。"],
+  "behavior": {
+    "school_radius": 4,
+    "max_speed": 0.85,
+    "alert_distance": 2,
+    "flee_speed_mult": 1.65
+  },
+  "sources": ["Monterey Bay Aquarium", "FishBase"]
+}

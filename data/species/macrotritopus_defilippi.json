@@ -1,0 +1,80 @@
+{
+  "id": "macrotritopus_defilippi",
+  "edition": "shelf-1000",
+  "name_zh": "大臂蛸",
+  "name_en": "Lilliput longarm octopus",
+  "name_latin": "Macrotritopus defilippi",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Octopodidae",
+    "genus": "Macrotritopus",
+    "species": "defilippi",
+    "class": "Cephalopoda",
+    "order": "Octopoda"
+  },
+  "base_mesh": "macrotritopus_defilippi",
+  "body_plan": "octopus",
+  "atlas_profile": "octopus",
+  "atlas_pattern": "mottled",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B6714F",
+    "secondary": "#D1BB9B",
+    "accent": "#63313B"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    5,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    19.5,
+    19.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看大臂蛸的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "八条腕围绕口部展开",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "章鱼的腕上有吸盘，能探查缝隙并抓取食物。",
+    "SeaLifeBase 收录的大臂蛸最大外套膜长为 9 厘米。",
+    "大臂蛸的记录水深为 5 至 200 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.5,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/58209"
+}

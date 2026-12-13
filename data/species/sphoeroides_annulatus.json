@@ -1,0 +1,80 @@
+{
+  "id": "sphoeroides_annulatus",
+  "edition": "shelf-1000",
+  "name_zh": "黑点圆鲀",
+  "name_en": "Bullseye puffer",
+  "name_latin": "Sphoeroides annulatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Tetraodontidae",
+    "genus": "Sphoeroides",
+    "species": "annulatus",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "sphoeroides_annulatus",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "puffer",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#936547",
+    "secondary": "#21242F",
+    "accent": "#616E66"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    10,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    18.0,
+    18.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黑点圆鲀的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "吻部钝圆，身体浑厚",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲀鱼遇险时能吞入水使身体膨胀。",
+    "FishBase 收录的黑点圆鲀最大全长为 44 厘米。",
+    "黑点圆鲀的记录水深为 10 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.49,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4293"
+}

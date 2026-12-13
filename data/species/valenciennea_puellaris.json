@@ -1,0 +1,76 @@
+{
+  "id": "valenciennea_puellaris",
+  "name_zh": "橙点凡塘鳢",
+  "name_en": "Maiden goby",
+  "name_latin": "Valenciennea puellaris",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Gobiiformes",
+    "family": "Gobiidae",
+    "genus": "Valenciennea",
+    "species": "puellaris"
+  },
+  "base_mesh": "valenciennea_puellaris",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "goby",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#FF8726",
+    "accent": "#25CDB4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    2,
+    84
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.8,
+    14.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察橙点凡塘鳢的身形较小，再对照体表的点斑。",
+  "features": [
+    "身形较小，腹部靠近底质",
+    "模型配色为白色、橙色、青绿色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "注意鱼与底质之间的间距，近底生活的鱼常在短游后停留。",
+    "FishBase 收录的橙点凡塘鳢最大标准体长为 20 厘米。标准体长量到尾鳍基部。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7246"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "gymnothorax_undulatus",
+  "name_zh": "波纹裸胸鳝",
+  "name_en": "Undulated moray",
+  "name_latin": "Gymnothorax undulatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Anguilliformes",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "undulatus"
+  },
+  "base_mesh": "gymnothorax_undulatus",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "maze",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    110
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    111,
+    111
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察波纹裸胸鳝的身体呈长带状，再对照体表的曲线纹。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型配色为灰绿色、黑色、白色，留意曲线纹的分布"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的波纹裸胸鳝最大全长为 1.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.44,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4905"
+}

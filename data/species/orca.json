@@ -1,0 +1,34 @@
+{
+  "id": "orca",
+  "name_zh": "虎鲸",
+  "name_en": "Killer whale",
+  "name_latin": "Orcinus orca",
+  "group": "mammalia",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Mammalia", "order": "Cetartiodactyla", "family": "Delphinidae", "genus": "Orcinus", "species": "orca"},
+  "base_mesh": "orca",
+  "variant": {"scale": [0.92, 1.08], "hue_shift": [-0.02, 0.02], "tail_type": "fan", "body_ratio": 1.05, "fin_scale": 1.35},
+  "colors": {"primary": "#15181C", "secondary": "#F4F4F0", "accent": "#5E6C75"},
+  "habitat": ["open_ocean", "polar"],
+  "depth_range_m": [0, 300],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": ["harbor_seal", "california_sea_lion", "bottlenose_dolphin", "bluefin_tuna", "atlantic_herring"],
+  "iucn": "DD",
+  "size_cm": [600, 900],
+  "observation_zh": "从侧面区分白色眼斑和眼睛，观察水平尾叶怎样上下摆动。",
+  "features": [
+    "体色黑白分明，眼后上方有椭圆形白斑",
+    "背鳍高耸，雄性背鳍更高且更直",
+    "背鳍后方有灰色的马鞍斑",
+    "尾鳍腹面白色，边缘黑色"
+  ],
+  "fun_facts": [
+    "是海豚科中体型最大的成员，族群常由年长雌性（祖母）带领。",
+    "不同生态型的食性差异很大：居留型主要吃鱼，过客型捕食海豹、海狮甚至其他鲸类。",
+    "会合作制造波浪，把浮冰上的海豹冲入水中。"
+  ],
+  "behavior": {"school_radius": 30.0, "max_speed": 13.0, "alert_distance": 60.0, "flee_speed_mult": 1.6},
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

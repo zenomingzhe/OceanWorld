@@ -1,0 +1,79 @@
+{
+  "id": "yellow_boxfish",
+  "name_zh": "黄箱鲀",
+  "name_en": "Yellow boxfish",
+  "name_latin": "Ostracion cubicum",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Tetraodontiformes",
+    "family": "Ostraciidae",
+    "genus": "Ostracion",
+    "species": "cubicum"
+  },
+  "base_mesh": "yellow_boxfish",
+  "body_plan": "fish_box",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FFD035",
+    "secondary": "#FFEC85",
+    "accent": "#211E2B"
+  },
+  "habitat": [
+    "coral_reef",
+    "rocky_reef"
+  ],
+  "depth_range_m": [
+    1,
+    280
+  ],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "小型甲壳类",
+    "藻类",
+    "蠕虫"
+  ],
+  "iucn": "LC",
+  "size_cm": [
+    4,
+    4
+  ],
+  "observation_zh": "观察幼鱼的黄底黑点，再和眼睛上方有长角的角箱鲀比较。",
+  "features": [
+    "模型展示幼鱼，体色明黄，布满深色圆点",
+    "躯干短而呈箱状，额头没有长角"
+  ],
+  "fun_facts": [
+    "幼鱼的黄底黑点很醒目，成鱼的体色和斑纹会发生明显变化。",
+    "旧资料常写作 Ostracion cubicus，图鉴采用现接受名 Ostracion cubicum。"
+  ],
+  "behavior": {
+    "school_radius": 0.5,
+    "max_speed": 0.22,
+    "alert_distance": 1.6,
+    "flee_speed_mult": 1.1
+  },
+  "sources": [
+    "WoRMS",
+    "CIESM"
+  ],
+  "source_url": "https://www.marinespecies.org/aphia.php?id=403462&p=taxdetails",
+  "size_basis": "model"
+}

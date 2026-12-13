@@ -1,0 +1,76 @@
+{
+  "id": "arothron_hispidus",
+  "name_zh": "白点叉鼻鲀",
+  "name_en": "White-spotted puffer",
+  "name_latin": "Arothron hispidus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes",
+    "family": "Tetraodontidae",
+    "genus": "Arothron",
+    "species": "hispidus"
+  },
+  "base_mesh": "arothron_hispidus",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "puffer",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#F6F4E4",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    37,
+    37
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察白点叉鼻鲀的吻部钝圆，再对照体表的点斑。",
+  "features": [
+    "吻部钝圆，身体浑厚",
+    "模型配色为棕色、白色、灰绿色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "鲀鱼遇险时能吞入水使身体膨胀。",
+    "FishBase 收录的白点叉鼻鲀最大全长为 50 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.77,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5425"
+}

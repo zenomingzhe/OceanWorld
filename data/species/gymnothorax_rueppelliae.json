@@ -1,0 +1,80 @@
+{
+  "id": "gymnothorax_rueppelliae",
+  "edition": "shelf-1000",
+  "name_zh": "宽带裸胸鯙",
+  "name_en": "Banded moray",
+  "name_latin": "Gymnothorax rueppelliae",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "rueppelliae",
+    "class": "Teleostei",
+    "order": "Anguilliformes"
+  },
+  "base_mesh": "gymnothorax_rueppelliae",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "mottled",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F8F6E6",
+    "secondary": "#192132",
+    "accent": "#ECEADA"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    56.0,
+    56.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看宽带裸胸鯙的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的宽带裸胸鯙最大全长为 80 厘米。",
+    "宽带裸胸鯙的记录水深为 0 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.75,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5396"
+}

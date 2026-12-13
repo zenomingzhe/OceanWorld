@@ -1,0 +1,82 @@
+{
+  "id": "scomberomorus_commerson",
+  "edition": "shelf-1000",
+  "name_zh": "康氏马鲛",
+  "name_en": "Narrow-barred Spanish mackerel",
+  "name_latin": "Scomberomorus commerson",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Scombridae",
+    "genus": "Scomberomorus",
+    "species": "commerson",
+    "class": "Teleostei",
+    "order": "Scombriformes"
+  },
+  "base_mesh": "scomberomorus_commerson",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "swift",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#345469",
+    "secondary": "#DFEAE7",
+    "accent": "#889DB0"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    10,
+    70
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    120.0,
+    120.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看康氏马鲛的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "流线形躯干，深叉尾鳍",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲭科鱼的尾柄前方排列着小离鳍，适于持续游泳。",
+    "FishBase 收录的康氏马鲛最大叉长为 240 厘米。",
+    "康氏马鲛的记录水深为 10 至 70 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.2,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/121"
+}

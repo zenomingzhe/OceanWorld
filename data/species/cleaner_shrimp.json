@@ -1,0 +1,57 @@
+{
+  "id": "cleaner_shrimp",
+  "name_zh": "清洁虾",
+  "name_en": "Scarlet cleaner shrimp",
+  "name_latin": "Lysmata amboinensis",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Lysmatidae",
+    "genus": "Lysmata",
+    "species": "amboinensis"
+  },
+  "base_mesh": "shrimp_lobster",
+  "variant": {
+    "scale": [0.7, 0.9],
+    "hue_shift": [-0.04, 0.04],
+    "tail_type": "fan",
+    "body_ratio": 1.3,
+    "fin_scale": 1.1
+  },
+  "colors": {
+    "primary": "#C4352C",
+    "secondary": "#F8F5EE",
+    "accent": "#F0C24E"
+  },
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [1, 120],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper", "鳞鲀"],
+  "prey": ["寄生虫", "碎屑", "小型无脊椎动物"],
+  "iucn": "NE",
+  "size_cm": [4, 6],
+  "observation_zh": "观察背上的白线和伸出体外的长触角，留意它在礁面的位置。",
+  "features": [
+    "身体鲜红色，背部有一条醒目的白色纵带",
+    "第二触角细长呈白色，常高高举起并挥动",
+    "步足细长，带红白相间的环纹",
+    "常成对守在礁石缝或海葵旁的清洁站"
+  ],
+  "fun_facts": [
+    "清洁虾会挥动白色长触角招呼鱼类，帮它们清除体表寄生虫和坏死组织。",
+    "清洁虾是特殊的雌雄同体，先成熟为雄性，之后同时具备雌雄生殖器官。",
+    "鱼类会排队到清洁站接受服务，清洁虾甚至能爬进鱼嘴里清理。"
+  ],
+  "behavior": {
+    "school_radius": 0.8,
+    "max_speed": 0.3,
+    "alert_distance": 1.5,
+    "flee_speed_mult": 2.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

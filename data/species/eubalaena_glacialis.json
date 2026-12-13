@@ -1,0 +1,76 @@
+{
+  "id": "eubalaena_glacialis",
+  "name_zh": "北大西洋露脊鲸",
+  "name_en": "North Atlantic right whale",
+  "name_latin": "Eubalaena glacialis",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Balaenidae",
+    "genus": "Eubalaena",
+    "species": "glacialis"
+  },
+  "base_mesh": "eubalaena_glacialis",
+  "body_plan": "whale",
+  "atlas_profile": "right",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    1332,
+    1332
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察北大西洋露脊鲸的躯干粗壮，再对照身体两侧的颜色。",
+  "features": [
+    "躯干粗壮，缺少明显背鳍",
+    "模型以黑色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "露脊鲸科的鲸可以张口慢游，用细长的鲸须滤食。",
+    "SeaLifeBase 收录的北大西洋露脊鲸最大全长为 18 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69191&lang=English"
+}

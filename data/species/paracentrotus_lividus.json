@@ -1,0 +1,77 @@
+{
+  "id": "paracentrotus_lividus",
+  "name_zh": "紫海胆",
+  "name_en": "Stony sea urchin",
+  "name_latin": "Paracentrotus lividus",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "family": "Echinidae",
+    "genus": "Paracentrotus",
+    "species": "lividus"
+  },
+  "base_mesh": "paracentrotus_lividus",
+  "body_plan": "sea_urchin",
+  "atlas_profile": "urchin",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8050BD",
+    "secondary": "#69776F",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    90
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.7,
+    5.7
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察紫海胆的圆拱的壳外长有许多棘，再对照体表的渐变。",
+  "features": [
+    "圆拱的壳外长有许多棘",
+    "模型配色为紫色、灰绿色、棕色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "海胆能用口器刮取食物，管足从棘之间伸出。",
+    "SeaLifeBase 收录的紫海胆最大宽度为 6 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=49994&lang=English"
+}

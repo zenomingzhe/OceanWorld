@@ -1,0 +1,75 @@
+{
+  "id": "giant_isopod",
+  "name_zh": "大王具足虫",
+  "name_en": "Giant isopod",
+  "name_latin": "Bathynomus giganteus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Isopoda",
+    "family": "Cirolanidae",
+    "genus": "Bathynomus",
+    "species": "giganteus"
+  },
+  "base_mesh": "giant_isopod",
+  "body_plan": "shrimp_lobster",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B18187",
+    "secondary": "#E7C6B3",
+    "accent": "#64434B"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    170,
+    2100
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "动物尸体",
+    "底栖无脊椎动物"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    25,
+    40
+  ],
+  "observation_zh": "俯视重叠的背甲，转到腹部数七对步足。",
+  "features": [
+    "宽扁的分节背甲像一层层铠甲",
+    "头部有一对深色复眼和向前伸出的触角"
+  ],
+  "fun_facts": [
+    "它和陆地上的潮虫同属等足目，体形却大得多。",
+    "深海食物来源不稳定，沉到海底的大型动物遗骸可以成为它的一餐。"
+  ],
+  "behavior": {
+    "school_radius": 0.9,
+    "max_speed": 0.09,
+    "alert_distance": 1,
+    "flee_speed_mult": 1.15
+  },
+  "sources": [
+    "Monterey Bay Aquarium"
+  ],
+  "source_url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-isopod"
+}

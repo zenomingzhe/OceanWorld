@@ -1,0 +1,83 @@
+{
+  "id": "johnrandallia_nigrirostris",
+  "edition": "shelf-1000",
+  "name_zh": "约翰兰德蝴蝶鱼",
+  "name_en": "Blacknosed butterflyfish",
+  "name_latin": "Johnrandallia nigrirostris",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Chaetodontidae",
+    "genus": "Johnrandallia",
+    "species": "nigrirostris",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "johnrandallia_nigrirostris",
+  "body_plan": "fish_disc",
+  "atlas_profile": "butter",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 69.0,
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F9F9EE",
+    "secondary": "#DCBA34",
+    "accent": "#181F30"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    6,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.0,
+    14.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看约翰兰德蝴蝶鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体高而扁，口小而突出",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "蝴蝶鱼的小口适合在礁石表面和缝隙间取食。",
+    "FishBase 收录的约翰兰德蝴蝶鱼最大全长为 20 厘米。",
+    "约翰兰德蝴蝶鱼的记录水深为 6 至 40 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12310"
+}

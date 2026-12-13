@@ -1,0 +1,76 @@
+{
+  "id": "thalassoma_lunare",
+  "name_zh": "新月锦鱼",
+  "name_en": "Moon wrasse",
+  "name_latin": "Thalassoma lunare",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Labridae",
+    "genus": "Thalassoma",
+    "species": "lunare"
+  },
+  "base_mesh": "thalassoma_lunare",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "cheek",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#A07CCD",
+    "accent": "#D84630"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    33.3,
+    33.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察新月锦鱼的长圆形身体，再对照体表的颊纹。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型配色为青绿色、紫色、红色，留意颊纹的分布"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的新月锦鱼最大全长为 45 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.74,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5645"
+}

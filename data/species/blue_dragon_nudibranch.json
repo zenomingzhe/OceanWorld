@@ -1,0 +1,57 @@
+{
+  "id": "blue_dragon_nudibranch",
+  "name_zh": "大西洋海神海蛞蝓",
+  "name_en": "Blue sea dragon",
+  "name_latin": "Glaucus atlanticus",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Nudibranchia",
+    "family": "Glaucidae",
+    "genus": "Glaucus",
+    "species": "atlanticus"
+  },
+  "base_mesh": "sea_slug",
+  "variant": {
+    "scale": [0.7, 0.9],
+    "hue_shift": [-0.06, 0.02],
+    "tail_type": "pointed",
+    "body_ratio": 1.3,
+    "fin_scale": 1.2
+  },
+  "colors": {
+    "primary": "#2D5FB3",
+    "secondary": "#D7D9D2",
+    "accent": "#0E2247"
+  },
+  "habitat": ["open_ocean"],
+  "depth_range_m": [0, 10],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["海鸟", "大洋性鱼类"],
+  "prey": ["僧帽水母", "帆水母", "水母"],
+  "iucn": "LC",
+  "size_cm": [2, 3],
+  "observation_zh": "从水下仰看漂浮的个体，再到水面上方找蓝色腹面。",
+  "features": [
+    "体长仅 2–3 厘米，背面银灰、腹面蓝色，形成反荫蔽体色",
+    "体侧生有多组指状露鳃，呈深蓝色，展开时像一对对小翅膀",
+    "头部有一对短小的嗅角，用于感知水流中的化学信号",
+    "常以腹面朝上倒悬漂浮在海面，蓝色面朝上、银灰色面朝下"
+  ],
+  "fun_facts": [
+    "它以僧帽水母等管水母为食，并把水母的刺细胞完整储存在露鳃中，用于自己的防御。",
+    "它在海面倒浮时，蓝色的腹面与海面融为一体，银灰色的背面则让水下的捕食者较难发现它。",
+    "大西洋海神海蛞蝓属于裸鳃类，成体没有外壳；它是雌雄同体，交配后双方都能产卵。"
+  ],
+  "behavior": {
+    "school_radius": 0.2,
+    "max_speed": 0.03,
+    "alert_distance": 0.3,
+    "flee_speed_mult": 1.2
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN", "Oceana"]
+}

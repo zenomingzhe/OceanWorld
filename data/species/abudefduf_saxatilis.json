@@ -1,0 +1,76 @@
+{
+  "id": "abudefduf_saxatilis",
+  "name_zh": "大西洋豆娘鱼",
+  "name_en": "Sergeant-major",
+  "name_latin": "Abudefduf saxatilis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc",
+    "family": "Pomacentridae",
+    "genus": "Abudefduf",
+    "species": "saxatilis"
+  },
+  "base_mesh": "abudefduf_saxatilis",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "v5",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B7C5CA",
+    "secondary": "#192132",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15,
+    15
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察大西洋豆娘鱼的体形小巧，再对照体表的横带。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型配色为银灰色、黑色、黄色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的大西洋豆娘鱼最大全长为 22.9 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1119"
+}

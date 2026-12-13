@@ -1,0 +1,76 @@
+{
+  "id": "hydrophis_spiralis",
+  "name_zh": "黄环海蛇",
+  "name_en": "Yellow sea snake",
+  "name_latin": "Hydrophis spiralis",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Not assigned",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Hydrophis",
+    "species": "spiralis"
+  },
+  "base_mesh": "hydrophis_spiralis",
+  "body_plan": "sea_snake",
+  "atlas_profile": "snake",
+  "atlas_pattern": "v18",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FBD43C",
+    "secondary": "#192132",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    38
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    155,
+    155
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黄环海蛇的侧扁尾部，跟随它上浮换气，再看身体如何弯曲下潜。",
+  "features": [
+    "尾端侧扁呈桨状",
+    "模型配色为黄色、黑色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "海蛇以肺呼吸，在水中游动时用扁尾帮助推进。",
+    "黄环海蛇的学名是 Hydrophis spiralis，属名是 Hydrophis，隶属 Elapidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.83,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83959&lang=English"
+}

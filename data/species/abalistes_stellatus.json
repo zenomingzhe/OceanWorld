@@ -1,0 +1,80 @@
+{
+  "id": "abalistes_stellatus",
+  "edition": "shelf-1000",
+  "name_zh": "宽尾鳞鲀",
+  "name_en": "Starry triggerfish",
+  "name_latin": "Abalistes stellatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Balistidae",
+    "genus": "Abalistes",
+    "species": "stellatus",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "abalistes_stellatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#626F68",
+    "secondary": "#F98C27",
+    "accent": "#EC9956"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    7,
+    350
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    40.0,
+    40.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看宽尾鳞鲀的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的宽尾鳞鲀最大全长为 60 厘米。",
+    "宽尾鳞鲀的记录水深为 7 至 350 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.64,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/9"
+}

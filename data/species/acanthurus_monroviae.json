@@ -1,0 +1,80 @@
+{
+  "id": "acanthurus_monroviae",
+  "edition": "shelf-1000",
+  "name_zh": "尾斑刺尾鱼",
+  "name_en": "Monrovia doctorfish",
+  "name_latin": "Acanthurus monroviae",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "monroviae",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "acanthurus_monroviae",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#181F30",
+    "secondary": "#ECEADB",
+    "accent": "#E59453"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    5,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    42.6,
+    42.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看尾斑刺尾鱼的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的尾斑刺尾鱼最大标准体长为 45 厘米。",
+    "尾斑刺尾鱼的记录水深为 5 至 200 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.66,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1800"
+}

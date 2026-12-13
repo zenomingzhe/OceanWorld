@@ -1,0 +1,76 @@
+{
+  "id": "christmas_worm",
+  "name_zh": "圣诞树管虫",
+  "name_en": "Christmas tree worm",
+  "name_latin": "Spirobranchus giganteus",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Annelida",
+    "class": "Polychaeta",
+    "order": "Sabellida",
+    "family": "Serpulidae",
+    "genus": "Spirobranchus",
+    "species": "giganteus"
+  },
+  "base_mesh": "christmas_worm",
+  "body_plan": "brachiopod",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C25727",
+    "secondary": "#FFE7A2",
+    "accent": "#FF9D17"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    3,
+    30
+  ],
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "浮游生物",
+    "悬浮颗粒"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    4,
+    4
+  ],
+  "size_basis": "model",
+  "observation_zh": "从上往下看两座螺旋羽冠，靠近后观察它们怎样缩回管口。",
+  "features": [
+    "成对的螺旋状羽冠像两棵彩色小树",
+    "身体大部分隐藏在珊瑚内的钙质管中"
+  ],
+  "fun_facts": [
+    "伸出管口的羽冠既用来收集食物，也参与呼吸。",
+    "遇到惊扰时羽冠迅速缩回，管盖能封住入口。这里展示加勒比海种。"
+  ],
+  "behavior": {
+    "school_radius": 0.12,
+    "max_speed": 0,
+    "alert_distance": 1.8,
+    "flee_speed_mult": 1
+  },
+  "sources": [
+    "NOAA"
+  ],
+  "source_url": "https://oceanservice.noaa.gov/facts/xmas-tree.html"
+}

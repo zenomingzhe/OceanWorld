@@ -1,0 +1,79 @@
+{
+  "id": "carcharhinus_galapagensis",
+  "edition": "shelf-1000",
+  "name_zh": "直翅真鲨",
+  "name_en": "Galapagos shark",
+  "name_latin": "Carcharhinus galapagensis",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Carcharhinidae",
+    "genus": "Carcharhinus",
+    "species": "galapagensis",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes"
+  },
+  "base_mesh": "carcharhinus_galapagensis",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#35556B",
+    "secondary": "#D2DCD9",
+    "accent": "#8BA1B4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    1,
+    286
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    300.0,
+    300.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看直翅真鲨的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的直翅真鲨最大全长为 370 厘米。",
+    "直翅真鲨的记录水深为 1 至 286 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.1,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/870"
+}

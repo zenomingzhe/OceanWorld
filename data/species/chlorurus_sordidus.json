@@ -1,0 +1,76 @@
+{
+  "id": "chlorurus_sordidus",
+  "name_zh": "暗色绿鹦嘴鱼",
+  "name_en": "Daisy parrotfish",
+  "name_latin": "Chlorurus sordidus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Scaridae",
+    "genus": "Chlorurus",
+    "species": "sordidus"
+  },
+  "base_mesh": "chlorurus_sordidus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "parrot",
+  "atlas_pattern": "peduncle",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#2167C8",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    29.6,
+    29.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察暗色绿鹦嘴鱼的吻端钝圆，再对照体表的尾柄色斑。",
+  "features": [
+    "吻端钝圆，尾柄结实",
+    "模型配色为灰绿色、蓝色、白色，留意尾柄色斑的分布"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼的齿板适于刮取附着在礁石表面的食物。",
+    "FishBase 收录的暗色绿鹦嘴鱼最大全长为 40 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.71,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5556"
+}

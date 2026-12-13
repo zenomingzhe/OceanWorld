@@ -1,0 +1,79 @@
+{
+  "id": "pandalus_goniurus",
+  "edition": "shelf-1000",
+  "name_zh": "驼背长额虾",
+  "name_en": "Humpy shrimp",
+  "name_latin": "Pandalus goniurus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "family": "Pandalidae",
+    "genus": "Pandalus",
+    "species": "goniurus",
+    "class": "Malacostraca",
+    "order": "Decapoda"
+  },
+  "base_mesh": "pandalus_goniurus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C37954",
+    "secondary": "#EDD4B0",
+    "accent": "#66323D"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    5,
+    909
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    9.9,
+    9.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看驼背长额虾的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "SeaLifeBase 收录的驼背长额虾最大全长为 14.2 厘米。",
+    "驼背长额虾的记录水深为 5 至 909 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/25893"
+}

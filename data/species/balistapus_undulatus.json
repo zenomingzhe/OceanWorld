@@ -1,0 +1,76 @@
+{
+  "id": "balistapus_undulatus",
+  "name_zh": "波纹鳞鲀",
+  "name_en": "Orange-lined triggerfish",
+  "name_latin": "Balistapus undulatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes",
+    "family": "Balistidae",
+    "genus": "Balistapus",
+    "species": "undulatus"
+  },
+  "base_mesh": "balistapus_undulatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "diagonal",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#FF8726",
+    "accent": "#FEA55D"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    26,
+    26
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察波纹鳞鲀的体形接近菱形，再对照体表的斜带。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型配色为灰绿色、橙色，留意斜带的分布"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的波纹鳞鲀最大全长为 30 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.67,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6025"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "carcharhinus_limbatus",
+  "name_zh": "黑边鳍真鲨",
+  "name_en": "Blacktip shark",
+  "name_latin": "Carcharhinus limbatus",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes",
+    "family": "Carcharhinidae",
+    "genus": "Carcharhinus",
+    "species": "limbatus"
+  },
+  "base_mesh": "carcharhinus_limbatus",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "tips",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#B7C5CA",
+    "accent": "#545966"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    140
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    150,
+    150
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黑边鳍真鲨的尾鳍上下叶不对称，再对照体表的鳍端或末端色斑。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型配色为灰绿色、银灰色、黑色，留意末端色斑的分布"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的黑边鳍真鲨最大全长为 2.86 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.79,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/874"
+}

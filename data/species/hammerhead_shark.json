@@ -1,0 +1,34 @@
+{
+  "id": "hammerhead_shark",
+  "name_zh": "无沟双髻鲨",
+  "name_en": "Great hammerhead",
+  "name_latin": "Sphyrna mokarran",
+  "group": "chondrichthyes",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Elasmobranchii", "order": "Carcharhiniformes", "family": "Sphyrnidae", "genus": "Sphyrna", "species": "mokarran"},
+  "base_mesh": "hammerhead",
+  "variant": {"scale": [0.9, 1.1], "hue_shift": [-0.03, 0.03], "tail_type": "forked", "body_ratio": 0.95, "fin_scale": 1.2},
+  "colors": {"primary": "#8A8270", "secondary": "#F1EEE4", "accent": "#4F4A3E"},
+  "habitat": ["open_ocean", "coral_reef"],
+  "depth_range_m": [1, 300],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["orca", "虎鲨"],
+  "prey": ["blue_spotted_stingray", "squid", "spiny_lobster"],
+  "iucn": "CR",
+  "size_cm": [350, 610],
+  "observation_zh": "从正前方找头部两端的眼睛，再从侧面看它的巡游高度。",
+  "features": [
+    "头部向两侧延伸成宽大的锤状，眼位于头翼两端",
+    "第一背鳍高大呈镰刀形，体形粗壮",
+    "体色灰褐至橄榄色，腹部白色，鳍端常带暗色",
+    "尾鳍上叶明显长于下叶"
+  ],
+  "fun_facts": [
+    "头翼上密布电感受器（劳伦氏壶腹），能探测埋在沙中的魟鱼发出的微弱电场。",
+    "捕食时会用锤状头部把魟鱼压住，再咬食其胸鳍。",
+    "是体型最大的双髻鲨，最大记录体长约 6 米。"
+  ],
+  "behavior": {"school_radius": 10.0, "max_speed": 6.0, "alert_distance": 20.0, "flee_speed_mult": 2.2},
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

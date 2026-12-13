@@ -1,0 +1,57 @@
+{
+  "id": "sand_dollar",
+  "name_zh": "五孔海钱",
+  "name_en": "Sea biscuit",
+  "name_latin": "Clypeaster humilis",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Clypeasteroida",
+    "family": "Clypeasteridae",
+    "genus": "Clypeaster",
+    "species": "humilis"
+  },
+  "base_mesh": "sand_dollar",
+  "variant": {
+    "scale": [0.9, 1.2],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#C8B183",
+    "secondary": "#8B7248",
+    "accent": "#F1E8D6"
+  },
+  "habitat": ["sandy_flat", "shallow_lagoon"],
+  "depth_range_m": [0, 216],
+  "activity": "nocturnal",
+  "diet": "detritivore",
+  "social": "colony",
+  "predators": ["海星", "蟹类", "魟类"],
+  "prey": ["碎屑", "有机碎屑", "微型藻类"],
+  "iucn": "NE",
+  "size_cm": [8, 14],
+  "observation_zh": "从上方找五瓣花纹，再转到侧面看体盘有多薄。",
+  "features": [
+    "体盘扁平呈圆形或五边形，形似一枚硬币",
+    "背面有五瓣花瓣状的步带花纹",
+    "活着时表面覆盖细密的棕褐色棘毛",
+    "多半埋在沙中，靠棘刺和管足在沙面缓慢移动"
+  ],
+  "fun_facts": [
+    "海钱用细密的棘刺和管足把沙粒送入口中，筛食其中的有机碎屑。",
+    "它们死后钙质骨壳变成白色，常被海浪冲上沙滩，是常见的海滩收藏品。",
+    "五孔海钱会把沙粒压碎后吞食，把粗沙磨成更细的沉积物。"
+  ],
+  "behavior": {
+    "school_radius": 2.0,
+    "max_speed": 0.02,
+    "alert_distance": 0.4,
+    "flee_speed_mult": 1.2
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

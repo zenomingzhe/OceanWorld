@@ -1,0 +1,73 @@
+{
+  "id": "phantom_jelly",
+  "name_zh": "巨型冥河水母",
+  "name_en": "Giant phantom jelly",
+  "name_latin": "Stygiomedusa gigantea",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Ulmaridae",
+    "genus": "Stygiomedusa",
+    "species": "gigantea"
+  },
+  "base_mesh": "phantom_jelly",
+  "body_plan": "jellyfish",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#661950",
+    "secondary": "#3c1745",
+    "accent": "#ce7593"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    0,
+    6700
+  ],
+  "activity": "cathemeral",
+  "diet": "unknown",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    1000,
+    1000
+  ],
+  "size_basis": "model",
+  "observation_zh": "沿着伞下四条带状口腕往下看，观察它们怎样扭转。",
+  "features": [
+    "伞下拖着四条宽大的带状口腕",
+    "口腕比伞径长得多，像飘动的绸带"
+  ],
+  "fun_facts": [
+    "它的口腕可长达约十米。对比大红水母，数一数两种水母的口腕。",
+    "潜水器能在原处记录柔软的口腕，网捕时这种结构很容易受损。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.17,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/giant-phantom-jelly/"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "tridacna_maxima",
+  "name_zh": "小砗磲",
+  "name_en": "Elongate giant clam",
+  "name_latin": "Tridacna maxima",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "family": "Cardiidae",
+    "genus": "Tridacna",
+    "species": "maxima"
+  },
+  "base_mesh": "tridacna_maxima",
+  "body_plan": "brachiopod",
+  "atlas_profile": "clam",
+  "atlas_pattern": "maze",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#25CDB4",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    35
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25,
+    25
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察小砗磲的贝壳边缘呈波浪状，再对照体表的曲线纹。",
+  "features": [
+    "贝壳边缘呈波浪状，外套膜外露",
+    "模型配色为蓝色、青绿色、黑色，留意曲线纹的分布"
+  ],
+  "fun_facts": [
+    "砗磲既能滤食，也能从外套膜里的共生藻获得营养。",
+    "SeaLifeBase 收录的小砗磲最大壳长为 41.7 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83870&lang=English"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "anoplogaster_brachycera",
+  "name_zh": "短角高体金眼鲷",
+  "name_en": "Shorthorn fangtooth",
+  "name_latin": "Anoplogaster brachycera",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Trachichthyiformes",
+    "family": "Anoplogastridae",
+    "genus": "Anoplogaster",
+    "species": "brachycera"
+  },
+  "base_mesh": "anoplogaster_brachycera",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "deep",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#69776F",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    0,
+    1500
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    4.4,
+    4.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察短角高体金眼鲷的头部很大，再对照身体两侧的颜色。",
+  "features": [
+    "头部很大，口中有尖牙",
+    "模型以黑色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "尖长的牙齿帮助它在光线昏暗的水域抓住猎物。",
+    "FishBase 收录的短角高体金眼鲷最大标准体长为 6 厘米。标准体长量到尾鳍基部。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.48,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12018"
+}

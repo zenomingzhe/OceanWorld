@@ -1,0 +1,76 @@
+{
+  "id": "rhinecanthus_rectangulus",
+  "name_zh": "矩斑吻棘鲀",
+  "name_en": "Wedge-tail triggerfish",
+  "name_latin": "Rhinecanthus rectangulus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes",
+    "family": "Balistidae",
+    "genus": "Rhinecanthus",
+    "species": "rectangulus"
+  },
+  "base_mesh": "rhinecanthus_rectangulus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "picasso",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#FBD43C",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22.2,
+    22.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察矩斑吻棘鲀的体形接近菱形，再对照体表的折线纹。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型配色为灰绿色、黄色、黑色，留意折线纹的分布"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的矩斑吻棘鲀最大全长为 30 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.64,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5840"
+}

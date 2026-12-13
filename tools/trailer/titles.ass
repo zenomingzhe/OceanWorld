@@ -1,0 +1,53 @@
+[Script Info]
+Title: OceanWorld
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Detail,Microsoft YaHei,36,&H00A6E6FF,&H00FFFFFF,&HB0121004,&H900B0801,-1,0,0,0,100,100,2,0,1,1,2,1,123,98,166,1
+Style: Heading,Microsoft YaHei,54,&H00F9FFFF,&H00FFFFFF,&HBD100802,&H900B0801,-1,0,0,0,100,100,2,0,1,1,2,1,120,98,98,1
+Style: End,Segoe UI Semibold,108,&H00F9FFFF,&H00FFFFFF,&HB8121004,&HA00B0801,0,0,0,0,100,100,20,0,1,1,2,5,0,0,0,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.45,0:00:02.90,Detail,,0,0,0,,{\fad(200,200)\blur0.45}OCEANWORLD    /    01
+Dialogue: 1,0:00:00.45,0:00:02.90,Heading,,0,0,0,,{\fad(250,200)\blur0.35}从灯塔岛出发
+Dialogue: 0,0:00:03.22,0:00:08.55,Detail,,0,0,0,,{\fad(200,200)\blur0.45}MARINE LIFE
+Dialogue: 1,0:00:03.22,0:00:08.55,Heading,,0,0,0,,{\fad(250,200)\blur0.35}遇见 1,000 种海洋与海岸动物
+Dialogue: 0,0:00:09.13,0:00:11.90,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Mobula birostris
+Dialogue: 1,0:00:09.13,0:00:11.90,Heading,,0,0,0,,{\fad(250,200)\blur0.35}双吻前口蝠鲼
+Dialogue: 0,0:00:12.06,0:00:14.96,Detail,,0,0,0,,{\fad(200,200)\blur0.45}野外观察   /   眼斑双锯鱼
+Dialogue: 1,0:00:12.06,0:00:14.96,Heading,,0,0,0,,{\fad(250,200)\blur0.35}小丑鱼躲在谁的触手间？
+Dialogue: 0,0:00:21.07,0:00:23.98,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Hippocampus bargibanti
+Dialogue: 1,0:00:21.07,0:00:23.98,Heading,,0,0,0,,{\fad(250,200)\blur0.35}找到两只豆丁海马了吗？
+Dialogue: 0,0:00:24.06,0:00:26.94,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Hapalochlaena lunulata
+Dialogue: 1,0:00:24.06,0:00:26.94,Heading,,0,0,0,,{\fad(250,200)\blur0.35}蓝环章鱼
+Dialogue: 0,0:00:27.07,0:00:29.90,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Aurelia aurita
+Dialogue: 1,0:00:27.07,0:00:29.90,Heading,,0,0,0,,{\fad(250,200)\blur0.35}海月水母
+Dialogue: 0,0:00:30.10,0:00:32.94,Detail,,0,0,0,,{\fad(200,200)\blur0.45}ISLANDS    /    02
+Dialogue: 1,0:00:30.10,0:00:32.94,Heading,,0,0,0,,{\fad(250,200)\blur0.35}玄岩火山岛
+Dialogue: 0,0:00:33.07,0:00:35.90,Detail,,0,0,0,,{\fad(200,200)\blur0.45}ISLANDS    /    03
+Dialogue: 1,0:00:33.07,0:00:35.90,Heading,,0,0,0,,{\fad(250,200)\blur0.35}红树潮汐岛
+Dialogue: 0,0:00:36.09,0:00:38.96,Detail,,0,0,0,,{\fad(200,200)\blur0.45}COASTAL FLORA
+Dialogue: 1,0:00:36.09,0:00:38.96,Heading,,0,0,0,,{\fad(250,200)\blur0.35}记录 12 种海岸植物
+Dialogue: 0,0:00:39.08,0:00:41.97,Detail,,0,0,0,,{\fad(200,200)\blur0.45}ISLANDS    /    04
+Dialogue: 1,0:00:39.08,0:00:41.97,Heading,,0,0,0,,{\fad(250,200)\blur0.35}日环礁
+Dialogue: 0,0:00:42.11,0:00:44.94,Detail,,0,0,0,,{\fad(200,200)\blur0.45}WEATHER
+Dialogue: 1,0:00:42.11,0:00:44.94,Heading,,0,0,0,,{\fad(250,200)\blur0.35}风暴掠过灯塔岛
+Dialogue: 0,0:00:45.02,0:00:47.96,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Sphyrna mokarran
+Dialogue: 1,0:00:45.02,0:00:47.96,Heading,,0,0,0,,{\fad(250,200)\blur0.35}无沟双髻鲨
+Dialogue: 0,0:00:48.04,0:00:50.90,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Riftia pachyptila
+Dialogue: 1,0:00:48.04,0:00:50.90,Heading,,0,0,0,,{\fad(250,200)\blur0.35}热液喷口旁的巨型管虫
+Dialogue: 0,0:00:51.10,0:00:53.90,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Tiburonia granrojo
+Dialogue: 1,0:00:51.10,0:00:53.90,Heading,,0,0,0,,{\fad(250,200)\blur0.35}大红水母
+Dialogue: 0,0:00:54.06,0:00:56.97,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Orcinus orca
+Dialogue: 1,0:00:54.06,0:00:56.97,Heading,,0,0,0,,{\fad(250,200)\blur0.35}虎鲸
+Dialogue: 0,0:00:57.08,0:00:59.97,Detail,,0,0,0,,{\fad(200,200)\blur0.45\i1\fnSegoe UI\fs39\fsp1}Megaptera novaeangliae
+Dialogue: 1,0:00:57.08,0:00:59.97,Heading,,0,0,0,,{\fad(250,200)\blur0.35}座头鲸
+Dialogue: 1,0:01:00.16,0:01:05.72,End,,0,0,0,,{\pos(962,406)\fad(550,500)\blur0.4}OCEANWORLD
+Dialogue: 1,0:01:00.65,0:01:05.72,Heading,,0,0,0,,{\an5\pos(964,522)\fsp14\fad(650,500)}群岛自然观察
+Dialogue: 1,0:01:01.35,0:01:05.72,Detail,,0,0,0,,{\an5\pos(960,915)\fnSegoe UI\fs37\fsp1.5\fad(550,450)}github.com/zenomingzhe/OceanWorld

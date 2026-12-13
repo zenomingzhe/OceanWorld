@@ -1,0 +1,76 @@
+{
+  "id": "periclimenes_brevicarpalis",
+  "name_zh": "白斑海葵虾",
+  "name_en": "Glass anemone shrimp",
+  "name_latin": "Periclimenes brevicarpalis",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Palaemonidae",
+    "genus": "Periclimenes",
+    "species": "brevicarpalis"
+  },
+  "base_mesh": "periclimenes_brevicarpalis",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#F6F4E4",
+    "accent": "#8050BD"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    15
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    4,
+    4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察白斑海葵虾的身体分节，再对照体表的点斑。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型配色为青绿色、白色、紫色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "白斑海葵虾的学名是 Periclimenes brevicarpalis，属名是 Periclimenes，隶属 Palaemonidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=19285&lang=English"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "banded_seakrait",
+  "name_zh": "蓝灰扁尾海蛇",
+  "name_en": "Banded sea krait",
+  "name_latin": "Laticauda colubrina",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Laticauda",
+    "species": "colubrina"
+  },
+  "base_mesh": "sea_snake",
+  "variant": {
+    "scale": [0.8, 1.1],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "fan",
+    "body_ratio": 1.2,
+    "fin_scale": 0.7
+  },
+  "colors": {
+    "primary": "#8FB6C9",
+    "secondary": "#1E2731",
+    "accent": "#E8D24F"
+  },
+  "habitat": ["coral_reef", "shallow_lagoon", "rocky_reef"],
+  "depth_range_m": [0, 30],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["白腹海雕", "礁鲨"],
+  "prey": ["海鳝", "康吉鳗", "小型鱼类"],
+  "iucn": "LC",
+  "size_cm": [70, 110],
+  "observation_zh": "沿着黑色环带看身体怎样起伏，再等它游向水面换气。",
+  "features": [
+    "身体蓝灰色，具环绕全身的黑色环带",
+    "吻部与上唇黄色，与蓝灰色的身体形成明显对比",
+    "尾部侧扁呈桨状，是游泳时的主要推进器官",
+    "腹鳞宽大而光滑，使它能在陆地上爬行"
+  ],
+  "fun_facts": [
+    "蓝灰扁尾海蛇需要定期上岸消化食物、蜕皮和产卵，是少数仍保留陆地生活能力的海蛇。",
+    "它夜间在珊瑚礁浅水捕食鳗鱼和海鳝，毒液为强效神经毒素，但性情温和，极少主动攻击人。",
+    "多数海蛇直接产下幼蛇，而扁尾海蛇属为卵生，必须把卵产在陆地上。"
+  ],
+  "behavior": {
+    "school_radius": 1.0,
+    "max_speed": 1.5,
+    "alert_distance": 3.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "IUCN", "OBIS"]
+}

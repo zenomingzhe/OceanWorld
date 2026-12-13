@@ -1,0 +1,58 @@
+{
+  "id": "hawksbill_turtle",
+  "name_zh": "玳瑁",
+  "name_en": "Hawksbill sea turtle",
+  "name_latin": "Eretmochelys imbricata",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Testudines",
+    "family": "Cheloniidae",
+    "genus": "Eretmochelys",
+    "species": "imbricata"
+  },
+  "base_mesh": "hawksbill_turtle",
+  "body_plan": "sea_turtle",
+  "variant": {
+    "scale": [0.7, 0.9],
+    "hue_shift": [-0.03, 0.05],
+    "tail_type": "rounded",
+    "body_ratio": 0.95,
+    "fin_scale": 0.9
+  },
+  "colors": {
+    "primary": "#8A5A2A",
+    "secondary": "#E3C06A",
+    "accent": "#33200F"
+  },
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [0, 50],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["虎鲨", "沙蟹"],
+  "prey": ["海绵", "被囊动物", "sea_anemone"],
+  "iucn": "CR",
+  "size_cm": [60, 90],
+  "observation_zh": "从背面看甲片排列，再转到侧面看突出的喙。",
+  "features": [
+    "背甲盾片呈覆瓦状重叠排列，后缘呈锯齿状",
+    "喙部狭窄、末端钩曲如鹰嘴，便于伸入珊瑚缝隙取食海绵",
+    "背甲为琥珀色至棕褐色，具黄色与深褐色交错花纹",
+    "头部较窄，前额鳞为两对，而绿海龟只有一对"
+  ],
+  "fun_facts": [
+    "玳瑁的背甲由层层重叠的角质盾片组成，边缘像锯齿；这些盾片曾是制作梳子与首饰的原料，使它长期遭到大量捕猎。",
+    "玳瑁以海绵为主食，是唯一主要取食海绵的海龟，能抑制海绵在珊瑚礁上过度生长。",
+    "玳瑁的喙狭窄而前端钩曲，能伸进珊瑚缝隙把海绵刮下来，这种取食方式会影响礁上其他底栖生物的竞争。"
+  ],
+  "behavior": {
+    "school_radius": 2.0,
+    "max_speed": 2.0,
+    "alert_distance": 6.0,
+    "flee_speed_mult": 2.2
+  },
+  "sources": ["WoRMS", "IUCN", "OBIS"]
+}

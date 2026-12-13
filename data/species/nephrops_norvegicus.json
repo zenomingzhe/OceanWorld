@@ -1,0 +1,76 @@
+{
+  "id": "nephrops_norvegicus",
+  "name_zh": "挪威海螯虾",
+  "name_en": "Norway lobster",
+  "name_latin": "Nephrops norvegicus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Nephropidae",
+    "genus": "Nephrops",
+    "species": "norvegicus"
+  },
+  "base_mesh": "nephrops_norvegicus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "clawed",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FF8726",
+    "secondary": "#F6F4E4",
+    "accent": "#FFFDF8"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    20,
+    800
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    19,
+    19
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察挪威海螯虾的第一对步足末端有大螯，再对照体表的渐变。",
+  "features": [
+    "第一对步足末端有大螯",
+    "模型配色为橙色、白色、乳白色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "螯虾用前螯夹持食物，靠腹部下方的附肢划水。",
+    "挪威海螯虾的学名是 Nephrops norvegicus，属名是 Nephrops，隶属 Nephropidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=26023&lang=English"
+}

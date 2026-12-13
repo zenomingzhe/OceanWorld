@@ -1,0 +1,74 @@
+{
+  "id": "garden_eel",
+  "name_zh": "斑点花园鳗",
+  "name_en": "Spotted garden eel",
+  "name_latin": "Heteroconger hassi",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Anguilliformes",
+    "family": "Congridae",
+    "genus": "Heteroconger",
+    "species": "hassi"
+  },
+  "base_mesh": "garden_eel",
+  "body_plan": "fish_eel",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#ECDDAE",
+    "secondary": "#392D24",
+    "accent": "#EAA52C"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "colony",
+  "predators": [],
+  "prey": [
+    "浮游动物"
+  ],
+  "iucn": "LC",
+  "size_cm": [
+    32,
+    45
+  ],
+  "observation_zh": "停在鳗群外侧，再慢慢靠近，看哪一条先缩回沙穴。",
+  "features": [
+    "细长浅色身体带细密斑点",
+    "眼睛后方和身体前半段有醒目的深色斑块"
+  ],
+  "fun_facts": [
+    "一群花园鳗各有自己的沙穴。尾部留在穴中，前半身伸入水流捕食。",
+    "在游戏中退开几米，等它们从原来的洞口重新探头。"
+  ],
+  "behavior": {
+    "school_radius": 0.55,
+    "max_speed": 0,
+    "alert_distance": 2.1,
+    "flee_speed_mult": 1
+  },
+  "sources": [
+    "Denver Zoo"
+  ],
+  "source_url": "https://denverzoo.org/animals/spotted-garden-eel/"
+}

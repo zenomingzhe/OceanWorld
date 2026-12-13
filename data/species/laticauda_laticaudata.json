@@ -1,0 +1,76 @@
+{
+  "id": "laticauda_laticaudata",
+  "name_zh": "蓝扁尾海蛇",
+  "name_en": "Brown-lipped sea krait",
+  "name_latin": "Laticauda laticaudata",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Not assigned",
+    "order": "Squamata",
+    "family": "Elapidae",
+    "genus": "Laticauda",
+    "species": "laticaudata"
+  },
+  "base_mesh": "laticauda_laticaudata",
+  "body_plan": "sea_snake",
+  "atlas_profile": "krait",
+  "atlas_pattern": "v18",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    38
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    100.6,
+    100.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蓝扁尾海蛇的侧扁尾部，跟随它上浮换气，再看身体如何弯曲下潜。",
+  "features": [
+    "身躯细长，尾端侧扁",
+    "模型配色为蓝灰色、黑色、白色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "扁尾海蛇能在海中捕食，也会爬上陆地休息和产卵。",
+    "SeaLifeBase 收录的蓝扁尾海蛇最大吻肛长为 1.36 米。测量时不计尾长。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.35,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83968&lang=English"
+}

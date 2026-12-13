@@ -1,0 +1,76 @@
+{
+  "id": "linckia_laevigata",
+  "name_zh": "蓝指海星",
+  "name_en": "Blue linckia",
+  "name_latin": "Linckia laevigata",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Asteroidea",
+    "order": "Valvatida",
+    "family": "Ophidiasteridae",
+    "genus": "Linckia",
+    "species": "laevigata"
+  },
+  "base_mesh": "linckia_laevigata",
+  "body_plan": "starfish",
+  "atlas_profile": "star",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#25CDB4",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "detritivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    29.6,
+    29.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蓝指海星的五条腕从中心向外辐射，再对照体表的斑驳纹。",
+  "features": [
+    "五条腕从中心向外辐射",
+    "模型配色为蓝色、青绿色、白色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "海星依靠腹面的管足贴附和移动。",
+    "SeaLifeBase 收录的蓝指海星最大宽度为 40 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=86699&lang=English"
+}

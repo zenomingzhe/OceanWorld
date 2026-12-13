@@ -1,0 +1,48 @@
+{
+  "id": "queen_angelfish",
+  "name_zh": "女王神仙鱼",
+  "name_en": "Queen angelfish",
+  "name_latin": "Holacanthus ciliaris",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Acanthuriformes",
+    "family": "Pomacanthidae",
+    "genus": "Holacanthus",
+    "species": "ciliaris"
+  },
+  "base_mesh": "queen_angelfish",
+  "body_plan": "fish_lateral_compressed",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#218AA1",
+    "secondary": "#FFCF4C",
+    "accent": "#1CD9FB"
+  },
+  "habitat": ["sponge_garden"],
+  "depth_range_m": [2, 70],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": ["大型石斑鱼"],
+  "prey": ["yellow_tube_sponge", "藻类"],
+  "iucn": "LC",
+  "size_cm": [20, 45],
+  "observation_zh": "在额头附近寻找冠斑，再把尾鳍颜色与法国神仙鱼对照。",
+  "features": ["额头有镶蓝边的深色冠斑", "背鳍和臀鳍向后拉成长尖", "尾鳍鲜黄"],
+  "fun_facts": ["成鱼经常啄食礁石上的海绵。", "幼鱼有时会为其他鱼清理寄生虫。"],
+  "behavior": {
+    "school_radius": 4,
+    "max_speed": 0.83,
+    "alert_distance": 2,
+    "flee_speed_mult": 1.65
+  },
+  "sources": ["Florida Museum", "FishBase"]
+}

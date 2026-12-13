@@ -1,0 +1,80 @@
+{
+  "id": "lutjanus_lemniscatus",
+  "edition": "shelf-1000",
+  "name_zh": "褶尾笛鲷",
+  "name_en": "Yellowstreaked snapper",
+  "name_latin": "Lutjanus lemniscatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Lutjanidae",
+    "genus": "Lutjanus",
+    "species": "lemniscatus",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "lutjanus_lemniscatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "snap",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C46658",
+    "secondary": "#AAB7BC",
+    "accent": "#F88325"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    2,
+    80
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35.0,
+    35.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看褶尾笛鲷的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "头部略尖，尾柄有力",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "笛鲷常利用礁体作掩护，也会离开礁区觅食。",
+    "FishBase 收录的褶尾笛鲷最大全长为 65 厘米。",
+    "褶尾笛鲷的记录水深为 2 至 80 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.6,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/157"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "sphyraena_barracuda",
+  "name_zh": "大魣",
+  "name_en": "Great barracuda",
+  "name_latin": "Sphyraena barracuda",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Carangaria/misc",
+    "family": "Sphyraenidae",
+    "genus": "Sphyraena",
+    "species": "barracuda"
+  },
+  "base_mesh": "sphyraena_barracuda",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "needle",
+  "atlas_pattern": "v13",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#B7C5CA",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    140,
+    140
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察大魣的吻尖，再对照体表的横带。",
+  "features": [
+    "吻尖，颌长，身体像一根梭子",
+    "模型配色为蓝灰色、银灰色、黑色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "梭鱼能短距离加速，靠锋利的牙齿咬住猎物。",
+    "FishBase 收录的大魣最大全长为 2 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.7,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1235"
+}

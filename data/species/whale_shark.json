@@ -1,0 +1,35 @@
+{
+  "id": "whale_shark",
+  "name_zh": "鲸鲨",
+  "name_en": "Whale shark",
+  "name_latin": "Rhincodon typus",
+  "group": "chondrichthyes",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Elasmobranchii", "order": "Orectolobiformes", "family": "Rhincodontidae", "genus": "Rhincodon", "species": "typus"},
+  "base_mesh": "whale_shark",
+  "body_plan": "shark",
+  "variant": {"scale": [0.92, 1.08], "hue_shift": [-0.03, 0.03], "tail_type": "lunate", "body_ratio": 1.1, "fin_scale": 1.25},
+  "colors": {"primary": "#3B4C5A", "secondary": "#E7E8E2", "accent": "#7E919E"},
+  "habitat": ["open_ocean", "coral_reef"],
+  "depth_range_m": [0, 1928],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": ["大青鲨", "虎鲨"],
+  "prey": ["浮游动物", "小型鱼类", "squid"],
+  "iucn": "EN",
+  "size_cm": [1000, 1200],
+  "observation_zh": "沿背部白斑看到尾部，留意它和蓝鲸摆尾方向的差异。",
+  "features": [
+    "深蓝灰色体表布满白色斑点，排列成棋盘状",
+    "口裂宽大且位于吻端，口内有多排细小牙齿",
+    "体侧有 5 对宽大的鳃裂",
+    "背部有纵向的皮肤嵴，尾鳍呈新月形"
+  ],
+  "fun_facts": [
+    "是现存最大的鱼类，最大记录体长约 18 米，却主要以浮游生物和小鱼为食。",
+    "每条鲸鲨的斑点图案都独一无二，科学家据此进行个体识别。",
+    "可进行数千公里的跨洋迁徙，并有记录下潜至约 1900 米深。"
+  ],
+  "behavior": {"school_radius": 20.0, "max_speed": 1.6, "alert_distance": 25.0, "flee_speed_mult": 1.5},
+  "sources": ["WoRMS", "FishBase", "IUCN", "OBIS"]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "sepia_mestus",
+  "edition": "shelf-1000",
+  "name_zh": "丰收乌贼",
+  "name_en": "Reaper cuttlefish",
+  "name_latin": "Sepia mestus",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Sepiidae",
+    "genus": "Sepia",
+    "species": "mestus",
+    "class": "Cephalopoda",
+    "order": "Sepiida"
+  },
+  "base_mesh": "sepia_mestus",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "cuttle",
+  "atlas_pattern": "mottled",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#BB3C29",
+    "secondary": "#F98425",
+    "accent": "#DDDBCD"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    22
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    9.0,
+    9.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看丰收乌贼的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "外套膜宽，侧缘具有波动的鳍",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "乌贼用体内的海螵蛸调节浮力，也能喷射水流推进。",
+    "SeaLifeBase 收录的丰收乌贼最大外套膜长为 7.7 厘米。",
+    "丰收乌贼的记录水深为 0 至 22 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.42,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/57258"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "common_octopus",
+  "name_zh": "普通章鱼",
+  "name_en": "Common octopus",
+  "name_latin": "Octopus vulgaris",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "family": "Octopodidae",
+    "genus": "Octopus",
+    "species": "vulgaris"
+  },
+  "base_mesh": "octopus",
+  "variant": {
+    "scale": [0.9, 1.2],
+    "hue_shift": [-0.06, 0.06],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 0.9
+  },
+  "colors": {
+    "primary": "#9B5A3C",
+    "secondary": "#D8BFA0",
+    "accent": "#5E2E20"
+  },
+  "habitat": ["coral_reef", "rocky_reef", "sandy_flat", "seagrass_meadow"],
+  "depth_range_m": [0, 200],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["giant_moray", "grouper", "bottlenose_dolphin"],
+  "prey": ["spiny_lobster", "mantis_shrimp"],
+  "iucn": "LC",
+  "size_cm": [60, 100],
+  "observation_zh": "转到腕足的内侧，沿着弯曲的腕找吸盘。",
+  "features": [
+    "八条腕足，每条腕上有两排吸盘",
+    "皮肤可迅速改变颜色并改变表面纹理",
+    "没有内壳，身体柔软，能钻进狭小的礁石缝隙",
+    "受惊时喷出墨汁，并借漏斗喷水快速后退"
+  ],
+  "fun_facts": [
+    "普通章鱼有三颗心脏，血液因含血蓝蛋白而呈蓝色。",
+    "雌性产卵后会守护卵群直到孵化，随后很快死亡。",
+    "章鱼的腕足能各自独立行动，吸盘上的化学感受器可以“尝”出猎物，即使看不见也能在礁缝中定位食物。"
+  ],
+  "behavior": {
+    "school_radius": 1.0,
+    "max_speed": 0.8,
+    "alert_distance": 2.5,
+    "flee_speed_mult": 2.5
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN", "OBIS"]
+}

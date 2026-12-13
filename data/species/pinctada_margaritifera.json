@@ -1,0 +1,76 @@
+{
+  "id": "pinctada_margaritifera",
+  "name_zh": "黑蝶贝",
+  "name_en": "Pacific pearl-oyster",
+  "name_latin": "Pinctada margaritifera",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Ostreida",
+    "family": "Margaritidae",
+    "genus": "Pinctada",
+    "species": "margaritifera"
+  },
+  "base_mesh": "pinctada_margaritifera",
+  "body_plan": "brachiopod",
+  "atlas_profile": "oyster",
+  "atlas_pattern": "rim",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    7.3,
+    7.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黑蝶贝的两片贝壳包围柔软的身体，再对照体表的镶边。",
+  "features": [
+    "两片贝壳包围柔软的身体",
+    "模型配色为黑色、灰绿色、白色，留意镶边的分布"
+  ],
+  "fun_facts": [
+    "珍珠贝的外套膜能分泌珍珠质，在贝壳内侧形成光泽。",
+    "SeaLifeBase 收录的黑蝶贝最大壳长为 9.8 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=47112&lang=English"
+}

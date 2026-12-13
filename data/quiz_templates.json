@@ -1,0 +1,74 @@
+{
+  "templates": [
+    {
+      "id": "iucn_status",
+      "answer_field": "iucn",
+      "label": "iucn",
+      "options": 4,
+      "question_zh": "{name} 在 IUCN 红色名录中的受威胁等级是？",
+      "question_en": "What is the IUCN Red List status of {name}?",
+      "explain_zh": "该物种的 IUCN 红色名录等级可在 iucn.org 查询，等级反映的是灭绝风险而非数量多少。",
+      "explain_en": "IUCN Red List categories describe extinction risk, not raw abundance; check iucn.org for the current assessment."
+    },
+    {
+      "id": "diet_type",
+      "answer_field": "diet",
+      "label": "diet",
+      "options": 4,
+      "question_zh": "{name} 的食性属于哪一类？",
+      "question_en": "Which feeding guild does {name} belong to?",
+      "explain_zh": "食性决定该物种在食物网中的位置，也影响它出现的深度与栖息地。",
+      "explain_en": "Feeding guild determines the species' position in the food web and shapes its depth and habitat."
+    },
+    {
+      "id": "social_structure",
+      "answer_field": "social",
+      "label": "social",
+      "options": 4,
+      "question_zh": "{name} 通常的社会结构是？",
+      "question_en": "What is the typical social structure of {name}?",
+      "explain_zh": "社会结构直接影响群体防御、觅食效率与繁殖策略。",
+      "explain_en": "Social structure shapes group defence, foraging efficiency and reproductive strategy."
+    },
+    {
+      "id": "activity_pattern",
+      "answer_field": "activity",
+      "label": "activity",
+      "options": 4,
+      "question_zh": "{name} 的昼夜活动节律属于？",
+      "question_en": "What is the activity pattern of {name}?",
+      "explain_zh": "昼夜节律与捕食、避敌和光强适应密切相关。",
+      "explain_en": "Diel activity is tied to predation, predator avoidance and light adaptation."
+    },
+    {
+      "id": "taxon_group",
+      "answer_field": "group",
+      "label": "group",
+      "options": 4,
+      "question_zh": "{name} 属于下列哪一个类群？",
+      "question_en": "Which taxonomic group does {name} belong to?",
+      "explain_zh": "分类学是理解演化关系与形态差异的基础。",
+      "explain_en": "Taxonomy is the basis for understanding evolutionary relationships and morphological differences."
+    },
+    {
+      "id": "habitat_type",
+      "answer_field": "habitat",
+      "label": "habitat",
+      "options": 4,
+      "question_zh": "根据游戏图鉴，哪一处可以观察到{name}？",
+      "question_en": "Which site in the field guide hosts {name}?",
+      "explain_zh": "生境选择由食物、底质、光照与躲避捕食者的需求共同决定。",
+      "explain_en": "Habitat choice balances food, substrate, light and predator refuge."
+    },
+    {
+      "id": "scientific_name",
+      "answer_field": "name_latin",
+      "label": "name_latin",
+      "options": 4,
+      "question_zh": "图鉴中，{name} 对应的学名是哪一个？",
+      "question_en": "Which scientific name is listed for {name}?",
+      "explain_zh": "可以先看属名，再比较后面的种加词。中文俗名有时因地区而异。",
+      "explain_en": "Compare the genus first, then the specific epithet. Common names can vary across regions."
+    }
+  ]
+}

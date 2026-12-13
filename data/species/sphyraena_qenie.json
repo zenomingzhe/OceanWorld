@@ -1,0 +1,81 @@
+{
+  "id": "sphyraena_qenie",
+  "edition": "shelf-1000",
+  "name_zh": "暗鳍金梭鱼",
+  "name_en": "Blackfin barracuda",
+  "name_latin": "Sphyraena qenie",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Sphyraenidae",
+    "genus": "Sphyraena",
+    "species": "qenie",
+    "class": "Teleostei",
+    "order": "Carangaria/misc"
+  },
+  "base_mesh": "sphyraena_qenie",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "needle",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C89836",
+    "secondary": "#C1CAC7",
+    "accent": "#8397A9"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    80.0,
+    80.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看暗鳍金梭鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "吻尖，颌长，身体像一根梭子",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "梭鱼能短距离加速，靠锋利的牙齿咬住猎物。",
+    "FishBase 收录的暗鳍金梭鱼最大全长为 170 厘米。",
+    "暗鳍金梭鱼的记录水深为 0 至 100 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.92,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7939"
+}

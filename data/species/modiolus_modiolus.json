@@ -1,0 +1,80 @@
+{
+  "id": "modiolus_modiolus",
+  "edition": "shelf-1000",
+  "name_zh": "偏顶蛤",
+  "name_en": "Northern horsemussel",
+  "name_latin": "Modiolus modiolus",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Mytilidae",
+    "genus": "Modiolus",
+    "species": "modiolus",
+    "class": "Bivalvia",
+    "order": "Mytilida"
+  },
+  "base_mesh": "modiolus_modiolus",
+  "body_plan": "brachiopod",
+  "atlas_profile": "mussel",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#966748",
+    "accent": "#F9F9EF"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    5,
+    280
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    12.6,
+    12.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看偏顶蛤的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "贝壳狭长，前端较窄",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "贻贝分泌足丝黏附在坚硬表面，用鳃滤取食物。",
+    "SeaLifeBase 收录的偏顶蛤最大全长为 18 厘米。",
+    "偏顶蛤的记录水深为 5 至 280 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/47658"
+}

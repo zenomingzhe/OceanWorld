@@ -1,0 +1,55 @@
+{
+  "id": "staghorn_coral",
+  "name_zh": "鹿角轴孔珊瑚",
+  "name_en": "Staghorn coral",
+  "name_latin": "Acropora cervicornis",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Scleractinia",
+    "family": "Acroporidae",
+    "genus": "Acropora",
+    "species": "cervicornis"
+  },
+  "base_mesh": "coral_branching",
+  "variant": {
+    "scale": [0.8, 1.3],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "fan",
+    "body_ratio": 1.1,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#C79C63",
+    "secondary": "#F4ECDD",
+    "accent": "#7E9B8A"
+  },
+  "habitat": ["coral_reef", "shallow_lagoon"],
+  "depth_range_m": [1, 30],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "colony",
+  "predators": ["crown_of_thorns", "parrotfish", "pufferfish"],
+  "prey": ["浮游动物"],
+  "iucn": "CR",
+  "size_cm": [100, 200],
+  "observation_zh": "沿主枝向上追踪分叉，找出浅色的枝端。",
+  "features": [
+    "分枝像鹿角，枝条末端常见白色生长点",
+    "群体可长到 2 米宽，枝条密集时形成灌木状",
+    "表面密布细小珊瑚虫孔，触手多在夜间伸出"
+  ],
+  "fun_facts": [
+    "鹿角轴孔珊瑚生长较快；被水流折断的枝条能重新附着在礁石上，长成新的群体，这是它扩张礁区的方式之一。",
+    "它和虫黄藻共生：虫黄藻白天光合作用供能，珊瑚虫夜间捕食浮游动物；加勒比海种群因白化与疾病被 IUCN 评估为极危。"
+  ],
+  "behavior": {
+    "school_radius": 0.5,
+    "max_speed": 0.0,
+    "alert_distance": 0.0,
+    "flee_speed_mult": 1.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

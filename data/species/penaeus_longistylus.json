@@ -1,0 +1,79 @@
+{
+  "id": "penaeus_longistylus",
+  "edition": "shelf-1000",
+  "name_zh": "红斑对虾",
+  "name_en": "Redspot king prawn",
+  "name_latin": "Penaeus longistylus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "family": "Penaeidae",
+    "genus": "Penaeus",
+    "species": "longistylus",
+    "class": "Malacostraca",
+    "order": "Decapoda"
+  },
+  "base_mesh": "penaeus_longistylus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#BB7451",
+    "secondary": "#A33F32",
+    "accent": "#6F3742"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    55
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    10.4,
+    10.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看红斑对虾的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "SeaLifeBase 收录的红斑对虾最大全长为 14.8 厘米。",
+    "红斑对虾的记录水深为 0 至 55 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/14826"
+}

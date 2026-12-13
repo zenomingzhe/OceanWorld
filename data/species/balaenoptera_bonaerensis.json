@@ -1,0 +1,76 @@
+{
+  "id": "balaenoptera_bonaerensis",
+  "name_zh": "南极小须鲸",
+  "name_en": "Antarctic minke whale",
+  "name_latin": "Balaenoptera bonaerensis",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Balaenopteridae",
+    "genus": "Balaenoptera",
+    "species": "bonaerensis"
+  },
+  "base_mesh": "balaenoptera_bonaerensis",
+  "body_plan": "whale",
+  "atlas_profile": "rorqual",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#486887",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "polar"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    621.6,
+    621.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察南极小须鲸的身躯修长，再对照体表的渐变。",
+  "features": [
+    "身躯修长，背鳍位置靠后",
+    "模型配色为灰绿色、蓝灰色、白色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "须鲸用鲸须滤取食物，需要浮出水面呼吸。",
+    "SeaLifeBase 收录的南极小须鲸最大全长为 8.4 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=70932&lang=English"
+}

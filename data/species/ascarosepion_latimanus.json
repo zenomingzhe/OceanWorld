@@ -1,0 +1,76 @@
+{
+  "id": "ascarosepion_latimanus",
+  "name_zh": "宽腕乌贼",
+  "name_en": "Broadclub cuttlefish",
+  "name_latin": "Ascarosepion latimanus",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Sepiida",
+    "family": "Sepiidae",
+    "genus": "Ascarosepion",
+    "species": "latimanus"
+  },
+  "base_mesh": "ascarosepion_latimanus",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "cuttle",
+  "atlas_pattern": "maze",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    8,
+    55
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    62.9,
+    62.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察宽腕乌贼的外套膜宽，再对照体表的曲线纹。",
+  "features": [
+    "外套膜宽，侧缘具有波动的鳍",
+    "模型配色为棕色、灰绿色、白色，留意曲线纹的分布"
+  ],
+  "fun_facts": [
+    "乌贼用体内的海螵蛸调节浮力，也能喷射水流推进。",
+    "SeaLifeBase 收录的宽腕乌贼最大外套膜长为 50 厘米。这个长度不含腕和触腕。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.01,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=57385&lang=English"
+}

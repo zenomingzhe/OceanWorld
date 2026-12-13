@@ -1,0 +1,79 @@
+{
+  "id": "laevichlamys_squamosa",
+  "edition": "shelf-1000",
+  "name_zh": "疏鳞海扇蛤",
+  "name_en": "Squamose scallop",
+  "name_latin": "Laevichlamys squamosa",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Pectinidae",
+    "genus": "Laevichlamys",
+    "species": "squamosa",
+    "class": "Bivalvia",
+    "order": "Pectinida"
+  },
+  "base_mesh": "laevichlamys_squamosa",
+  "body_plan": "brachiopod",
+  "atlas_profile": "scallop",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#845B40",
+    "secondary": "#7549AD",
+    "accent": "#DBD9CB"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    80
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    3.5,
+    3.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看疏鳞海扇蛤的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "扇形贝壳上具有辐射肋",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "扇贝能通过快速开合贝壳短距离游动。",
+    "SeaLifeBase 收录的疏鳞海扇蛤最大壳长为 5 厘米。",
+    "疏鳞海扇蛤的记录水深为 0 至 80 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/106323"
+}

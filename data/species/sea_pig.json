@@ -1,0 +1,75 @@
+{
+  "id": "sea_pig",
+  "name_zh": "球海猪",
+  "name_en": "Sea pig",
+  "name_latin": "Scotoplanes globosa",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Elasipodida",
+    "family": "Elpidiidae",
+    "genus": "Scotoplanes",
+    "species": "globosa"
+  },
+  "base_mesh": "sea_pig",
+  "body_plan": "sea_cucumber",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#e9a295",
+    "secondary": "#b25b68",
+    "accent": "#ffddbd"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    1000,
+    6000
+  ],
+  "activity": "cathemeral",
+  "diet": "detritivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "有机碎屑"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    17,
+    17
+  ],
+  "size_basis": "model",
+  "observation_zh": "从低处观察两侧的粗管足和背上的突起。",
+  "features": [
+    "浅粉色的身体两侧有粗长管足",
+    "背面有长突起，身体柔软"
+  ],
+  "fun_facts": [
+    "海猪属于海参，用长管足在细软的海底行走。",
+    "它在表层沉积物里寻找刚刚落下的有机碎屑。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.041,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/sea-pig/"
+}

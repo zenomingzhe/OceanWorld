@@ -1,0 +1,76 @@
+{
+  "id": "acanthurus_sohal",
+  "name_zh": "索氏刺尾鱼",
+  "name_en": "Sohal surgeonfish",
+  "name_latin": "Acanthurus sohal",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "sohal"
+  },
+  "base_mesh": "acanthurus_sohal",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "h10",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#192132",
+    "accent": "#FF8726"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    29.6,
+    29.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察索氏刺尾鱼的侧扁的椭圆形身体，再对照体表的纵纹。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型配色为蓝灰色、黑色、橙色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的索氏刺尾鱼最大全长为 40 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.71,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4740"
+}

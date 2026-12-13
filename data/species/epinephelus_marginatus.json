@@ -1,0 +1,76 @@
+{
+  "id": "epinephelus_marginatus",
+  "name_zh": "褐石斑鱼",
+  "name_en": "Dusky grouper",
+  "name_latin": "Epinephelus marginatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "marginatus"
+  },
+  "base_mesh": "epinephelus_marginatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    8,
+    300
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    111,
+    111
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察褐石斑鱼的口裂宽大，再对照体表的斑驳纹。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型配色为棕色、灰绿色、黄色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的褐石斑鱼最大全长为 1.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.44,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6470"
+}

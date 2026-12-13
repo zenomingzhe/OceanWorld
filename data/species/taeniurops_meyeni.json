@@ -1,0 +1,80 @@
+{
+  "id": "taeniurops_meyeni",
+  "edition": "shelf-1000",
+  "name_zh": "迈氏条尾魟",
+  "name_en": "Round ribbontail ray",
+  "name_latin": "Taeniurops meyeni",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Dasyatidae",
+    "genus": "Taeniurops",
+    "species": "meyeni",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes"
+  },
+  "base_mesh": "taeniurops_meyeni",
+  "body_plan": "ray",
+  "atlas_profile": "ray",
+  "atlas_pattern": "tips",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8B5F43",
+    "secondary": "#5E6A63",
+    "accent": "#6C7A72"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    500
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    231.0,
+    231.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看迈氏条尾魟的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "胸鳍连成扁平体盘，尾部细长",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "魟的眼和喷水孔位于背面，口和鳃裂在腹面。",
+    "FishBase 收录的迈氏条尾魟最大全长为 330 厘米。",
+    "迈氏条尾魟的记录水深为 1 至 500 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.98,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6482"
+}

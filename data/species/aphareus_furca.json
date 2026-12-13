@@ -1,0 +1,82 @@
+{
+  "id": "aphareus_furca",
+  "edition": "shelf-1000",
+  "name_zh": "榄色细齿笛鲷",
+  "name_en": "Small toothed jobfish",
+  "name_latin": "Aphareus furca",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Lutjanidae",
+    "genus": "Aphareus",
+    "species": "furca",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "aphareus_furca",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "snap",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C46658",
+    "secondary": "#A0ACB1",
+    "accent": "#F98C27"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    122
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25.0,
+    25.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看榄色细齿笛鲷的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "头部略尖，尾柄有力",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "笛鲷常利用礁体作掩护，也会离开礁区觅食。",
+    "FishBase 收录的榄色细齿笛鲷最大全长为 70 厘米。",
+    "榄色细齿笛鲷的记录水深为 0 至 122 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/81"
+}

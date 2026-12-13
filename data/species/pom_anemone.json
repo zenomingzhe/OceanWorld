@@ -1,0 +1,75 @@
+{
+  "id": "pom_anemone",
+  "name_zh": "绒球海葵",
+  "name_en": "Pom-pom anemone",
+  "name_latin": "Liponema brevicorne",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Actiniaria",
+    "family": "Liponematidae",
+    "genus": "Liponema",
+    "species": "brevicorne"
+  },
+  "base_mesh": "pom_anemone",
+  "body_plan": "sea_anemone",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#eb955d",
+    "secondary": "#b13f43",
+    "accent": "#fed89b"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    100,
+    4100
+  ],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "colony",
+  "predators": [],
+  "prey": [
+    "浮游生物"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    30,
+    30
+  ],
+  "size_basis": "model",
+  "observation_zh": "从侧面看短触手怎样围成球状，再和壮丽海葵比较。",
+  "features": [
+    "短而密的触手形成圆球状轮廓",
+    "触手从口盘向四周放射"
+  ],
+  "fun_facts": [
+    "同一种海葵有时鼓成球，有时收缩得很扁，辨认时要留意触手。",
+    "海葵属于动物，触手能从水流中捕获浮游生物。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/pom-pom-anemone/"
+}

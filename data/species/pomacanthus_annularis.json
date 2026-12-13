@@ -1,0 +1,80 @@
+{
+  "id": "pomacanthus_annularis",
+  "edition": "shelf-1000",
+  "name_zh": "环纹刺盖鱼",
+  "name_en": "Bluering angelfish",
+  "name_latin": "Pomacanthus annularis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacanthidae",
+    "genus": "Pomacanthus",
+    "species": "annularis",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "pomacanthus_annularis",
+  "body_plan": "fish_disc",
+  "atlas_profile": "angel",
+  "atlas_pattern": "mottled",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#68766E",
+    "secondary": "#A1AEB2",
+    "accent": "#F7F5E5"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    1,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    31.5,
+    31.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看环纹刺盖鱼的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "体侧宽大，背鳍和臀鳍向后延伸",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "棘蝶鱼的鳃盖附近有棘，可以据此与蝴蝶鱼区分。",
+    "FishBase 收录的环纹刺盖鱼最大全长为 45 厘米。",
+    "环纹刺盖鱼的记录水深为 1 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.58,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7902"
+}

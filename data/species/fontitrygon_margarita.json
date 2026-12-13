@@ -1,0 +1,80 @@
+{
+  "id": "fontitrygon_margarita",
+  "edition": "shelf-1000",
+  "name_zh": "珠粒魟",
+  "name_en": "Daisy stingray",
+  "name_latin": "Fontitrygon margarita",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Dasyatidae",
+    "genus": "Fontitrygon",
+    "species": "margarita",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes"
+  },
+  "base_mesh": "fontitrygon_margarita",
+  "body_plan": "ray",
+  "atlas_profile": "ray",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#906345",
+    "secondary": "#637169",
+    "accent": "#616E66"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    1,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    60.0,
+    60.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看珠粒魟的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "胸鳍连成扁平体盘，尾部细长",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "魟的眼和喷水孔位于背面，口和鳃裂在腹面。",
+    "FishBase 收录的珠粒魟最大体盘宽为 100 厘米。",
+    "珠粒魟的记录水深为 1 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.78,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4954"
+}

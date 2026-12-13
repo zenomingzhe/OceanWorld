@@ -1,0 +1,76 @@
+{
+  "id": "dasyatis_pastinaca",
+  "name_zh": "普通魟",
+  "name_en": "Common stingray",
+  "name_latin": "Dasyatis pastinaca",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes",
+    "family": "Dasyatidae",
+    "genus": "Dasyatis",
+    "species": "pastinaca"
+  },
+  "base_mesh": "dasyatis_pastinaca",
+  "body_plan": "ray",
+  "atlas_profile": "ray",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    5,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    51.4,
+    51.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察普通魟的胸鳍连成扁平体盘，再对照身体两侧的颜色。",
+  "features": [
+    "胸鳍连成扁平体盘，尾部细长",
+    "模型以棕色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "魟的眼和喷水孔位于背面，口和鳃裂在腹面。",
+    "FishBase 收录的普通魟最大体盘宽为 69.5 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.9,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/2060"
+}

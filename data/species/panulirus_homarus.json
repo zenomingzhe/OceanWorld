@@ -1,0 +1,77 @@
+{
+  "id": "panulirus_homarus",
+  "name_zh": "波纹龙虾",
+  "name_en": "Scalloped spiny lobster",
+  "name_latin": "Panulirus homarus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Palinuridae",
+    "genus": "Panulirus",
+    "species": "homarus"
+  },
+  "base_mesh": "panulirus_homarus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "lobster",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#F6F4E4",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    1,
+    90
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    25,
+    25
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察波纹龙虾的长触角向前伸展，再对照体表的网纹。",
+  "features": [
+    "长触角向前伸展，腹部分节",
+    "模型配色为灰绿色、白色、棕色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "龙虾用长触角探索前方，也能突然屈腹向后逃离。",
+    "SeaLifeBase 收录的波纹龙虾最大全长为 31 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=15031&lang=English"
+}

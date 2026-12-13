@@ -1,0 +1,79 @@
+{
+  "id": "seriola_rivoliana",
+  "edition": "shelf-1000",
+  "name_zh": "新西兰鰤",
+  "name_en": "Longfin yellowtail",
+  "name_latin": "Seriola rivoliana",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Carangidae",
+    "genus": "Seriola",
+    "species": "rivoliana",
+    "class": "Teleostei",
+    "order": "Carangiformes"
+  },
+  "base_mesh": "seriola_rivoliana",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2D495C",
+    "secondary": "#DDE7E4",
+    "accent": "#8A9FB2"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    5,
+    245
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    90.0,
+    90.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看新西兰鰤的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的新西兰鰤最大叉长为 160 厘米。",
+    "新西兰鰤的记录水深为 5 至 245 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.99,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1007"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "lutjanus_sebae",
+  "name_zh": "千年笛鲷",
+  "name_en": "Emperor red snapper",
+  "name_latin": "Lutjanus sebae",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Lutjanidae",
+    "genus": "Lutjanus",
+    "species": "sebae"
+  },
+  "base_mesh": "lutjanus_sebae",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "snap",
+  "atlas_pattern": "v3",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#D84630",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    5,
+    180
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    60,
+    60
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察千年笛鲷的头部略尖，再对照体表的横带。",
+  "features": [
+    "头部略尖，尾柄有力",
+    "模型配色为白色、红色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "笛鲷常利用礁体作掩护，也会离开礁区觅食。",
+    "FishBase 收录的千年笛鲷最大叉长为 1.16 米。叉长量到尾鳍分叉处。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.98,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/178"
+}

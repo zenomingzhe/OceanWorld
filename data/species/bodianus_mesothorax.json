@@ -1,0 +1,82 @@
+{
+  "id": "bodianus_mesothorax",
+  "edition": "shelf-1000",
+  "name_zh": "中胸普提鱼",
+  "name_en": "Splitlevel hogfish",
+  "name_latin": "Bodianus mesothorax",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Labridae",
+    "genus": "Bodianus",
+    "species": "mesothorax",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "bodianus_mesothorax",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 32.8
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#BE3D2A",
+    "secondary": "#1E5FB9",
+    "accent": "#E8C437"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    17.5,
+    17.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看中胸普提鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的中胸普提鱼最大全长为 25 厘米。",
+    "中胸普提鱼的记录水深为 0 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.48,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5501"
+}

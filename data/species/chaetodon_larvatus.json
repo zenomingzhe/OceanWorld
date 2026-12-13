@@ -1,0 +1,79 @@
+{
+  "id": "chaetodon_larvatus",
+  "edition": "shelf-1000",
+  "name_zh": "怪蝴蝶鱼",
+  "name_en": "Hooded butterflyfish",
+  "name_latin": "Chaetodon larvatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Chaetodontidae",
+    "genus": "Chaetodon",
+    "species": "larvatus",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "chaetodon_larvatus",
+  "body_plan": "fish_disc",
+  "atlas_profile": "butter",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#EAE8D9",
+    "secondary": "#E2BF36",
+    "accent": "#171F2F"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    3,
+    12
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    12.0,
+    12.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看怪蝴蝶鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体高而扁，口小而突出",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "蝴蝶鱼的小口适合在礁石表面和缝隙间取食。",
+    "FishBase 收录的怪蝴蝶鱼最大全长为 12 厘米。",
+    "怪蝴蝶鱼的记录水深为 3 至 12 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.44,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12287"
+}

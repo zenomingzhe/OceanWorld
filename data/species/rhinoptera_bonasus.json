@@ -1,0 +1,76 @@
+{
+  "id": "rhinoptera_bonasus",
+  "name_zh": "牛鼻鲼",
+  "name_en": "Cownose ray",
+  "name_latin": "Rhinoptera bonasus",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes",
+    "family": "Rhinopteridae",
+    "genus": "Rhinoptera",
+    "species": "bonasus"
+  },
+  "base_mesh": "rhinoptera_bonasus",
+  "body_plan": "manta_ray",
+  "atlas_profile": "eagle",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    22
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    88.8,
+    88.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察牛鼻鲼的体盘宽，再对照身体两侧的颜色。",
+  "features": [
+    "体盘宽，左右胸鳍如翼",
+    "模型以棕色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "胸鳍展开时像翅膀，观察胸鳍边缘上下摆动的顺序。",
+    "FishBase 收录的牛鼻鲼最大体盘宽为 1.2 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.24,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/2584"
+}

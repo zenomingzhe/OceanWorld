@@ -1,0 +1,80 @@
+{
+  "id": "plectranthias_fourmanoiri",
+  "edition": "shelf-1000",
+  "name_zh": "福氏棘花鮨",
+  "name_en": "Doublespot perchlet",
+  "name_latin": "Plectranthias fourmanoiri",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Anthiadidae",
+    "genus": "Plectranthias",
+    "species": "fourmanoiri",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "plectranthias_fourmanoiri",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "school",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#7046A6",
+    "secondary": "#E7C337",
+    "accent": "#F2CD3A"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    5,
+    44
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    3.3,
+    3.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看福氏棘花鮨的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "尾鳍分叉，身体小而侧扁",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "花鮨常在礁坡上方的水流中截取浮游动物。",
+    "FishBase 收录的福氏棘花鮨最大全长为 4.7 厘米。",
+    "福氏棘花鮨的记录水深为 5 至 44 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.38,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12797"
+}

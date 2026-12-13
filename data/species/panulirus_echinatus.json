@@ -1,0 +1,80 @@
+{
+  "id": "panulirus_echinatus",
+  "edition": "shelf-1000",
+  "name_zh": "刺龙虾",
+  "name_en": "Brown spiny lobster",
+  "name_latin": "Panulirus echinatus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "family": "Palinuridae",
+    "genus": "Panulirus",
+    "species": "echinatus",
+    "class": "Malacostraca",
+    "order": "Decapoda"
+  },
+  "base_mesh": "panulirus_echinatus",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "lobster",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#C67B55",
+    "secondary": "#DCC4A3",
+    "accent": "#5E2E38"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    35
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    39.0,
+    39.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看刺龙虾的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "长触角向前伸展，腹部分节",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "龙虾用长触角探索前方，也能突然屈腹向后逃离。",
+    "SeaLifeBase 收录的刺龙虾最大全长为 39 厘米。",
+    "刺龙虾的记录水深为 0 至 35 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/15029"
+}

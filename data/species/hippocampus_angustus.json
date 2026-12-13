@@ -1,0 +1,79 @@
+{
+  "id": "hippocampus_angustus",
+  "edition": "shelf-1000",
+  "name_zh": "西澳海马",
+  "name_en": "Western spiny seahorse",
+  "name_latin": "Hippocampus angustus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Syngnathidae",
+    "genus": "Hippocampus",
+    "species": "angustus",
+    "class": "Teleostei",
+    "order": "Syngnathiformes"
+  },
+  "base_mesh": "hippocampus_angustus",
+  "body_plan": "fish_seahorse",
+  "atlas_profile": "horse",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F996B3",
+    "secondary": "#E14932",
+    "accent": "#D9839C"
+  },
+  "habitat": [
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    3,
+    63
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15.4,
+    15.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看西澳海马的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "头颈弯曲，尾端卷起",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "海马用尾部缠住支撑物，雄性有育儿袋。",
+    "FishBase 收录的西澳海马最大全长为 22 厘米。",
+    "西澳海马的记录水深为 3 至 63 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/13100"
+}

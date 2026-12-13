@@ -1,0 +1,79 @@
+{
+  "id": "pomacanthus_zonipectus",
+  "edition": "shelf-1000",
+  "name_zh": "胸带刺盖鱼",
+  "name_en": "Cortez angelfish",
+  "name_latin": "Pomacanthus zonipectus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacanthidae",
+    "genus": "Pomacanthus",
+    "species": "zonipectus",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "pomacanthus_zonipectus",
+  "body_plan": "fish_disc",
+  "atlas_profile": "angel",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#5A665F",
+    "secondary": "#ABB8BC",
+    "accent": "#F2F0E0"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    6,
+    12
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    26.0,
+    26.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看胸带刺盖鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体侧宽大，背鳍和臀鳍向后延伸",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "棘蝶鱼的鳃盖附近有棘，可以据此与蝴蝶鱼区分。",
+    "FishBase 收录的胸带刺盖鱼最大全长为 46 厘米。",
+    "胸带刺盖鱼的记录水深为 6 至 12 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.54,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/8328"
+}

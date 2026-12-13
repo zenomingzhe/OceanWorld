@@ -1,0 +1,76 @@
+{
+  "id": "tridacna_crocea",
+  "name_zh": "番红砗磲",
+  "name_en": "Crocus giant clam",
+  "name_latin": "Tridacna crocea",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "family": "Cardiidae",
+    "genus": "Tridacna",
+    "species": "crocea"
+  },
+  "base_mesh": "tridacna_crocea",
+  "body_plan": "brachiopod",
+  "atlas_profile": "clam",
+  "atlas_pattern": "maze",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#2167C8",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11,
+    11
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察番红砗磲的贝壳边缘呈波浪状，再对照体表的曲线纹。",
+  "features": [
+    "贝壳边缘呈波浪状，外套膜外露",
+    "模型配色为青绿色、蓝色、黄色，留意曲线纹的分布"
+  ],
+  "fun_facts": [
+    "番红砗磲能嵌入珊瑚岩中，伸出外套膜接受阳光。",
+    "SeaLifeBase 收录的番红砗磲最大壳长为 15 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=84545&lang=English"
+}

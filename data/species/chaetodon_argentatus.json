@@ -1,0 +1,81 @@
+{
+  "id": "chaetodon_argentatus",
+  "edition": "shelf-1000",
+  "name_zh": "银身蝴蝶鱼",
+  "name_en": "Asian butterflyfish",
+  "name_latin": "Chaetodon argentatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Chaetodontidae",
+    "genus": "Chaetodon",
+    "species": "argentatus",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "chaetodon_argentatus",
+  "body_plan": "fish_disc",
+  "atlas_profile": "butter",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 55.6
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#B7C4CC",
+    "secondary": "#F9DF3F",
+    "accent": "#182031"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    5,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.0,
+    14.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看银身蝴蝶鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体高而扁，口小而突出",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "蝴蝶鱼的小口适合在礁石表面和缝隙间取食。",
+    "FishBase 收录的银身蝴蝶鱼最大全长为 20 厘米。",
+    "银身蝴蝶鱼的记录水深为 5 至 20 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6665"
+}

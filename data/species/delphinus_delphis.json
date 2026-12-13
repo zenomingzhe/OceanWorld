@@ -1,0 +1,76 @@
+{
+  "id": "delphinus_delphis",
+  "name_zh": "真海豚",
+  "name_en": "Common dolphin",
+  "name_latin": "Delphinus delphis",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Delphinidae",
+    "genus": "Delphinus",
+    "species": "delphis"
+  },
+  "base_mesh": "delphinus_delphis",
+  "body_plan": "dolphin",
+  "atlas_profile": "dolphin",
+  "atlas_pattern": "cross",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#FBD43C",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    192.4,
+    192.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察真海豚的额隆明显，再对照体表的交错纹。",
+  "features": [
+    "额隆明显，吻部前伸",
+    "模型配色为黑色、黄色、白色，留意交错纹的分布"
+  ],
+  "fun_facts": [
+    "海豚通过回声定位探测周围物体，用水平尾叶上下摆动推进。",
+    "SeaLifeBase 收录的真海豚最大全长为 2.6 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.17,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69381&lang=English"
+}

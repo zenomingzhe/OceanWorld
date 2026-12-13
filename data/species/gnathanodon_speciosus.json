@@ -1,0 +1,79 @@
+{
+  "id": "gnathanodon_speciosus",
+  "edition": "shelf-1000",
+  "name_zh": "黄鹂无齿鲹",
+  "name_en": "Golden trevally",
+  "name_latin": "Gnathanodon speciosus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Carangidae",
+    "genus": "Gnathanodon",
+    "species": "speciosus",
+    "class": "Teleostei",
+    "order": "Carangiformes"
+  },
+  "base_mesh": "gnathanodon_speciosus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#DEAE30",
+    "secondary": "#C4CDCB",
+    "accent": "#8CA2B5"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    80
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    75.0,
+    75.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黄鹂无齿鲹的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的黄鹂无齿鲹最大全长为 120 厘米。",
+    "黄鹂无齿鲹的记录水深为 0 至 80 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.89,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4464"
+}

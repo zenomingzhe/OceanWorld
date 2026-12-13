@@ -1,0 +1,80 @@
+{
+  "id": "scarus_coelestinus",
+  "edition": "shelf-1000",
+  "name_zh": "紫鹦嘴鱼",
+  "name_en": "Midnight parrotfish",
+  "name_latin": "Scarus coelestinus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Scaridae",
+    "genus": "Scarus",
+    "species": "coelestinus",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "scarus_coelestinus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "parrot",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#6F488A",
+    "secondary": "#42607D",
+    "accent": "#213177"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    5,
+    75
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50.0,
+    50.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看紫鹦嘴鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "吻端钝圆，尾柄结实",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼的齿板适于刮取附着在礁石表面的食物。",
+    "FishBase 收录的紫鹦嘴鱼最大全长为 77 厘米。",
+    "紫鹦嘴鱼的记录水深为 5 至 75 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.71,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1152"
+}

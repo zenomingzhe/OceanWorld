@@ -1,0 +1,58 @@
+{
+  "id": "leatherback_turtle",
+  "name_zh": "棱皮龟",
+  "name_en": "Leatherback sea turtle",
+  "name_latin": "Dermochelys coriacea",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Reptilia",
+    "order": "Testudines",
+    "family": "Dermochelyidae",
+    "genus": "Dermochelys",
+    "species": "coriacea"
+  },
+  "base_mesh": "leatherback_turtle",
+  "body_plan": "sea_turtle",
+  "variant": {
+    "scale": [1.1, 1.4],
+    "hue_shift": [-0.04, 0.04],
+    "tail_type": "rounded",
+    "body_ratio": 1.15,
+    "fin_scale": 1.3
+  },
+  "colors": {
+    "primary": "#2F3438",
+    "secondary": "#D9D5CB",
+    "accent": "#9E6B75"
+  },
+  "habitat": ["open_ocean", "deep_sea"],
+  "depth_range_m": [0, 1280],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["orca", "虎鲨"],
+  "prey": ["lion_mane_jelly", "moon_jelly", "樽海鞘"],
+  "iucn": "VU",
+  "size_cm": [130, 180],
+  "observation_zh": "从上方沿着背部的纵脊看，再比较绿海龟的甲片。",
+  "features": [
+    "背甲由革质皮肤覆盖骨板构成，没有角质盾片，具 7 条纵棱",
+    "体表深灰至黑色，散布白色与粉色斑点",
+    "体型最大的海龟，前肢极长呈桨状，无爪",
+    "上颌末端有两个明显的尖突，是棱皮龟的野外辨识特征"
+  ],
+  "fun_facts": [
+    "棱皮龟是唯一没有骨质硬壳的海龟，背甲由革质皮肤覆盖的骨板组成。",
+    "它是潜水最深的爬行动物，可下潜超过 1000 米捕食深水水母。",
+    "水母是它的主食；漂浮的塑料袋常被误认成水母吞下，是棱皮龟死亡的重要原因。"
+  ],
+  "behavior": {
+    "school_radius": 4.0,
+    "max_speed": 2.5,
+    "alert_distance": 12.0,
+    "flee_speed_mult": 1.8
+  },
+  "sources": ["WoRMS", "IUCN", "OBIS"]
+}

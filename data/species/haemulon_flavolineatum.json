@@ -1,0 +1,80 @@
+{
+  "id": "haemulon_flavolineatum",
+  "edition": "shelf-1000",
+  "name_zh": "黄仿石鲈",
+  "name_en": "French grunt",
+  "name_latin": "Haemulon flavolineatum",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Haemulidae",
+    "genus": "Haemulon",
+    "species": "flavolineatum",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "haemulon_flavolineatum",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "sweet",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F2BE34",
+    "secondary": "#F9F9ED",
+    "accent": "#F9F9EA"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    17.0,
+    17.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黄仿石鲈的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "口唇厚实，背部隆起",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "胡椒鲷常在白天靠近礁体休息，天色渐暗后外出觅食。",
+    "FishBase 收录的黄仿石鲈最大全长为 30 厘米。",
+    "黄仿石鲈的记录水深为 0 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.48,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1135"
+}

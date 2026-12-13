@@ -1,0 +1,81 @@
+{
+  "id": "choerodon_anchorago",
+  "edition": "shelf-1000",
+  "name_zh": "楔斑猪齿鱼",
+  "name_en": "Orange-dotted tuskfish",
+  "name_latin": "Choerodon anchorago",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Labridae",
+    "genus": "Choerodon",
+    "species": "anchorago",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "choerodon_anchorago",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 39.2
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#DF4831",
+    "secondary": "#2167C8",
+    "accent": "#F2CD3A"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35.0,
+    35.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看楔斑猪齿鱼的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的楔斑猪齿鱼最大全长为 50 厘米。",
+    "楔斑猪齿鱼的记录水深为 1 至 25 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.6,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5502"
+}

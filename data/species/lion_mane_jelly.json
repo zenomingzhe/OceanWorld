@@ -1,0 +1,58 @@
+{
+  "id": "lion_mane_jelly",
+  "name_zh": "狮鬃水母",
+  "name_en": "Lion's mane jellyfish",
+  "name_latin": "Cyanea capillata",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Scyphozoa",
+    "order": "Semaeostomeae",
+    "family": "Cyaneidae",
+    "genus": "Cyanea",
+    "species": "capillata"
+  },
+  "base_mesh": "lion_mane_jelly",
+  "body_plan": "jellyfish",
+  "variant": {
+    "scale": [0.8, 1.3],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "fan",
+    "body_ratio": 1.05,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#B5651D",
+    "secondary": "#E7A96B",
+    "accent": "#F5E9D8"
+  },
+  "habitat": ["open_ocean", "polar"],
+  "depth_range_m": [0, 200],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": ["leatherback_turtle", "ocean_sunfish"],
+  "prey": ["浮游动物", "goby"],
+  "iucn": "NE",
+  "size_cm": [100, 200],
+  "observation_zh": "看伞体收缩时，成束的长触手如何滞后摆动。",
+  "features": [
+    "伞体巨大，直径可达约 2 米",
+    "伞缘伸出大量细长触手，可拖曳数十米长",
+    "触手呈红褐色至橙黄色，像狮子的鬃毛",
+    "伞体中央有褶皱状的口腕"
+  ],
+  "fun_facts": [
+    "狮鬃水母是体型最大的水母之一，伞体直径可达 2 米。",
+    "它生活在冷水海域，常随海流漂游，以浮游动物和小鱼为食。",
+    "狮鬃水母的触手收缩时像弹簧一样把猎物拉向口腕，再由口腕送入口中。"
+  ],
+  "behavior": {
+    "school_radius": 2.0,
+    "max_speed": 0.2,
+    "alert_distance": 1.0,
+    "flee_speed_mult": 1.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

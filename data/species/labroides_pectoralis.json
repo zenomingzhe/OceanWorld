@@ -1,0 +1,82 @@
+{
+  "id": "labroides_pectoralis",
+  "edition": "shelf-1000",
+  "name_zh": "胸斑裂唇鱼",
+  "name_en": "Blackspot cleaner wrasse",
+  "name_latin": "Labroides pectoralis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Labridae",
+    "genus": "Labroides",
+    "species": "pectoralis",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "labroides_pectoralis",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "cleaner",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 27.6
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#226ACF",
+    "accent": "#F7D03B"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    7.7,
+    7.7
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看胸斑裂唇鱼的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "身形细长，口小而前伸",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "清洁鱼会取食来访鱼类体表的寄生物。",
+    "FishBase 收录的胸斑裂唇鱼最大全长为 11 厘米。",
+    "胸斑裂唇鱼的记录水深为 0 至 30 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.41,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5651"
+}

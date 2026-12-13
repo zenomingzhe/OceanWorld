@@ -1,0 +1,76 @@
+{
+  "id": "crangon_crangon",
+  "name_zh": "欧洲褐虾",
+  "name_en": "Common shrimp",
+  "name_latin": "Crangon crangon",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Crangonidae",
+    "genus": "Crangon",
+    "species": "crangon"
+  },
+  "base_mesh": "crangon_crangon",
+  "body_plan": "shrimp_lobster",
+  "atlas_profile": "shrimp",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    6.6,
+    6.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察欧洲褐虾的身体分节，再对照体表的斑驳纹。",
+  "features": [
+    "身体分节，触角纤长",
+    "模型配色为棕色、灰绿色、白色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "虾类通过蜕壳生长，换壳后的一段时间身体较柔软。",
+    "SeaLifeBase 收录的欧洲褐虾最大全长为 8.9 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=24957&lang=English"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "azurina_multilineata",
+  "edition": "shelf-1000",
+  "name_zh": "多线光鳃鱼",
+  "name_en": "Brown chromis",
+  "name_latin": "Azurina multilineata",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacentridae",
+    "genus": "Azurina",
+    "species": "multilineata",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc"
+  },
+  "base_mesh": "azurina_multilineata",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 37.7,
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#1E5FB9",
+    "secondary": "#1F62BE",
+    "accent": "#151C2B"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    12.0,
+    12.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看多线光鳃鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的多线光鳃鱼最大全长为 20 厘米。",
+    "多线光鳃鱼的记录水深为 0 至 60 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.44,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1121"
+}

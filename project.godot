@@ -1,0 +1,92 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="OceanWorld — 海洋生物学习型开放世界"
+config/description="Explore four islands and ocean habitats. Record 1000 marine and coastal animals and 12 coastal plants in an interactive field guide."
+config/version="1.1.0"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0.0117647, 0.054902, 0.0941176, 1)
+boot_splash/show_image=false
+config/icon="res://icon.svg"
+
+[autoload]
+
+InputBindings="*res://scripts/managers/input_bindings.gd"
+SettingsManager="*res://scripts/managers/settings_manager.gd"
+CreatureDatabase="*res://scripts/managers/creature_database.gd"
+LearningSystem="*res://scripts/managers/learning_system.gd"
+AudioManager="*res://scripts/managers/audio_manager.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[file_customization]
+
+folder_colors={
+"res://assets/": "green",
+"res://blender/": "gray",
+"res://data/": "purple",
+"res://docs/": "gray",
+"res://scenes/": "blue",
+"res://scripts/": "orange",
+"res://shaders/": "red"
+}
+
+[gui]
+
+theme/default_font_multichannel_signed_distance_field=true
+
+[layer_names]
+
+3d_render/layer_1="world"
+3d_render/layer_2="creature"
+3d_render/layer_3="water"
+3d_render/layer_4="preview"
+3d_physics/layer_1="world"
+3d_physics/layer_2="player"
+3d_physics/layer_3="creature"
+3d_physics/layer_4="water"
+3d_physics/layer_5="interactable"
+
+[rendering]
+
+shader_compiler/shader_cache/enabled.windows=false
+renderer/rendering_method.mobile="gl_compatibility"
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+textures/default_filters/anisotropic_filtering_level=3
+viewport/hdr_2d=false
+anti_aliasing/quality/msaa_3d=0
+environment/volumetric_fog/volume_size=112
+environment/volumetric_fog/volume_depth=96
+environment/defaults/default_clear_color=Color(0.027451, 0.101961, 0.164706, 1)
+anti_aliasing/quality/screen_space_aa=1
+
+[shader_globals]
+
+solar_reflection={
+"type": "vec4",
+"value": Vector4(0.7, 0.54, 0.41, 0.86)
+}
+coastal_weather={
+"type": "vec4",
+"value": Vector4(0.24, 0.14, 0, 0)
+}
+
+school_time={
+"type": "float",
+"value": 0.0
+}

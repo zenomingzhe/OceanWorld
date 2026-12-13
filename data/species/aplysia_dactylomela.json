@@ -1,0 +1,76 @@
+{
+  "id": "aplysia_dactylomela",
+  "name_zh": "环斑海兔",
+  "name_en": "Black spotted seahare",
+  "name_latin": "Aplysia dactylomela",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Gastropoda",
+    "order": "Aplysiida",
+    "family": "Aplysiidae",
+    "genus": "Aplysia",
+    "species": "dactylomela"
+  },
+  "base_mesh": "aplysia_dactylomela",
+  "body_plan": "sea_slug",
+  "atlas_profile": "hare",
+  "atlas_pattern": "eyelets",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#192132",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    30.3,
+    30.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察环斑海兔的头部突起如耳，再对照体表的环斑。",
+  "features": [
+    "头部突起如耳，身体两侧有侧足",
+    "模型配色为棕色、黑色、灰绿色，留意环斑的分布"
+  ],
+  "fun_facts": [
+    "海兔的耳状结构能感知化学信号，常在藻类附近觅食。",
+    "SeaLifeBase 收录的环斑海兔最大全长为 41 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=8435&lang=English"
+}

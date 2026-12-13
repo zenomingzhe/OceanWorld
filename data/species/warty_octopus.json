@@ -1,0 +1,75 @@
+{
+  "id": "warty_octopus",
+  "name_zh": "北太平洋疣蛸",
+  "name_en": "North Pacific bigeye octopus",
+  "name_latin": "Graneledone boreopacifica",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "family": "Megaleledonidae",
+    "genus": "Graneledone",
+    "species": "boreopacifica"
+  },
+  "base_mesh": "warty_octopus",
+  "body_plan": "octopus",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#aa626d",
+    "secondary": "#582959",
+    "accent": "#e9b09c"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    1000,
+    3000
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "螺和甲壳类"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    60,
+    60
+  ],
+  "size_basis": "model",
+  "observation_zh": "从侧面看外套膜的疣状突起，再看腕的弯曲方向。",
+  "features": [
+    "外套膜布满疣状突起",
+    "八条腕贴着岩石向外展开"
+  ],
+  "fun_facts": [
+    "研究人员曾追踪一只雌性连续护卵约四年半。",
+    "护卵期间，雌蛸会清理卵表面并让新鲜海水流过卵。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.08,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/warty-deep-sea-octopus/"
+}

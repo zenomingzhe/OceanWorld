@@ -1,0 +1,82 @@
+{
+  "id": "epinephelus_chlorostigma",
+  "edition": "shelf-1000",
+  "name_zh": "密点石斑鱼",
+  "name_en": "Brownspotted grouper",
+  "name_latin": "Epinephelus chlorostigma",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "chlorostigma",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "epinephelus_chlorostigma",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "dots",
+  "morphology": {
+    "body_depth": 32.8
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#64716A",
+    "secondary": "#7F573D",
+    "accent": "#181F30"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    4,
+    300
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50.0,
+    50.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看密点石斑鱼的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的密点石斑鱼最大全长为 80 厘米。",
+    "密点石斑鱼的记录水深为 4 至 300 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.71,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5524"
+}

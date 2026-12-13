@@ -1,0 +1,204 @@
+[
+  {
+    "name": "terrain_reef",
+    "tris": 204800,
+    "verts": 103041,
+    "size_m": [
+      300,
+      300,
+      16
+    ],
+    "file": "assets/environment/terrain_reef.glb",
+    "bytes": 4931636,
+    "grid": "320x320",
+    "grid_spacing_m": 0.938,
+    "smooth_normals": true,
+    "relief_m": 16
+  },
+  {
+    "name": "terrain_kelp_forest",
+    "tris": 204800,
+    "verts": 103041,
+    "size_m": [
+      300,
+      300,
+      28
+    ],
+    "file": "assets/environment/terrain_kelp_forest.glb",
+    "bytes": 4931660,
+    "grid": "320x320",
+    "grid_spacing_m": 0.938,
+    "smooth_normals": true,
+    "relief_m": 28
+  },
+  {
+    "name": "terrain_open_sand",
+    "tris": 204800,
+    "verts": 103041,
+    "size_m": [
+      300,
+      300,
+      45
+    ],
+    "file": "assets/environment/terrain_open_sand.glb",
+    "bytes": 4931660,
+    "grid": "320x320",
+    "grid_spacing_m": 0.938,
+    "smooth_normals": true,
+    "relief_m": 45
+  },
+  {
+    "name": "coral_branching_prop",
+    "tris": 2162,
+    "verts": 1273,
+    "size_m": [
+      2.159,
+      3.0305,
+      2.0508
+    ],
+    "file": "assets/environment/coral_branching_prop.glb",
+    "bytes": 83084
+  },
+  {
+    "name": "coral_fan",
+    "tris": 1134,
+    "verts": 2124,
+    "size_m": [
+      2.345,
+      0.1272,
+      1.9003
+    ],
+    "file": "assets/environment/coral_fan.glb",
+    "bytes": 60228
+  },
+  {
+    "name": "coral_table",
+    "tris": 2172,
+    "verts": 1282,
+    "size_m": [
+      3.3505,
+      3.2486,
+      0.6856
+    ],
+    "file": "assets/environment/coral_table.glb",
+    "bytes": 92556
+  },
+  {
+    "name": "coral_tube",
+    "tris": 1700,
+    "verts": 870,
+    "size_m": [
+      1.9034,
+      1.8466,
+      1.4593
+    ],
+    "file": "assets/environment/coral_tube.glb",
+    "bytes": 45944
+  },
+  {
+    "name": "kelp",
+    "tris": 1856,
+    "verts": 1332,
+    "size_m": [
+      5.2381,
+      4.9757,
+      18.8358
+    ],
+    "file": "assets/environment/kelp.glb",
+    "bytes": 75876,
+    "uv_mask": {
+      "axis": "uv.x",
+      "0.0": "stalk",
+      "1.0": "blades"
+    },
+    "uv_y": "normalised height 0..1"
+  },
+  {
+    "name": "seagrass",
+    "tris": 744,
+    "verts": 654,
+    "size_m": [
+      1.0876,
+      0.9196,
+      0.7358
+    ],
+    "file": "assets/environment/seagrass.glb",
+    "bytes": 32644,
+    "uv_mask": {
+      "axis": "uv.x",
+      "1.0": "blades"
+    }
+  },
+  {
+    "name": "rock_a",
+    "tris": 320,
+    "verts": 162,
+    "size_m": [
+      0.9228,
+      1,
+      0.5762
+    ],
+    "file": "assets/environment/rock_a.glb",
+    "bytes": 13328
+  },
+  {
+    "name": "rock_b",
+    "tris": 320,
+    "verts": 162,
+    "size_m": [
+      3,
+      2.8077,
+      1.4037
+    ],
+    "file": "assets/environment/rock_b.glb",
+    "bytes": 13840
+  },
+  {
+    "name": "rock_c",
+    "tris": 320,
+    "verts": 162,
+    "size_m": [
+      8,
+      6.9107,
+      5.742
+    ],
+    "file": "assets/environment/rock_c.glb",
+    "bytes": 13544
+  },
+  {
+    "name": "mineral_vent",
+    "tris": 1484,
+    "verts": 756,
+    "size_m": [
+      3.8096,
+      3.7373,
+      5.6249
+    ],
+    "file": "assets/environment/mineral_vent.glb",
+    "bytes": 63916
+  },
+  {
+    "name": "shipwreck",
+    "tris": 4484,
+    "verts": 2869,
+    "size_m": [
+      12.1404,
+      43.0782,
+      14.5617
+    ],
+    "file": "assets/environment/shipwreck.glb",
+    "bytes": 207360
+  },
+  {
+    "name": "cloud_proxy",
+    "tris": 12,
+    "verts": 8,
+    "size_m": [
+      1,
+      1,
+      1
+    ],
+    "file": "assets/environment/cloud_proxy.glb",
+    "bytes": 2332
+  }
+]

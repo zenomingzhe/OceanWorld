@@ -1,0 +1,76 @@
+{
+  "id": "blue_shark",
+  "name_zh": "大青鲨",
+  "name_en": "Blue shark",
+  "name_latin": "Prionace glauca",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Chondrichthyes",
+    "order": "Carcharhiniformes",
+    "family": "Carcharhinidae",
+    "genus": "Prionace",
+    "species": "glauca"
+  },
+  "base_mesh": "blue_shark",
+  "body_plan": "shark",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#144DB2",
+    "secondary": "#E7F5F9",
+    "accent": "#318EBB"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    1082
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "鱿鱼",
+    "鲱鱼",
+    "沙丁鱼"
+  ],
+  "iucn": "NT",
+  "size_cm": [
+    180,
+    350
+  ],
+  "observation_zh": "从上方观察细长胸鳍，再从下方看腹部颜色。",
+  "features": [
+    "吻部尖长，胸鳍细长弯曲",
+    "背部深蓝，体侧较亮，腹部近白色"
+  ],
+  "fun_facts": [
+    "又称蓝鲨，常在开阔大洋活动，能够长距离迁移。",
+    "蓝鲨捕食鱼和头足类，游戏中可沿外海巡游路线观察。"
+  ],
+  "behavior": {
+    "school_radius": 10,
+    "max_speed": 3.6,
+    "alert_distance": 10,
+    "flee_speed_mult": 1.34
+  },
+  "sources": [
+    "Florida Museum"
+  ],
+  "source_url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blue-shark/"
+}

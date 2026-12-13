@@ -1,0 +1,79 @@
+{
+  "id": "mustelus_norrisi",
+  "edition": "shelf-1000",
+  "name_zh": "诺氏星鲨",
+  "name_en": "Narrowfin smooth-hound",
+  "name_latin": "Mustelus norrisi",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Triakidae",
+    "genus": "Mustelus",
+    "species": "norrisi",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes"
+  },
+  "base_mesh": "mustelus_norrisi",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "dots",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#325166",
+    "secondary": "#D1DBD8",
+    "accent": "#8A9FB2"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    1,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    80.0,
+    80.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看诺氏星鲨的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的诺氏星鲨最大全长为 110 厘米。",
+    "诺氏星鲨的记录水深为 1 至 100 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.92,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/2542"
+}

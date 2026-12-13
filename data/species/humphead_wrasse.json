@@ -1,0 +1,58 @@
+{
+  "id": "humphead_wrasse",
+  "name_zh": "波纹唇鱼",
+  "name_en": "Humphead wrasse",
+  "name_latin": "Cheilinus undulatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Labriformes",
+    "family": "Labridae",
+    "genus": "Cheilinus",
+    "species": "undulatus"
+  },
+  "base_mesh": "humphead_wrasse",
+  "body_plan": "fish_elongate",
+  "variant": {
+    "scale": [0.75, 1.4],
+    "hue_shift": [-0.08, 0.08],
+    "tail_type": "rounded",
+    "body_ratio": 0.7,
+    "fin_scale": 1.1
+  },
+  "colors": {
+    "primary": "#4E7C6A",
+    "secondary": "#9CC3A8",
+    "accent": "#243A31"
+  },
+  "habitat": ["coral_reef"],
+  "depth_range_m": [1, 100],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["whitetip_reef_shark", "grouper"],
+  "prey": ["crown_of_thorns", "软体动物", "甲壳类"],
+  "iucn": "EN",
+  "size_cm": [60, 200],
+  "observation_zh": "从侧面沿头部轮廓往下看，找到高额和厚唇。",
+  "features": [
+    "俗称苏眉；成鱼额部隆起，形成像帽子一样的头冠",
+    "体色绿褐至蓝绿，体侧布满不规则的波状暗纹",
+    "唇厚而突出，体被大型圆鳞，尾鳍宽大而圆",
+    "幼鱼体色较浅，体侧有深色纵纹"
+  ],
+  "fun_facts": [
+    "波纹唇鱼是体型最大的珊瑚礁鱼类之一，最大体长可达 2 米以上。",
+    "它会捕食有毒的棘冠海星，用强壮的咽喉齿把海星咬碎。",
+    "波纹唇鱼是雌性先熟的雌雄同体，成年后可由雌性转变为雄性。"
+  ],
+  "behavior": {
+    "school_radius": 3.0,
+    "max_speed": 1.6,
+    "alert_distance": 5.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

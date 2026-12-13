@@ -1,0 +1,76 @@
+{
+  "id": "aequorea_victoria",
+  "name_zh": "维多利亚多管水母",
+  "name_en": "Water jellyfish",
+  "name_latin": "Aequorea victoria",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Hydrozoa",
+    "order": "Leptothecata",
+    "family": "Aequoreidae",
+    "genus": "Aequorea",
+    "species": "victoria"
+  },
+  "base_mesh": "aequorea_victoria",
+  "body_plan": "jellyfish",
+  "atlas_profile": "jelly",
+  "atlas_pattern": "glow",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.2,
+    5.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "从侧面观察维多利亚多管水母的伞缘，再比较伞部和下方附属物的长度。",
+  "features": [
+    "伞状身体下垂着柔软的附属物",
+    "伞部以青绿色为主，注意伞缘的透明度"
+  ],
+  "fun_facts": [
+    "水母通过收缩伞部推动身体，也随海流漂移。",
+    "SeaLifeBase 收录的维多利亚多管水母最大伞径为 7 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.18,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=43911&lang=English"
+}

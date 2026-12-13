@@ -1,0 +1,82 @@
+{
+  "id": "bodianus_loxozonus",
+  "edition": "shelf-1000",
+  "name_zh": "斜带普提鱼",
+  "name_en": "Blackfin hogfish",
+  "name_latin": "Bodianus loxozonus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Labridae",
+    "genus": "Bodianus",
+    "species": "loxozonus",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "bodianus_loxozonus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "body_depth": 35.7
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D0432E",
+    "secondary": "#226CD2",
+    "accent": "#D8B633"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    3,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    32.9,
+    32.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看斜带普提鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的斜带普提鱼最大全长为 47 厘米。",
+    "斜带普提鱼的记录水深为 3 至 100 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.59,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12744"
+}

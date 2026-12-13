@@ -1,0 +1,58 @@
+{
+  "id": "parrotfish",
+  "name_zh": "青点鹦嘴鱼",
+  "name_en": "Blue-barred parrotfish",
+  "name_latin": "Scarus ghobban",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Labriformes",
+    "family": "Labridae",
+    "genus": "Scarus",
+    "species": "ghobban"
+  },
+  "base_mesh": "parrotfish",
+  "body_plan": "fish_fusiform",
+  "variant": {
+    "scale": [0.85, 1.3],
+    "hue_shift": [-0.09, 0.09],
+    "tail_type": "rounded",
+    "body_ratio": 0.9,
+    "fin_scale": 1.1
+  },
+  "colors": {
+    "primary": "#2FA38C",
+    "secondary": "#E98A3A",
+    "accent": "#1D5F5A"
+  },
+  "habitat": ["coral_reef", "seagrass_meadow"],
+  "depth_range_m": [1, 40],
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper", "whitetip_reef_shark", "giant_moray"],
+  "prey": ["底栖藻类", "碎屑"],
+  "iucn": "LC",
+  "size_cm": [30, 75],
+  "observation_zh": "比较喙状嘴和一层层的鳞纹，观察尾鳍摆动的方向。",
+  "features": [
+    "体色蓝绿，鳞片边缘橙黄色，形成网状花纹",
+    "上下颌牙齿愈合成喙状齿板，形似鹦鹉嘴",
+    "尾鳍截形，成鱼尾缘略向内凹",
+    "雄鱼体侧有橙黄色纵带和斑纹"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼用喙状齿板刮食珊瑚表面的藻类，啃下的珊瑚碎屑排出后形成白色细沙。",
+    "鹦嘴鱼夜间会分泌黏液囊把身体包裹起来睡觉，以掩盖气味、躲避捕食者。",
+    "鹦嘴鱼是雌性先熟的雌雄同体，部分个体成年后会转变为雄鱼。"
+  ],
+  "behavior": {
+    "school_radius": 3.5,
+    "max_speed": 1.5,
+    "alert_distance": 4.0,
+    "flee_speed_mult": 2.5
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

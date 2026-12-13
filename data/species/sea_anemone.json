@@ -1,0 +1,57 @@
+{
+  "id": "sea_anemone",
+  "name_zh": "奶嘴海葵",
+  "name_en": "Bulb-tentacle sea anemone",
+  "name_latin": "Entacmaea quadricolor",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Actiniaria",
+    "family": "Actiniidae",
+    "genus": "Entacmaea",
+    "species": "quadricolor"
+  },
+  "base_mesh": "sea_anemone",
+  "variant": {
+    "scale": [0.85, 1.2],
+    "hue_shift": [-0.07, 0.07],
+    "tail_type": "fan",
+    "body_ratio": 1.0,
+    "fin_scale": 0.9
+  },
+  "colors": {
+    "primary": "#8B4F3F",
+    "secondary": "#D08A6A",
+    "accent": "#B8D08A"
+  },
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [0, 40],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["copperband_butterflyfish"],
+  "prey": ["浮游动物"],
+  "iucn": "NE",
+  "size_cm": [10, 20],
+  "observation_zh": "看触手末端的膨大部分，再和壮丽海葵的细长触手比较。",
+  "features": [
+    "触手末端膨大成奶嘴状小球",
+    "触手褐色，末端常有白色环纹或粉红色尖端",
+    "身体呈柱状，中央口盘上有口",
+    "固着在礁石缝隙或珊瑚枝之间"
+  ],
+  "fun_facts": [
+    "奶嘴海葵与虫黄藻共生，由虫黄藻的光合作用提供部分营养。",
+    "它是小丑鱼的寄主海葵之一，小丑鱼可以躲在触手间避开捕食者。",
+    "奶嘴海葵靠基盘在礁石上缓慢移动，遇到光照或水流不合适时会换位置；它也会通过纵向分裂一分为二来繁殖。"
+  ],
+  "behavior": {
+    "school_radius": 0.4,
+    "max_speed": 0.0,
+    "alert_distance": 0.5,
+    "flee_speed_mult": 1.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

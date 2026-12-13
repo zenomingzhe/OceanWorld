@@ -1,0 +1,79 @@
+{
+  "id": "centropyge_nigriocellus",
+  "edition": "shelf-1000",
+  "name_zh": "黑睛刺尻鱼",
+  "name_en": "Blackspot angelfish",
+  "name_latin": "Centropyge nigriocellus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacanthidae",
+    "genus": "Centropyge",
+    "species": "nigriocellus",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "centropyge_nigriocellus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "dwarf",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#232732",
+    "secondary": "#1D5BB1",
+    "accent": "#E7C337"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    4,
+    15
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    4.2,
+    4.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黑睛刺尻鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "小型高身鱼，背鳍连续",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "小型神仙鱼常在礁石缝隙附近寻找食物和庇护。",
+    "FishBase 收录的黑睛刺尻鱼最大全长为 6 厘米。",
+    "黑睛刺尻鱼的记录水深为 4 至 15 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.39,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/11100"
+}

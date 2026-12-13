@@ -1,0 +1,48 @@
+{
+  "id": "gulf_pipefish",
+  "name_zh": "墨西哥湾海龙",
+  "name_en": "Gulf pipefish",
+  "name_latin": "Syngnathus scovelli",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Syngnathiformes",
+    "family": "Syngnathidae",
+    "genus": "Syngnathus",
+    "species": "scovelli"
+  },
+  "base_mesh": "gulf_pipefish",
+  "body_plan": "fish_elongate",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#739743",
+    "secondary": "#DBDF8C",
+    "accent": "#493F20"
+  },
+  "habitat": ["seagrass_meadow"],
+  "depth_range_m": [0, 12],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper"],
+  "prey": ["浮游甲壳类"],
+  "iucn": "LC",
+  "size_cm": [10, 18],
+  "observation_zh": "找出细长躯干上的小鳍，和吻海马的直立姿势比较。",
+  "features": ["细长的身躯酷似一片海草", "吻部细长，口开在最前端", "尾端带有小扇形尾鳍"],
+  "fun_facts": ["海龙和海马是近亲。它们都有管状的吻，也都由雄性承担孵育工作。", "它会藏身在水草之间，吸食经过的小型猎物。"],
+  "behavior": {
+    "school_radius": 4,
+    "max_speed": 0.43,
+    "alert_distance": 2,
+    "flee_speed_mult": 1.65
+  },
+  "sources": ["Texas A&M University", "FishBase"]
+}

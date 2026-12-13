@@ -1,0 +1,76 @@
+{
+  "id": "acanthurus_nigricans",
+  "name_zh": "白颊刺尾鱼",
+  "name_en": "Whitecheek surgeonfish",
+  "name_latin": "Acanthurus nigricans",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "nigricans"
+  },
+  "base_mesh": "acanthurus_nigricans",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "cheek",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#F6F4E4",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    67
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    26.6,
+    26.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察白颊刺尾鱼的侧扁的椭圆形身体，再对照体表的颊纹。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型配色为黑色、白色、黄色，留意颊纹的分布"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的白颊刺尾鱼最大叉长为 36 厘米。叉长量到尾鳍分叉处。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.68,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6011"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "echinometra_lucunter",
+  "name_zh": "岩钻海胆",
+  "name_en": "Red rock urchin",
+  "name_latin": "Echinometra lucunter",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "family": "Echinometridae",
+    "genus": "Echinometra",
+    "species": "lucunter"
+  },
+  "base_mesh": "echinometra_lucunter",
+  "body_plan": "sea_urchin",
+  "atlas_profile": "urchin",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#D84630",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    45
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.2,
+    14.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察岩钻海胆的圆拱的壳外长有许多棘，再对照体表的渐变。",
+  "features": [
+    "圆拱的壳外长有许多棘",
+    "模型配色为黑色、红色、棕色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "海胆能用口器刮取食物，管足从棘之间伸出。",
+    "SeaLifeBase 收录的岩钻海胆最大宽度为 15 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=50002&lang=English"
+}

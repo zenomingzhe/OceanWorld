@@ -1,0 +1,80 @@
+{
+  "id": "sufflamen_verres",
+  "edition": "shelf-1000",
+  "name_zh": "真多棘鳞鲀",
+  "name_en": "Orangeside triggerfish",
+  "name_latin": "Sufflamen verres",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Balistidae",
+    "genus": "Sufflamen",
+    "species": "verres",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "sufflamen_verres",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#67756D",
+    "secondary": "#F98C27",
+    "accent": "#F9A35C"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    3,
+    36
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    30.0,
+    30.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看真多棘鳞鲀的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的真多棘鳞鲀最大全长为 40 厘米。",
+    "真多棘鳞鲀的记录水深为 3 至 36 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/13533"
+}

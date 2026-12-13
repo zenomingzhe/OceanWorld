@@ -1,0 +1,80 @@
+{
+  "id": "pseudobalistes_flavimarginatus",
+  "edition": "shelf-1000",
+  "name_zh": "黄缘拟板机鲀",
+  "name_en": "Yellowmargin triggerfish",
+  "name_latin": "Pseudobalistes flavimarginatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Balistidae",
+    "genus": "Pseudobalistes",
+    "species": "flavimarginatus",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "pseudobalistes_flavimarginatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "rim",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#6F7E75",
+    "secondary": "#E4B331",
+    "accent": "#F9AC61"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    2,
+    80
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    42.0,
+    42.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黄缘拟板机鲀的轮廓，再沿着身体寻找边缘色带。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型以边缘色带作为辨认线索"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的黄缘拟板机鲀最大全长为 60 厘米。",
+    "黄缘拟板机鲀的记录水深为 2 至 80 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.65,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6027"
+}

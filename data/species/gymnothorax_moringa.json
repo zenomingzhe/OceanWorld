@@ -1,0 +1,76 @@
+{
+  "id": "gymnothorax_moringa",
+  "name_zh": "斑点裸胸鳝",
+  "name_en": "Spotted moray",
+  "name_latin": "Gymnothorax moringa",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Anguilliformes",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "moringa"
+  },
+  "base_mesh": "gymnothorax_moringa",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#192132",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    60,
+    60
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察斑点裸胸鳝的身体呈长带状，再对照体表的斑驳纹。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型配色为白色、黑色、棕色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的斑点裸胸鳝最大全长为 2 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.98,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7547"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "lopha_cristagalli",
+  "edition": "shelf-1000",
+  "name_zh": "鸡冠牡蛎",
+  "name_en": "Cock's comb oyster",
+  "name_latin": "Lopha cristagalli",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Ostreidae",
+    "genus": "Lopha",
+    "species": "cristagalli",
+    "class": "Bivalvia",
+    "order": "Ostreida"
+  },
+  "base_mesh": "lopha_cristagalli",
+  "body_plan": "brachiopod",
+  "atlas_profile": "oyster",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#182030",
+    "secondary": "#64726A",
+    "accent": "#D6D4C6"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    5,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    10.0,
+    10.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看鸡冠牡蛎的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "两片贝壳包围柔软的身体",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "牡蛎将一侧贝壳固定在基底上，水流会把细小食物送到鳃部。",
+    "SeaLifeBase 收录的鸡冠牡蛎最大壳长为 20.5 厘米。",
+    "鸡冠牡蛎的记录水深为 5 至 30 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/48107"
+}

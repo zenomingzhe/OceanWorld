@@ -1,0 +1,76 @@
+{
+  "id": "cephalopholis_argus",
+  "name_zh": "青星九棘鲈",
+  "name_en": "Peacock hind",
+  "name_latin": "Cephalopholis argus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei",
+    "family": "Epinephelidae",
+    "genus": "Cephalopholis",
+    "species": "argus"
+  },
+  "base_mesh": "cephalopholis_argus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#2167C8",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    40,
+    40
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察青星九棘鲈的口裂宽大，再对照体表的点斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型配色为棕色、蓝色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的青星九棘鲈最大全长为 60 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.8,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6396"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "carcharhinus_sorrah",
+  "edition": "shelf-1000",
+  "name_zh": "色拉白眼鲛",
+  "name_en": "Spot-tail shark",
+  "name_latin": "Carcharhinus sorrah",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Carcharhinidae",
+    "genus": "Carcharhinus",
+    "species": "sorrah",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes"
+  },
+  "base_mesh": "carcharhinus_sorrah",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#CEC9BC",
+    "secondary": "#BFC8C5",
+    "accent": "#8EA5B8"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    140
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    112.0,
+    112.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看色拉白眼鲛的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的色拉白眼鲛最大全长为 160 厘米。",
+    "色拉白眼鲛的记录水深为 0 至 140 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.14,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/884"
+}

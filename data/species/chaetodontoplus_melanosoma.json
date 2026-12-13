@@ -1,0 +1,80 @@
+{
+  "id": "chaetodontoplus_melanosoma",
+  "edition": "shelf-1000",
+  "name_zh": "黑身荷包鱼",
+  "name_en": "Black-velvet angelfish",
+  "name_latin": "Chaetodontoplus melanosoma",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Pomacanthidae",
+    "genus": "Chaetodontoplus",
+    "species": "melanosoma",
+    "class": "Teleostei",
+    "order": "Acanthuriformes"
+  },
+  "base_mesh": "chaetodontoplus_melanosoma",
+  "body_plan": "fish_disc",
+  "atlas_profile": "angel",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#21252F",
+    "secondary": "#1E5FBA",
+    "accent": "#EEC938"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    5,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.0,
+    14.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黑身荷包鱼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体侧宽大，背鳍和臀鳍向后延伸",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "棘蝶鱼的鳃盖附近有棘，可以据此与蝴蝶鱼区分。",
+    "FishBase 收录的黑身荷包鱼最大全长为 20 厘米。",
+    "黑身荷包鱼的记录水深为 5 至 30 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.46,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/10472"
+}

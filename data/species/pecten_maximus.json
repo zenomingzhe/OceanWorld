@@ -1,0 +1,76 @@
+{
+  "id": "pecten_maximus",
+  "name_zh": "大西洋扇贝",
+  "name_en": "Great Atlantic scallop",
+  "name_latin": "Pecten maximus",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Pectinida",
+    "family": "Pectinidae",
+    "genus": "Pecten",
+    "species": "maximus"
+  },
+  "base_mesh": "pecten_maximus",
+  "body_plan": "brachiopod",
+  "atlas_profile": "scallop",
+  "atlas_pattern": "v12",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84630",
+    "secondary": "#FF8726",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    125
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    12.6,
+    12.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察大西洋扇贝的扇形贝壳上具有辐射肋，再对照体表的横带。",
+  "features": [
+    "扇形贝壳上具有辐射肋",
+    "模型配色为红色、橙色、白色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "扇贝能通过快速开合贝壳短距离游动。",
+    "大西洋扇贝的学名是 Pecten maximus，属名是 Pecten，隶属 Pectinidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=47521&lang=English"
+}

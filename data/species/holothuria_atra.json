@@ -1,0 +1,77 @@
+{
+  "id": "holothuria_atra",
+  "name_zh": "黑海参",
+  "name_en": "Lollyfish",
+  "name_latin": "Holothuria atra",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Holothuriida",
+    "family": "Holothuriidae",
+    "genus": "Holothuria",
+    "species": "atra"
+  },
+  "base_mesh": "holothuria_atra",
+  "body_plan": "sea_cucumber",
+  "atlas_profile": "cuke",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#916446",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "sandy_flat",
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "detritivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    20,
+    20
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察黑海参的身体柔软，再对照体表的斑驳纹。",
+  "features": [
+    "身体柔软，呈长筒形",
+    "模型配色为黑色、棕色、灰绿色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "许多海参吞食底部沉积物，从中获取有机碎屑。",
+    "SeaLifeBase 收录的黑海参最大全长为 60 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=50229&lang=English"
+}

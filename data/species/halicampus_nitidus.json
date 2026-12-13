@@ -1,0 +1,79 @@
+{
+  "id": "halicampus_nitidus",
+  "edition": "shelf-1000",
+  "name_zh": "横带海蠋鱼",
+  "name_en": "Glittering pipefish",
+  "name_latin": "Halicampus nitidus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Syngnathidae",
+    "genus": "Halicampus",
+    "species": "nitidus",
+    "class": "Teleostei",
+    "order": "Syngnathiformes"
+  },
+  "base_mesh": "halicampus_nitidus",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "pipe",
+  "atlas_pattern": "v5",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#DE7521",
+    "secondary": "#1E5FB8",
+    "accent": "#F98726"
+  },
+  "habitat": [
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    1,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    5.7,
+    5.7
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看横带海蠋鱼的轮廓，再沿着身体寻找横带。",
+  "features": [
+    "吻部呈管状，身躯细长",
+    "模型以横带作为辨认线索"
+  ],
+  "fun_facts": [
+    "海龙以细长的管状吻吸取小型猎物。",
+    "FishBase 收录的横带海蠋鱼最大标准体长为 7.3 厘米。",
+    "横带海蠋鱼的记录水深为 1 至 20 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5976"
+}

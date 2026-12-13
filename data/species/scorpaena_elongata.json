@@ -1,0 +1,79 @@
+{
+  "id": "scorpaena_elongata",
+  "edition": "shelf-1000",
+  "name_zh": "长身鲉",
+  "name_en": "Slender rockfish",
+  "name_latin": "Scorpaena elongata",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Scorpaenidae",
+    "genus": "Scorpaena",
+    "species": "elongata",
+    "class": "Teleostei",
+    "order": "Perciformes/Scorpaenoidei"
+  },
+  "base_mesh": "scorpaena_elongata",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "rock",
+  "atlas_pattern": "mottled",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#865C40",
+    "secondary": "#161E2D",
+    "accent": "#616E66"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    75,
+    800
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    30.0,
+    30.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看长身鲉的轮廓，再沿着身体寻找斑驳纹。",
+  "features": [
+    "头部较大，背部有明显鳍棘",
+    "模型以斑驳纹作为辨认线索"
+  ],
+  "fun_facts": [
+    "岩礁的阴影和底色能帮助近底鱼类隐藏轮廓。",
+    "FishBase 收录的长身鲉最大全长为 50 厘米。",
+    "长身鲉的记录水深为 75 至 800 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5021"
+}

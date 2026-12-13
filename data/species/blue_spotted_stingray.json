@@ -1,0 +1,34 @@
+{
+  "id": "blue_spotted_stingray",
+  "name_zh": "蓝斑条尾魟",
+  "name_en": "Bluespotted ribbontail ray",
+  "name_latin": "Taeniura lymma",
+  "group": "chondrichthyes",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Elasmobranchii", "order": "Myliobatiformes", "family": "Dasyatidae", "genus": "Taeniura", "species": "lymma"},
+  "base_mesh": "ray",
+  "variant": {"scale": [0.9, 1.15], "hue_shift": [-0.05, 0.05], "tail_type": "pointed", "body_ratio": 1.1, "fin_scale": 1.0},
+  "colors": {"primary": "#C9A65F", "secondary": "#F2EFE6", "accent": "#2E7BE0"},
+  "habitat": ["coral_reef", "sandy_flat", "shallow_lagoon"],
+  "depth_range_m": [0, 20],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["大型鲨类"],
+  "prey": ["软体动物", "多毛类", "虾类", "蟹类"],
+  "iucn": "LC",
+  "size_cm": [40, 70],
+  "observation_zh": "从上方看蓝斑，再从侧面看体盘边缘的波动。",
+  "features": [
+    "体盘黄褐至橄榄色，密布亮蓝色圆斑",
+    "尾部有蓝色纵纹，并具一枚有毒尾刺",
+    "体盘近菱形，吻端略尖，腹面白色",
+    "常成小群在浅沙地上活动"
+  ],
+  "fun_facts": [
+    "随涨潮成群进入浅沙地觅食，退潮时躲进礁洞和岩缝休息。",
+    "尾刺有毒，被刺后会剧烈疼痛，是它最重要的防御武器。",
+    "卵胎生，每胎可产多达 7 尾幼鱼。"
+  ],
+  "behavior": {"school_radius": 3.0, "max_speed": 1.5, "alert_distance": 4.0, "flee_speed_mult": 2.0},
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

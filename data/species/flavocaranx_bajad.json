@@ -1,0 +1,81 @@
+{
+  "id": "flavocaranx_bajad",
+  "edition": "shelf-1000",
+  "name_zh": "橙点若鲹",
+  "name_en": "Orangespotted trevally",
+  "name_latin": "Flavocaranx bajad",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Carangidae",
+    "genus": "Flavocaranx",
+    "species": "bajad",
+    "class": "Teleostei",
+    "order": "Carangiformes"
+  },
+  "base_mesh": "flavocaranx_bajad",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "jack",
+  "atlas_pattern": "dots",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#35556B",
+    "secondary": "#ED873C",
+    "accent": "#9AB2C7"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    2,
+    70
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    42.0,
+    42.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看橙点若鲹的轮廓，再沿着身体寻找点斑。",
+  "features": [
+    "身体侧扁，尾柄细而尾叉深",
+    "模型以点斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲹科鱼尾部有力，可以在开阔水中变速追逐猎物。",
+    "FishBase 收录的橙点若鲹最大全长为 55 厘米。",
+    "橙点若鲹的记录水深为 2 至 70 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.65,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1923"
+}

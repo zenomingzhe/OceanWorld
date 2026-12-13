@@ -1,0 +1,34 @@
+{
+  "id": "manta_ray",
+  "name_zh": "双吻前口蝠鲼",
+  "name_en": "Oceanic manta ray",
+  "name_latin": "Mobula birostris",
+  "group": "chondrichthyes",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Elasmobranchii", "order": "Myliobatiformes", "family": "Mobulidae", "genus": "Mobula", "species": "birostris"},
+  "base_mesh": "manta_ray",
+  "variant": {"scale": [0.9, 1.1], "hue_shift": [-0.03, 0.03], "tail_type": "pointed", "body_ratio": 1.3, "fin_scale": 1.35},
+  "colors": {"primary": "#1F232B", "secondary": "#F3F3EF", "accent": "#6B7A85"},
+  "habitat": ["open_ocean", "coral_reef"],
+  "depth_range_m": [0, 1000],
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "pair_or_small_group",
+  "predators": ["虎鲨", "orca"],
+  "prey": ["浮游动物", "小型鱼类"],
+  "iucn": "EN",
+  "size_cm": [400, 700],
+  "observation_zh": "从正面看两侧胸鳍怎样起伏，再从腹面找鳃裂。",
+  "features": [
+    "胸鳍宽大如翼，翼展通常 4–7 米",
+    "头前有一对可卷曲的头鳍，游泳时把浮游生物拨入口中",
+    "背部黑色或深褐色，肩部常有白色斑块，腹面白色",
+    "尾部细长如鞭，背鳍小"
+  ],
+  "fun_facts": [
+    "双吻前口蝠鲼的脑在鱼类中相对最大，能记住清洁站的位置并做出复杂的社交行为。",
+    "常到珊瑚礁清洁站，让清洁鱼清除体表寄生虫和死皮。",
+    "卵胎生，妊娠期约 12–13 个月，通常每胎 1 尾。"
+  ],
+  "behavior": {"school_radius": 15.0, "max_speed": 5.0, "alert_distance": 12.0, "flee_speed_mult": 2.0},
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

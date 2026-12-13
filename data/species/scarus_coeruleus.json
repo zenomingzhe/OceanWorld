@@ -1,0 +1,76 @@
+{
+  "id": "scarus_coeruleus",
+  "name_zh": "蓝鹦嘴鱼",
+  "name_en": "Blue parrotfish",
+  "name_latin": "Scarus coeruleus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Scaridae",
+    "genus": "Scarus",
+    "species": "coeruleus"
+  },
+  "base_mesh": "scarus_coeruleus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "parrot",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#486887",
+    "accent": "#263886"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    3,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35,
+    35
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蓝鹦嘴鱼的吻端钝圆，再对照身体两侧的颜色。",
+  "features": [
+    "吻端钝圆，尾柄结实",
+    "模型以蓝色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼的齿板适于刮取附着在礁石表面的食物。",
+    "FishBase 收录的蓝鹦嘴鱼最大全长为 1.2 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.76,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1153"
+}

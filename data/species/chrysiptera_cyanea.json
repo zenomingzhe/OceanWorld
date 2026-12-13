@@ -1,0 +1,76 @@
+{
+  "id": "chrysiptera_cyanea",
+  "name_zh": "蓝刻齿雀鲷",
+  "name_en": "Sapphire devil",
+  "name_latin": "Chrysiptera cyanea",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc",
+    "family": "Pomacentridae",
+    "genus": "Chrysiptera",
+    "species": "cyanea"
+  },
+  "base_mesh": "chrysiptera_cyanea",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2167C8",
+    "secondary": "#2167C8",
+    "accent": "#FEA55D"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    10
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    6.3,
+    6.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蓝刻齿雀鲷的体形小巧，再对照身体两侧的颜色。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型以蓝色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的蓝刻齿雀鲷最大全长为 8.5 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.5,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5695"
+}

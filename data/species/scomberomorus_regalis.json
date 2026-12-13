@@ -1,0 +1,81 @@
+{
+  "id": "scomberomorus_regalis",
+  "edition": "shelf-1000",
+  "name_zh": "条斑马鲛",
+  "name_en": "Cero",
+  "name_latin": "Scomberomorus regalis",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Scombridae",
+    "genus": "Scomberomorus",
+    "species": "regalis",
+    "class": "Teleostei",
+    "order": "Scombriformes"
+  },
+  "base_mesh": "scomberomorus_regalis",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "swift",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#345469",
+    "secondary": "#D3DDDA",
+    "accent": "#8499AB"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    1,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    128.1,
+    128.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看条斑马鲛的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "流线形躯干，深叉尾鳍",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲭科鱼的尾柄前方排列着小离鳍，适于持续游泳。",
+    "FishBase 收录的条斑马鲛最大全长为 183 厘米。",
+    "条斑马鲛的记录水深为 1 至 20 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.26,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/134"
+}

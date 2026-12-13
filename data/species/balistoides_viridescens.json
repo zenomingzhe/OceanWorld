@@ -1,0 +1,76 @@
+{
+  "id": "balistoides_viridescens",
+  "name_zh": "褐拟鳞鲀",
+  "name_en": "Titan triggerfish",
+  "name_latin": "Balistoides viridescens",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes",
+    "family": "Balistidae",
+    "genus": "Balistoides",
+    "species": "viridescens"
+  },
+  "base_mesh": "balistoides_viridescens",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#192132",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    55.5,
+    55.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察褐拟鳞鲀的体形接近菱形，再对照体表的网纹。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型配色为灰绿色、黑色、黄色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的褐拟鳞鲀最大全长为 75 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.94,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6026"
+}

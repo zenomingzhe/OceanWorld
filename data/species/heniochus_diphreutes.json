@@ -1,0 +1,76 @@
+{
+  "id": "heniochus_diphreutes",
+  "name_zh": "群游马夫鱼",
+  "name_en": "False moorish idol",
+  "name_latin": "Heniochus diphreutes",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Chaetodontidae",
+    "genus": "Heniochus",
+    "species": "diphreutes"
+  },
+  "base_mesh": "heniochus_diphreutes",
+  "body_plan": "fish_disc",
+  "atlas_profile": "banner",
+  "atlas_pattern": "v2",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FFFDF8",
+    "secondary": "#192132",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    5,
+    210
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15.5,
+    15.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察群游马夫鱼的背鳍前部高耸，再对照体表的横带。",
+  "features": [
+    "背鳍前部高耸，鳍条拖成飘带",
+    "模型配色为乳白色、黑色、黄色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "背鳍上的长丝是辨认马夫鱼的线索，观察它在转弯时的弧度。",
+    "FishBase 收录的群游马夫鱼最大全长为 21 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.58,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7769"
+}

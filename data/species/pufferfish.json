@@ -1,0 +1,57 @@
+{
+  "id": "pufferfish",
+  "name_zh": "黑斑叉鼻鲀",
+  "name_en": "Blackspotted puffer",
+  "name_latin": "Arothron nigropunctatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Tetraodontiformes",
+    "family": "Tetraodontidae",
+    "genus": "Arothron",
+    "species": "nigropunctatus"
+  },
+  "base_mesh": "fish_puffer",
+  "variant": {
+    "scale": [0.8, 1.15],
+    "hue_shift": [-0.04, 0.04],
+    "tail_type": "rounded",
+    "body_ratio": 0.8,
+    "fin_scale": 0.9
+  },
+  "colors": {
+    "primary": "#E3DAC9",
+    "secondary": "#222222",
+    "accent": "#8A8578"
+  },
+  "habitat": ["coral_reef", "shallow_lagoon"],
+  "depth_range_m": [1, 25],
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": ["whitetip_reef_shark", "grouper"],
+  "prey": ["珊瑚虫", "海绵", "甲壳类"],
+  "iucn": "LC",
+  "size_cm": [15, 33],
+  "observation_zh": "盯着体侧一个黑斑，看鳍摆动时躯干是否明显弯曲。",
+  "features": [
+    "体表无鳞，密布大小不一的黑色圆斑",
+    "体色灰白至灰褐，腹部颜色较浅",
+    "身体短粗呈卵圆形，皮肤柔软",
+    "吻端有小口，牙齿愈合成坚硬的喙状齿板"
+  ],
+  "fun_facts": [
+    "黑斑叉鼻鲀的皮肤和内脏含有河鲀毒素，是剧毒鱼类，不能食用。",
+    "遇到危险时它会吞海水使身体膨胀成球，吓退捕食者。",
+    "黑斑叉鼻鲀体内的河鲀毒素来自食物链中的细菌，人工养殖的个体往往不含毒素。"
+  ],
+  "behavior": {
+    "school_radius": 1.2,
+    "max_speed": 0.9,
+    "alert_distance": 3.0,
+    "flee_speed_mult": 1.6
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

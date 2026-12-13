@@ -1,0 +1,33 @@
+{
+  "id": "blacktip_reef_shark",
+  "name_zh": "乌翅真鲨",
+  "name_en": "Blacktip reef shark",
+  "name_latin": "Carcharhinus melanopterus",
+  "group": "chondrichthyes",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Elasmobranchii", "order": "Carcharhiniformes", "family": "Carcharhinidae", "genus": "Carcharhinus", "species": "melanopterus"},
+  "base_mesh": "shark",
+  "variant": {"scale": [0.9, 1.12], "hue_shift": [-0.04, 0.04], "tail_type": "forked", "body_ratio": 1.0, "fin_scale": 1.0},
+  "colors": {"primary": "#A99A80", "secondary": "#F4F1E8", "accent": "#1E1E1E"},
+  "habitat": ["coral_reef", "shallow_lagoon", "sandy_flat"],
+  "depth_range_m": [0, 75],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["虎鲨"],
+  "prey": ["礁区鱼类", "squid", "甲壳类"],
+  "iucn": "NT",
+  "size_cm": [120, 180],
+  "observation_zh": "找到背鳍尖端的深色斑，再与灰三齿鲨的白色鳍尖比较。",
+  "features": [
+    "俗称黑鳍礁鲨；各鳍末端具明显的黑色斑块，第一背鳍与尾鳍下叶最醒目",
+    "体色浅褐至灰褐，腹部白色",
+    "常在极浅的礁坪和潟湖中活动，背鳍常露出水面",
+    "吻部短钝，体形呈纺锤状"
+  ],
+  "fun_facts": [
+    "是热带珊瑚礁最常见的小型鲨鱼之一，常在仅几十厘米深的水中巡游。",
+    "胎生，每胎产 2–5 尾幼鲨，幼鲨在浅水育幼区成长。"
+  ],
+  "behavior": {"school_radius": 5.0, "max_speed": 4.5, "alert_distance": 8.0, "flee_speed_mult": 2.8},
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

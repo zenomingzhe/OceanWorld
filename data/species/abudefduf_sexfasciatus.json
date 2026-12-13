@@ -1,0 +1,76 @@
+{
+  "id": "abudefduf_sexfasciatus",
+  "name_zh": "六带豆娘鱼",
+  "name_en": "Scissortail sergeant",
+  "name_latin": "Abudefduf sexfasciatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Ovalentaria/misc",
+    "family": "Pomacentridae",
+    "genus": "Abudefduf",
+    "species": "sexfasciatus"
+  },
+  "base_mesh": "abudefduf_sexfasciatus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "damsel",
+  "atlas_pattern": "v6",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    14.1,
+    14.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察六带豆娘鱼的体形小巧，再对照体表的横带。",
+  "features": [
+    "体形小巧，背鳍前缘较高",
+    "模型配色为白色、黑色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "雀鲷常利用珊瑚枝和礁缝躲避捕食者。",
+    "FishBase 收录的六带豆娘鱼最大全长为 19 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5688"
+}

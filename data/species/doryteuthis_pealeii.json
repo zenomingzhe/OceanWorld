@@ -1,0 +1,76 @@
+{
+  "id": "doryteuthis_pealeii",
+  "name_zh": "长鳍近海枪乌贼",
+  "name_en": "Longfin inshore squid",
+  "name_latin": "Doryteuthis pealeii",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Myopsida",
+    "family": "Loliginidae",
+    "genus": "Doryteuthis",
+    "species": "pealeii"
+  },
+  "base_mesh": "doryteuthis_pealeii",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "squid",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F393AF",
+    "secondary": "#D84630",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    400
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    62.9,
+    62.9
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察长鳍近海枪乌贼的外套膜细长，再对照体表的渐变。",
+  "features": [
+    "外套膜细长，末端有成对的鳍",
+    "模型配色为粉色、红色、白色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "鱿鱼有八条腕和两条捕食用的触腕。",
+    "SeaLifeBase 收录的长鳍近海枪乌贼最大外套膜长为 50 厘米。这个长度不含腕和触腕。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 1.01,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=57477&lang=English"
+}

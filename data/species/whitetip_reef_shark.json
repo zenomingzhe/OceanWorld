@@ -1,0 +1,35 @@
+{
+  "id": "whitetip_reef_shark",
+  "name_zh": "灰三齿鲨",
+  "name_en": "Whitetip reef shark",
+  "name_latin": "Triaenodon obesus",
+  "group": "chondrichthyes",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Elasmobranchii", "order": "Carcharhiniformes", "family": "Carcharhinidae", "genus": "Triaenodon", "species": "obesus"},
+  "base_mesh": "whitetip_reef_shark",
+  "body_plan": "shark",
+  "variant": {"scale": [0.9, 1.12], "hue_shift": [-0.03, 0.03], "tail_type": "forked", "body_ratio": 1.0, "fin_scale": 1.0},
+  "colors": {"primary": "#8C8577", "secondary": "#F2EFE6", "accent": "#5E594F"},
+  "habitat": ["coral_reef", "rocky_reef"],
+  "depth_range_m": [1, 330],
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["虎鲨"],
+  "prey": ["礁区鱼类", "common_octopus", "spiny_lobster"],
+  "iucn": "EN",
+  "size_cm": [140, 200],
+  "observation_zh": "白天和夜间各来一次，比较休息与巡游时离海床的高度。",
+  "features": [
+    "俗称白鳍礁鲨；背鳍和尾鳍上下叶末端具醒目的白色斑",
+    "体色灰褐，腹部白色，体形细长",
+    "吻部宽圆，眼小，位于头侧",
+    "白天常多条一起静卧在礁洞或岩缝中"
+  ],
+  "fun_facts": [
+    "与多数鲨鱼不同，它能长时间停在礁底休息，靠张口泵水让水流过鳃部。",
+    "夜间会把头探进珊瑚缝隙，扭动细长的身体抓取藏身的鱼和章鱼。",
+    "为胎生鲨鱼，妊娠期约 10–13 个月，每胎产 1–6 尾幼鲨。"
+  ],
+  "behavior": {"school_radius": 4.0, "max_speed": 4.0, "alert_distance": 10.0, "flee_speed_mult": 2.5},
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

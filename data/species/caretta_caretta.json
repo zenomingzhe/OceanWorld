@@ -1,0 +1,76 @@
+{
+  "id": "caretta_caretta",
+  "name_zh": "蠵龟",
+  "name_en": "Loggerhead turtle",
+  "name_latin": "Caretta caretta",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Not assigned",
+    "order": "Testudines",
+    "family": "Cheloniidae",
+    "genus": "Caretta",
+    "species": "caretta"
+  },
+  "base_mesh": "caretta_caretta",
+  "body_plan": "sea_turtle",
+  "atlas_profile": "turtle",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#FEA55D",
+    "accent": "#D84630"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    135,
+    135
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察蠵龟的背甲呈椭圆形，再对照体表的网纹。",
+  "features": [
+    "背甲呈椭圆形，前肢长而扁",
+    "模型配色为棕色、橙色、红色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "海龟用前肢划水，靠肺呼吸，需要定期浮出水面。",
+    "SeaLifeBase 收录的蠵龟最大甲长为 1.25 米。这个长度只计算甲壳。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.65,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=67017&lang=English"
+}

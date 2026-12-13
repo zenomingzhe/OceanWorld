@@ -1,0 +1,57 @@
+{
+  "id": "hermit_crab",
+  "name_zh": "陆寄居蟹",
+  "name_en": "Caribbean hermit crab",
+  "name_latin": "Coenobita clypeatus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Coenobitidae",
+    "genus": "Coenobita",
+    "species": "clypeatus"
+  },
+  "base_mesh": "hermit_crab",
+  "variant": {
+    "scale": [0.7, 0.9],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "rounded",
+    "body_ratio": 1.0,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#8A4A3B",
+    "secondary": "#6A4A9E",
+    "accent": "#E9C27B"
+  },
+  "habitat": ["coastal_land"],
+  "depth_range_m": [0, 0],
+  "activity": "nocturnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": ["海鸟", "鼠类", "陆生蟹类"],
+  "prey": ["碎屑", "腐肉", "果实"],
+  "iucn": "NE",
+  "size_cm": [3, 10],
+  "observation_zh": "观察步足从螺壳哪一端伸出，再看看两只螯是否一样大。",
+  "features": [
+    "左螯明显大于右螯，多呈紫色或紫褐色",
+    "头胸甲与步足呈红褐色，眼睛长在细长眼柄顶端",
+    "腹部柔软呈螺旋状，必须背着螺壳生活",
+    "陆生种类，靠螺壳中储存的水保持鳃的湿润"
+  ],
+  "fun_facts": [
+    "陆寄居蟹用腹部末端的钩状尾肢把身体固定在螺壳里。",
+    "随着身体长大，它们要不断更换更大的螺壳，常出现争壳和换壳行为。",
+    "它们已适应陆地生活，只在繁殖和补充壳中水分时回到海边。在灯塔岛，夜间可以到高潮线以上的沙地寻找成蟹。"
+  ],
+  "behavior": {
+    "school_radius": 2.0,
+    "max_speed": 0.4,
+    "alert_distance": 1.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN", "Smithsonian’s National Zoo"]
+}

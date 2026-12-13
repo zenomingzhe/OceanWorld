@@ -1,0 +1,76 @@
+{
+  "id": "banggai_cardinalfish",
+  "name_zh": "邦盖天竺鲷",
+  "name_en": "Banggai cardinalfish",
+  "name_latin": "Pterapogon kauderni",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Kurtiformes",
+    "family": "Apogonidae",
+    "genus": "Pterapogon",
+    "species": "kauderni"
+  },
+  "base_mesh": "banggai_cardinalfish",
+  "body_plan": "fish_lateral_compressed",
+  "variant": {
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "hue_shift": [
+      -0.023,
+      0.023
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#CDC8AF",
+    "secondary": "#15182A",
+    "accent": "#FFFFF3"
+  },
+  "habitat": [
+    "shallow_lagoon",
+    "coral_reef",
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    16
+  ],
+  "activity": "diurnal",
+  "diet": "planktivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [
+    "浮游甲壳动物"
+  ],
+  "iucn": "EN",
+  "size_cm": [
+    6,
+    8
+  ],
+  "observation_zh": "观察鱼群与刺冠海胆的距离，找出穿过眼睛的黑带。",
+  "features": [
+    "银白的体侧有三条宽黑带",
+    "延长的背鳍、腹鳍和分叉尾鳍上有白点"
+  ],
+  "fun_facts": [
+    "原生分布集中在印度尼西亚邦盖群岛一带，幼鱼常躲在长棘海胆的棘间。",
+    "雄鱼把卵含在口中，幼鱼发育到可以独立游动才离开。"
+  ],
+  "behavior": {
+    "school_radius": 0.28,
+    "max_speed": 0.38,
+    "alert_distance": 1.8,
+    "flee_speed_mult": 1.2
+  },
+  "sources": [
+    "FishBase"
+  ],
+  "source_url": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Pterapogon&SpeciesName=kauderni&pda=1&sps="
+}

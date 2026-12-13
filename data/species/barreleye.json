@@ -1,0 +1,75 @@
+{
+  "id": "barreleye",
+  "name_zh": "小口后肛鱼（管眼鱼）",
+  "name_en": "Barreleye",
+  "name_latin": "Macropinna microstoma",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Argentiniformes",
+    "family": "Opisthoproctidae",
+    "genus": "Macropinna",
+    "species": "microstoma"
+  },
+  "base_mesh": "barreleye",
+  "body_plan": "fish_fusiform",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#88b9a9",
+    "secondary": "#346875",
+    "accent": "#89fa6e"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    460,
+    800
+  ],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "浮游甲壳类"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    15,
+    15
+  ],
+  "size_basis": "model",
+  "observation_zh": "从上方透过头罩，寻找那对绿色的管状眼。",
+  "features": [
+    "透明头罩里有一对绿色管状眼",
+    "吻端的两个暗点是嗅觉器官"
+  ],
+  "fun_facts": [
+    "眼睛平时朝上寻找猎物，进食时能转向前方。",
+    "看似额头的透明部分，实际罩在眼睛外面。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.55,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/barreleye-fish/"
+}

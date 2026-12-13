@@ -1,0 +1,75 @@
+{
+  "id": "pacific_viperfish",
+  "name_zh": "太平洋蝰鱼",
+  "name_en": "Pacific viperfish",
+  "name_latin": "Chauliodus macouni",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Stomiiformes",
+    "family": "Stomiidae",
+    "genus": "Chauliodus",
+    "species": "macouni"
+  },
+  "base_mesh": "pacific_viperfish",
+  "body_plan": "fish_elongate",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#28405b",
+    "secondary": "#a9cad9",
+    "accent": "#65eaf3"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    200,
+    1500
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "小鱼和虾"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    30,
+    30
+  ],
+  "size_basis": "model",
+  "observation_zh": "从侧面找伸出口外的牙齿和背部前伸的细长鳍条。",
+  "features": [
+    "银灰色细长躯干，长牙伸出口外",
+    "腹部有成行的发光器"
+  ],
+  "fun_facts": [
+    "夜间会向较浅的海水迁移，捕食小鱼和虾。",
+    "仔细看下颌，嘴合上时长牙仍露在外面。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 1.2,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/pacific-viperfish/"
+}

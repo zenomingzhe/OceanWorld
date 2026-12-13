@@ -1,0 +1,76 @@
+{
+  "id": "tridacna_squamosa",
+  "name_zh": "鳞砗磲",
+  "name_en": "Fluted giant clam",
+  "name_latin": "Tridacna squamosa",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Cardiida",
+    "family": "Cardiidae",
+    "genus": "Tridacna",
+    "species": "squamosa"
+  },
+  "base_mesh": "tridacna_squamosa",
+  "body_plan": "brachiopod",
+  "atlas_profile": "clam",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#2167C8",
+    "accent": "#25CDB4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    42
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "symbiotic",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    30,
+    30
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察鳞砗磲的贝壳边缘呈波浪状，再对照体表的点斑。",
+  "features": [
+    "贝壳边缘呈波浪状，外套膜外露",
+    "模型配色为棕色、蓝色、青绿色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "砗磲既能滤食，也能从外套膜里的共生藻获得营养。",
+    "SeaLifeBase 收录的鳞砗磲最大壳长为 45 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=83871&lang=English"
+}

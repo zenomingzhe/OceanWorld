@@ -1,0 +1,76 @@
+{
+  "id": "chaetodon_auriga",
+  "name_zh": "丝蝶鱼",
+  "name_en": "Threadfin butterflyfish",
+  "name_latin": "Chaetodon auriga",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Chaetodontidae",
+    "genus": "Chaetodon",
+    "species": "auriga"
+  },
+  "base_mesh": "chaetodon_auriga",
+  "body_plan": "fish_disc",
+  "atlas_profile": "butter",
+  "atlas_pattern": "cross",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#FBD43C",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "omnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    18.5,
+    18.5
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察丝蝶鱼的身体高而扁，再对照体表的交错纹。",
+  "features": [
+    "身体高而扁，口小而突出",
+    "模型配色为白色、黄色、黑色，留意交错纹的分布"
+  ],
+  "fun_facts": [
+    "蝴蝶鱼的小口适合在礁石表面和缝隙间取食。",
+    "FishBase 收录的丝蝶鱼最大全长为 25 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.61,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5557"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "scomber_australasicus",
+  "edition": "shelf-1000",
+  "name_zh": "澳洲鲐",
+  "name_en": "Blue mackerel",
+  "name_latin": "Scomber australasicus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Scombridae",
+    "genus": "Scomber",
+    "species": "australasicus",
+    "class": "Teleostei",
+    "order": "Scombriformes"
+  },
+  "base_mesh": "scomber_australasicus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "swift",
+  "atlas_pattern": "plain",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "forked",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#36586E",
+    "secondary": "#D0D9D7",
+    "accent": "#95ACC1"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    87,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    30.0,
+    30.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看澳洲鲐的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "流线形躯干，深叉尾鳍",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲭科鱼的尾柄前方排列着小离鳍，适于持续游泳。",
+    "FishBase 收录的澳洲鲐最大叉长为 44 厘米。",
+    "澳洲鲐的记录水深为 87 至 200 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.57,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/116"
+}

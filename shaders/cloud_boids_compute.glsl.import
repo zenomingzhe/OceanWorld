@@ -1,0 +1,13 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://dmjrwp3o00oh3"
+path="res://.godot/imported/cloud_boids_compute.glsl-d667f77aa3ef8a596b95ffb536170e57.res"
+
+[deps]
+
+source_file="res://shaders/cloud_boids_compute.glsl"
+dest_files=["res://.godot/imported/cloud_boids_compute.glsl-d667f77aa3ef8a596b95ffb536170e57.res"]
+
+[params]

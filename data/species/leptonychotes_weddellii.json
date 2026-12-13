@@ -1,0 +1,76 @@
+{
+  "id": "leptonychotes_weddellii",
+  "name_zh": "威德尔海豹",
+  "name_en": "Weddell seal",
+  "name_latin": "Leptonychotes weddellii",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Carnivora",
+    "family": "Phocidae",
+    "genus": "Leptonychotes",
+    "species": "weddellii"
+  },
+  "base_mesh": "leptonychotes_weddellii",
+  "body_plan": "pinniped",
+  "atlas_profile": "seal",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#B7C5CA",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "polar"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    214.6,
+    214.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察威德尔海豹的四肢呈鳍状，再对照体表的斑驳纹。",
+  "features": [
+    "四肢呈鳍状，躯干呈梭形",
+    "模型配色为蓝灰色、银灰色、白色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "海豹在水下能借助敏感的胡须感知猎物留下的水流。",
+    "SeaLifeBase 收录的威德尔海豹最大全长为 2.9 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.37,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69574&lang=English"
+}

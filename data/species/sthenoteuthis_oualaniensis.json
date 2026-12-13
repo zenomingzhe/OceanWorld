@@ -1,0 +1,79 @@
+{
+  "id": "sthenoteuthis_oualaniensis",
+  "edition": "shelf-1000",
+  "name_zh": "紫背鸢乌贼",
+  "name_en": "Purpleback flying squid",
+  "name_latin": "Sthenoteuthis oualaniensis",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Ommastrephidae",
+    "genus": "Sthenoteuthis",
+    "species": "oualaniensis",
+    "class": "Cephalopoda",
+    "order": "Oegopsida"
+  },
+  "base_mesh": "sthenoteuthis_oualaniensis",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "squid",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#7A4F97",
+    "secondary": "#E2CAA8",
+    "accent": "#723844"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    1000
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    76.0,
+    76.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看紫背鸢乌贼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "外套膜细长，末端有成对的鳍",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鱿鱼有八条腕和两条捕食用的触腕。",
+    "SeaLifeBase 收录的紫背鸢乌贼最大外套膜长为 65 厘米。",
+    "紫背鸢乌贼的记录水深为 0 至 1000 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.89,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/57569"
+}

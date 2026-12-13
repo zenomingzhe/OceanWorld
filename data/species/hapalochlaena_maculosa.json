@@ -1,0 +1,77 @@
+{
+  "id": "hapalochlaena_maculosa",
+  "name_zh": "南方蓝环章鱼",
+  "name_en": "Southern blue-ringed octopus",
+  "name_latin": "Hapalochlaena maculosa",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "family": "Octopodidae",
+    "genus": "Hapalochlaena",
+    "species": "maculosa"
+  },
+  "base_mesh": "hapalochlaena_maculosa",
+  "body_plan": "octopus",
+  "atlas_profile": "octopus",
+  "atlas_pattern": "eyelets",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FBD43C",
+    "secondary": "#2167C8",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    16.3,
+    16.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察南方蓝环章鱼的八条腕围绕口部展开，再对照体表的环斑。",
+  "features": [
+    "八条腕围绕口部展开",
+    "模型配色为黄色、蓝色，留意环斑的分布"
+  ],
+  "fun_facts": [
+    "章鱼的腕上有吸盘，能探查缝隙并抓取食物。",
+    "SeaLifeBase 收录的南方蓝环章鱼最大全长为 22 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.59,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=57269&lang=English"
+}

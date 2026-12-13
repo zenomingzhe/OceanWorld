@@ -1,0 +1,77 @@
+{
+  "id": "mytilus_edulis",
+  "name_zh": "紫贻贝",
+  "name_en": "Blue mussel",
+  "name_latin": "Mytilus edulis",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Bivalvia",
+    "order": "Mytilida",
+    "family": "Mytilidae",
+    "genus": "Mytilus",
+    "species": "edulis"
+  },
+  "base_mesh": "mytilus_edulis",
+  "body_plan": "brachiopod",
+  "atlas_profile": "mussel",
+  "atlas_pattern": "h4",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#2167C8",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    60
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "colony",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    8.1,
+    8.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察紫贻贝的贝壳狭长，再对照体表的纵纹。",
+  "features": [
+    "贝壳狭长，前端较窄",
+    "模型配色为黑色、蓝色、白色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "贻贝分泌足丝黏附在坚硬表面，用鳃滤取食物。",
+    "SeaLifeBase 收录的紫贻贝最大壳长为 11 厘米。测量的是贝壳的长轴。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=47622&lang=English"
+}

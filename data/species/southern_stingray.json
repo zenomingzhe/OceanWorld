@@ -1,0 +1,48 @@
+{
+  "id": "southern_stingray",
+  "name_zh": "美洲南方魟",
+  "name_en": "Southern stingray",
+  "name_latin": "Hypanus americanus",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Chondrichthyes",
+    "order": "Myliobatiformes",
+    "family": "Dasyatidae",
+    "genus": "Hypanus",
+    "species": "americanus"
+  },
+  "base_mesh": "southern_stingray",
+  "body_plan": "ray",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#79634F",
+    "secondary": "#EBD9AF",
+    "accent": "#453632"
+  },
+  "habitat": ["seagrass_meadow"],
+  "depth_range_m": [0, 53],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": ["大型鲨鱼"],
+  "prey": ["蟹类", "双壳类"],
+  "iucn": "NT",
+  "size_cm": [80, 180],
+  "observation_zh": "从上方看菱形体盘，观察两侧边缘起伏时长尾的姿态。",
+  "features": ["展开的胸鳍组成菱形体盘", "背部呈沙褐色，双眼朝上", "尾细长如鞭"],
+  "fun_facts": ["它能用胸鳍掀动沙底，找到埋在沙中的小动物。", "它有时会停在清洁站，让小鱼清除体表的寄生虫。"],
+  "behavior": {
+    "school_radius": 4,
+    "max_speed": 1.15,
+    "alert_distance": 2,
+    "flee_speed_mult": 1.65
+  },
+  "sources": ["Florida Aquarium", "FishBase"]
+}

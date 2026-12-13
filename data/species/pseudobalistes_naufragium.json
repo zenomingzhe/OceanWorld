@@ -1,0 +1,80 @@
+{
+  "id": "pseudobalistes_naufragium",
+  "edition": "shelf-1000",
+  "name_zh": "副鳞鲀",
+  "name_en": "Stone triggerfish",
+  "name_latin": "Pseudobalistes naufragium",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Balistidae",
+    "genus": "Pseudobalistes",
+    "species": "naufragium",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "pseudobalistes_naufragium",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "trigger",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#697870",
+    "secondary": "#F98E28",
+    "accent": "#F9A25B"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    3,
+    36
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    55.0,
+    55.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看副鳞鲀的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "体形接近菱形，第一背鳍棘突出",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鳞鲀能竖起并锁住背鳍棘，帮助自己卡在石缝里。",
+    "FishBase 收录的副鳞鲀最大全长为 100 厘米。",
+    "副鳞鲀的记录水深为 3 至 36 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.74,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/8226"
+}

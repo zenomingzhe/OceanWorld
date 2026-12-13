@@ -1,0 +1,76 @@
+{
+  "id": "stichodactyla_haddoni",
+  "name_zh": "哈氏地毯海葵",
+  "name_en": "Haddon's sea anemone",
+  "name_latin": "Stichodactyla haddoni",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Actiniaria",
+    "family": "Stichodactylidae",
+    "genus": "Stichodactyla",
+    "species": "haddoni"
+  },
+  "base_mesh": "stichodactyla_haddoni",
+  "body_plan": "sea_anemone",
+  "atlas_profile": "anemone",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#69776F",
+    "accent": "#8050BD"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    55,
+    55
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察哈氏地毯海葵的口盘周围分布大量触手，再对照体表的斑驳纹。",
+  "features": [
+    "口盘周围分布大量触手",
+    "模型配色为青绿色、灰绿色、紫色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "海葵用触手上的刺细胞捕捉小动物，足盘可以附着于底质。",
+    "哈氏地毯海葵的学名是 Stichodactyla haddoni，属名是 Stichodactyla，隶属 Stichodactylidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=41338&lang=English"
+}

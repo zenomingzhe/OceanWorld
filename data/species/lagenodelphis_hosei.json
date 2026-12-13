@@ -1,0 +1,79 @@
+{
+  "id": "lagenodelphis_hosei",
+  "edition": "shelf-1000",
+  "name_zh": "沙捞月海豚",
+  "name_en": "Fraser's dolphin",
+  "name_latin": "Lagenodelphis hosei",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Delphinidae",
+    "genus": "Lagenodelphis",
+    "species": "hosei",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla"
+  },
+  "base_mesh": "lagenodelphis_hosei",
+  "body_plan": "dolphin",
+  "atlas_profile": "dolphin",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#36586E",
+    "secondary": "#C0C8C6",
+    "accent": "#98B0C5"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    3793
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    189.0,
+    189.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看沙捞月海豚的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "额隆明显，吻部前伸",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "海豚通过回声定位探测周围物体，用水平尾叶上下摆动推进。",
+    "SeaLifeBase 收录的沙捞月海豚最大全长为 270 厘米。",
+    "沙捞月海豚的记录水深为 0 至 3793 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.68,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/69382"
+}

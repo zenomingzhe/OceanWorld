@@ -1,0 +1,77 @@
+{
+  "id": "pseudocheilinus_ocellatus",
+  "name_zh": "眼斑拟唇鱼",
+  "name_en": "Whitebarred pink wrasse",
+  "name_latin": "Pseudocheilinus ocellatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Labridae",
+    "genus": "Pseudocheilinus",
+    "species": "ocellatus"
+  },
+  "base_mesh": "pseudocheilinus_ocellatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "eye",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84630",
+    "secondary": "#F6F4E4",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    20,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    7.6,
+    7.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察眼斑拟唇鱼的长圆形身体，再对照体表的眼斑。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型配色为红色、白色、黄色，留意眼斑的分布"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的眼斑拟唇鱼最大标准体长为 10.3 厘米。标准体长量到尾鳍基部。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.51,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/55234"
+}

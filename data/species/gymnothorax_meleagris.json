@@ -1,0 +1,76 @@
+{
+  "id": "gymnothorax_meleagris",
+  "name_zh": "白点裸胸鳝",
+  "name_en": "Turkey moray",
+  "name_latin": "Gymnothorax meleagris",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Anguilliformes",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "meleagris"
+  },
+  "base_mesh": "gymnothorax_meleagris",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#F6F4E4",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    51
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    80,
+    80
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察白点裸胸鳝的身体呈长带状，再对照体表的点斑。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型配色为棕色、白色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的白点裸胸鳝最大全长为 1.2 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5394"
+}

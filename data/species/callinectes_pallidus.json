@@ -1,0 +1,80 @@
+{
+  "id": "callinectes_pallidus",
+  "edition": "shelf-1000",
+  "name_zh": "好斗美青蟹",
+  "name_en": "Gladiator swimcrab",
+  "name_latin": "Callinectes pallidus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "family": "Portunidae",
+    "genus": "Callinectes",
+    "species": "pallidus",
+    "class": "Malacostraca",
+    "order": "Decapoda"
+  },
+  "base_mesh": "callinectes_pallidus",
+  "body_plan": "crab",
+  "atlas_profile": "swimcrab",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#357F92",
+    "secondary": "#1F63C0",
+    "accent": "#F9F9E9"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    2,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15.3,
+    15.3
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看好斗美青蟹的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "甲壳向两侧延伸，末对足扁平",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "梭子蟹的末对步足像桨，可以帮助它游泳。",
+    "SeaLifeBase 收录的好斗美青蟹最大头胸甲宽为 10.9 厘米。",
+    "好斗美青蟹的记录水深为 2 至 30 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/86501"
+}

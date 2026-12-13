@@ -1,0 +1,76 @@
+{
+  "id": "gymnothorax_funebris",
+  "name_zh": "绿裸胸鳝",
+  "name_en": "Green moray",
+  "name_latin": "Gymnothorax funebris",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Anguilliformes",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "funebris"
+  },
+  "base_mesh": "gymnothorax_funebris",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#FBD43C",
+    "accent": "#69776F"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    150,
+    150
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察绿裸胸鳝的身体呈长带状，再对照身体两侧的颜色。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型以灰绿色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的绿裸胸鳝最大全长为 2.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.79,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7546"
+}

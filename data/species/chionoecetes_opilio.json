@@ -1,0 +1,76 @@
+{
+  "id": "chionoecetes_opilio",
+  "name_zh": "雪蟹",
+  "name_en": "Snow crab",
+  "name_latin": "Chionoecetes opilio",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Oregoniidae",
+    "genus": "Chionoecetes",
+    "species": "opilio"
+  },
+  "base_mesh": "chionoecetes_opilio",
+  "body_plan": "crab",
+  "atlas_profile": "spider",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FF8726",
+    "secondary": "#916446",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    4,
+    1400
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    52,
+    52
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察雪蟹的甲壳相对较小，再对照体表的渐变。",
+  "features": [
+    "甲壳相对较小，步足细长",
+    "模型配色为橙色、棕色、白色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "比较步足和背甲的宽度，足展和甲宽是两种不同的测量值。",
+    "SeaLifeBase 收录的雪蟹最大甲宽为 13.7 厘米。伸展的步足会让外观看起来更宽。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=26934&lang=English"
+}

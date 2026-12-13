@@ -1,0 +1,76 @@
+{
+  "id": "acanthurus_triostegus",
+  "name_zh": "横带刺尾鱼",
+  "name_en": "Convict surgeonfish",
+  "name_latin": "Acanthurus triostegus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Acanthurus",
+    "species": "triostegus"
+  },
+  "base_mesh": "acanthurus_triostegus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "v6",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#192132",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    90
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    17,
+    17
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察横带刺尾鱼的侧扁的椭圆形身体，再对照体表的横带。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型配色为白色、黑色、黄色，留意横带的分布"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的横带刺尾鱼最大全长为 27 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.59,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1260"
+}

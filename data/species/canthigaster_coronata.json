@@ -1,0 +1,80 @@
+{
+  "id": "canthigaster_coronata",
+  "edition": "shelf-1000",
+  "name_zh": "花冠扁背鲀",
+  "name_en": "Crowned puffer",
+  "name_latin": "Canthigaster coronata",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Tetraodontidae",
+    "genus": "Canthigaster",
+    "species": "coronata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "canthigaster_coronata",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "puffer",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#946647",
+    "secondary": "#F5F3E3",
+    "accent": "#65726B"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    6,
+    165
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    8.6,
+    8.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看花冠扁背鲀的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "吻部钝圆，身体浑厚",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲀鱼遇险时能吞入水使身体膨胀。",
+    "FishBase 收录的花冠扁背鲀最大标准体长为 11 厘米。",
+    "花冠扁背鲀的记录水深为 6 至 165 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.42,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7845"
+}

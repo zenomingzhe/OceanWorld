@@ -1,0 +1,76 @@
+{
+  "id": "zebrasoma_xanthurum",
+  "name_zh": "紫高鳍刺尾鱼",
+  "name_en": "Yellowtail tang",
+  "name_latin": "Zebrasoma xanthurum",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Acanthuriformes",
+    "family": "Acanthuridae",
+    "genus": "Zebrasoma",
+    "species": "xanthurum"
+  },
+  "base_mesh": "zebrasoma_xanthurum",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "tang",
+  "atlas_pattern": "dots",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#8050BD",
+    "secondary": "#A07CCD",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    10,
+    10
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察紫高鳍刺尾鱼的侧扁的椭圆形身体，再对照体表的点斑。",
+  "features": [
+    "侧扁的椭圆形身体，尾柄较细",
+    "模型配色为紫色、黄色，留意点斑的分布"
+  ],
+  "fun_facts": [
+    "刺尾鱼尾柄上的硬棘能帮助防御，观察时可留意尾鳍前方。",
+    "FishBase 收录的紫高鳍刺尾鱼最大全长为 36.7 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.53,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12023"
+}

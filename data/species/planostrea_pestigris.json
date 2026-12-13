@@ -1,0 +1,80 @@
+{
+  "id": "planostrea_pestigris",
+  "edition": "shelf-1000",
+  "name_zh": "掌牡蛎",
+  "name_en": "Palmate oyster",
+  "name_latin": "Planostrea pestigris",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Ostreidae",
+    "genus": "Planostrea",
+    "species": "pestigris",
+    "class": "Bivalvia",
+    "order": "Ostreida"
+  },
+  "base_mesh": "planostrea_pestigris",
+  "body_plan": "brachiopod",
+  "atlas_profile": "oyster",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#182031",
+    "secondary": "#616E66",
+    "accent": "#D8D6C8"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    33
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    8.0,
+    8.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看掌牡蛎的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "两片贝壳包围柔软的身体",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "牡蛎将一侧贝壳固定在基底上，水流会把细小食物送到鳃部。",
+    "SeaLifeBase 收录的掌牡蛎最大壳高为 15 厘米。",
+    "掌牡蛎的记录水深为 0 至 33 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/84530"
+}

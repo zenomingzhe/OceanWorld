@@ -1,0 +1,76 @@
+{
+  "id": "eubalaena_australis",
+  "name_zh": "南露脊鲸",
+  "name_en": "Southern right whale",
+  "name_latin": "Eubalaena australis",
+  "group": "mammalia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Mammalia",
+    "order": "Cetartiodactyla",
+    "family": "Balaenidae",
+    "genus": "Eubalaena",
+    "species": "australis"
+  },
+  "base_mesh": "eubalaena_australis",
+  "body_plan": "whale",
+  "atlas_profile": "right",
+  "atlas_pattern": "peduncle",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#192132",
+    "secondary": "#F6F4E4",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    65
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    1258,
+    1258
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察南露脊鲸的躯干粗壮，再对照体表的尾柄色斑。",
+  "features": [
+    "躯干粗壮，缺少明显背鳍",
+    "模型配色为黑色、白色，留意尾柄色斑的分布"
+  ],
+  "fun_facts": [
+    "露脊鲸科的鲸可以张口慢游，用细长的鲸须滤食。",
+    "SeaLifeBase 收录的南露脊鲸最大全长为 17 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=69826&lang=English"
+}

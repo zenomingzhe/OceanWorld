@@ -1,0 +1,76 @@
+{
+  "id": "arothron_mappa",
+  "name_zh": "地图叉鼻鲀",
+  "name_en": "Map puffer",
+  "name_latin": "Arothron mappa",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes",
+    "family": "Tetraodontidae",
+    "genus": "Arothron",
+    "species": "mappa"
+  },
+  "base_mesh": "arothron_mappa",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "puffer",
+  "atlas_pattern": "maze",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    4,
+    30
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    48.1,
+    48.1
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察地图叉鼻鲀的吻部钝圆，再对照体表的曲线纹。",
+  "features": [
+    "吻部钝圆，身体浑厚",
+    "模型配色为灰绿色、黑色、白色，留意曲线纹的分布"
+  ],
+  "fun_facts": [
+    "鲀鱼遇险时能吞入水使身体膨胀。",
+    "FishBase 收录的地图叉鼻鲀最大全长为 65 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.87,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7857"
+}

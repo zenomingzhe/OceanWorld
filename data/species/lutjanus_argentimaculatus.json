@@ -1,0 +1,76 @@
+{
+  "id": "lutjanus_argentimaculatus",
+  "name_zh": "紫红笛鲷",
+  "name_en": "Mangrove red snapper",
+  "name_latin": "Lutjanus argentimaculatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Lutjanidae",
+    "genus": "Lutjanus",
+    "species": "argentimaculatus"
+  },
+  "base_mesh": "lutjanus_argentimaculatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "snap",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#E17565",
+    "secondary": "#B7C5CA",
+    "accent": "#FF8726"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    120
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    80,
+    80
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察紫红笛鲷的头部略尖，再对照身体两侧的颜色。",
+  "features": [
+    "头部略尖，尾柄有力",
+    "模型以红色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "笛鲷常利用礁体作掩护，也会离开礁区觅食。",
+    "FishBase 收录的紫红笛鲷最大全长为 1.5 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.16,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1407"
+}

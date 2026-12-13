@@ -1,0 +1,75 @@
+{
+  "id": "fangtooth",
+  "name_zh": "角高体金眼鲷",
+  "name_en": "Fangtooth",
+  "name_latin": "Anoplogaster cornuta",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Beryciformes",
+    "family": "Anoplogastridae",
+    "genus": "Anoplogaster",
+    "species": "cornuta"
+  },
+  "base_mesh": "fangtooth",
+  "body_plan": "fish_fusiform",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#463b40",
+    "secondary": "#96795e",
+    "accent": "#ebd5ab"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    500,
+    2100
+  ],
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "小鱼和甲壳类"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    18,
+    18
+  ],
+  "size_basis": "model",
+  "observation_zh": "转到侧面，比较前牙、眼睛和头部的相对大小。",
+  "features": [
+    "大头、小眼、短鳍，牙齿相对身体特别长",
+    "身体比太平洋蝰鱼短而高"
+  ],
+  "fun_facts": [
+    "虽然长牙很醒目，成鱼也只有手掌那么长。",
+    "侧线能感受水流扰动，在微光中帮助发现附近的猎物。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.65,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/fangtooth/"
+}

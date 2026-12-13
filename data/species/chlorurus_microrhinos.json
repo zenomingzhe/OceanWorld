@@ -1,0 +1,76 @@
+{
+  "id": "chlorurus_microrhinos",
+  "name_zh": "大头绿鹦嘴鱼",
+  "name_en": "Steephead parrots",
+  "name_latin": "Chlorurus microrhinos",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Scaridae",
+    "genus": "Chlorurus",
+    "species": "microrhinos"
+  },
+  "base_mesh": "chlorurus_microrhinos",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "parrot",
+  "atlas_pattern": "cheek",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#25CDB4",
+    "secondary": "#2167C8",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "herbivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    49,
+    49
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察大头绿鹦嘴鱼的吻端钝圆，再对照体表的颊纹。",
+  "features": [
+    "吻端钝圆，尾柄结实",
+    "模型配色为青绿色、蓝色、黄色，留意颊纹的分布"
+  ],
+  "fun_facts": [
+    "鹦嘴鱼的齿板适于刮取附着在礁石表面的食物。",
+    "FishBase 收录的大头绿鹦嘴鱼最大全长为 70 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.88,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/60479"
+}

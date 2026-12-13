@@ -1,0 +1,76 @@
+{
+  "id": "halichoeres_hortulanus",
+  "name_zh": "方斑海猪鱼",
+  "name_en": "Checkerboard wrasse",
+  "name_latin": "Halichoeres hortulanus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc",
+    "family": "Labridae",
+    "genus": "Halichoeres",
+    "species": "hortulanus"
+  },
+  "base_mesh": "halichoeres_hortulanus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "wrasse",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#FFFDF8",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    40
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    20,
+    20
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察方斑海猪鱼的长圆形身体，再对照体表的网纹。",
+  "features": [
+    "长圆形身体，背鳍低而长",
+    "模型配色为白色、乳白色、黑色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "许多隆头鱼依靠胸鳍灵活调整方向，幼鱼和成鱼的颜色可能差别很大。",
+    "FishBase 收录的方斑海猪鱼最大全长为 27 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.62,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/12663"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "heteractis_crispa",
+  "name_zh": "皮革海葵",
+  "name_en": "Leathery sea anemone",
+  "name_latin": "Heteractis crispa",
+  "group": "cnidaria",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Cnidaria",
+    "class": "Anthozoa",
+    "order": "Actiniaria",
+    "family": "Stichodactylidae",
+    "genus": "Heteractis",
+    "species": "crispa"
+  },
+  "base_mesh": "heteractis_crispa",
+  "body_plan": "sea_anemone",
+  "atlas_profile": "anemone",
+  "atlas_pattern": "tips",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#8050BD",
+    "accent": "#F393AF"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    0,
+    30
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    28,
+    28
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察皮革海葵的口盘周围分布大量触手，再对照体表的鳍端或末端色斑。",
+  "features": [
+    "口盘周围分布大量触手",
+    "模型配色为白色、紫色、粉色，留意末端色斑的分布"
+  ],
+  "fun_facts": [
+    "海葵用触手上的刺细胞捕捉小动物，足盘可以附着于底质。",
+    "皮革海葵的学名是 Heteractis crispa，属名是 Heteractis，隶属 Stichodactylidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=42395&lang=English"
+}

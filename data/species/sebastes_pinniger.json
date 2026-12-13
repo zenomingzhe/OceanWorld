@@ -1,0 +1,77 @@
+{
+  "id": "sebastes_pinniger",
+  "name_zh": "橙色平鲉",
+  "name_en": "Canary rockfish",
+  "name_latin": "Sebastes pinniger",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Perciformes/Scorpaenoidei",
+    "family": "Sebastidae",
+    "genus": "Sebastes",
+    "species": "pinniger"
+  },
+  "base_mesh": "sebastes_pinniger",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "rock",
+  "atlas_pattern": "h1",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#FF8726",
+    "secondary": "#F6F4E4",
+    "accent": "#B7C5CA"
+  },
+  "habitat": [
+    "rocky_reef",
+    "kelp_forest"
+  ],
+  "depth_range_m": [
+    0,
+    838
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    56.2,
+    56.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察橙色平鲉的头部较大，再对照体表的纵纹。",
+  "features": [
+    "头部较大，背部有明显鳍棘",
+    "模型配色为橙色、白色、银灰色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "岩礁的阴影和底色能帮助近底鱼类隐藏轮廓。",
+    "FishBase 收录的橙色平鲉最大叉长为 76 厘米。叉长量到尾鳍分叉处。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.95,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/3989"
+}

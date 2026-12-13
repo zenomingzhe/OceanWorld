@@ -1,0 +1,48 @@
+{
+  "id": "giant_barrel_sponge",
+  "name_zh": "巨型桶海绵",
+  "name_en": "Giant barrel sponge",
+  "name_latin": "Xestospongia muta",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Porifera",
+    "class": "Demospongiae",
+    "order": "Haplosclerida",
+    "family": "Petrosiidae",
+    "genus": "Xestospongia",
+    "species": "muta"
+  },
+  "base_mesh": "giant_barrel_sponge",
+  "body_plan": "coral_brain",
+  "variant": {
+    "scale": [0.87, 1.15],
+    "hue_shift": [-0.025, 0.025],
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#933F3E",
+    "secondary": "#D78069",
+    "accent": "#F5AF77"
+  },
+  "habitat": ["sponge_garden"],
+  "depth_range_m": [10, 100],
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "solitary",
+  "predators": ["queen_angelfish", "french_angelfish"],
+  "prey": ["细菌", "悬浮颗粒"],
+  "iucn": "NE",
+  "size_cm": [40, 200],
+  "observation_zh": "从上方看桶口，沿外壁向下找到附着在海床的基部。",
+  "features": ["主体像直立的大桶", "顶部有宽阔的中央开口", "外壁粗糙，布满纵向脊纹"],
+  "fun_facts": ["水流通过体壁上的细孔进入海绵，最后从顶部的大开口排出。", "在加勒比海的珊瑚礁上，较大的个体直径可接近两米。"],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0,
+    "alert_distance": 0,
+    "flee_speed_mult": 1
+  },
+  "sources": ["Naturalis", "SeaLifeBase"]
+}

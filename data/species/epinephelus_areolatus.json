@@ -1,0 +1,82 @@
+{
+  "id": "epinephelus_areolatus",
+  "edition": "shelf-1000",
+  "name_zh": "宝石石斑鱼",
+  "name_en": "Areolate grouper",
+  "name_latin": "Epinephelus areolatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "areolatus",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "epinephelus_areolatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "blotch",
+  "morphology": {
+    "body_depth": 32.8
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#5F6B64",
+    "secondary": "#8C6043",
+    "accent": "#171E2E"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    6,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    35.0,
+    35.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看宝石石斑鱼的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的宝石石斑鱼最大全长为 47 厘米。",
+    "宝石石斑鱼的记录水深为 6 至 200 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.6,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5367"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "haemulon_steindachneri",
+  "edition": "shelf-1000",
+  "name_zh": "斯氏仿石鲈",
+  "name_en": "Chere-chere grunt",
+  "name_latin": "Haemulon steindachneri",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Haemulidae",
+    "genus": "Haemulon",
+    "species": "steindachneri",
+    "class": "Teleostei",
+    "order": "Eupercaria/misc"
+  },
+  "base_mesh": "haemulon_steindachneri",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "sweet",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#E8E6D7",
+    "accent": "#F9F9EF"
+  },
+  "habitat": [
+    "coral_reef",
+    "sponge_garden"
+  ],
+  "depth_range_m": [
+    0,
+    50
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    20.0,
+    20.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看斯氏仿石鲈的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "口唇厚实，背部隆起",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "胡椒鲷常在白天靠近礁体休息，天色渐暗后外出觅食。",
+    "FishBase 收录的斯氏仿石鲈最大全长为 30 厘米。",
+    "斯氏仿石鲈的记录水深为 0 至 50 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.5,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/1142"
+}

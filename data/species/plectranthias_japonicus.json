@@ -1,0 +1,79 @@
+{
+  "id": "plectranthias_japonicus",
+  "edition": "shelf-1000",
+  "name_zh": "日本棘花鮨",
+  "name_en": "Japanese perchlet",
+  "name_latin": "Plectranthias japonicus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Anthiadidae",
+    "genus": "Plectranthias",
+    "species": "japonicus",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei"
+  },
+  "base_mesh": "plectranthias_japonicus",
+  "body_plan": "fish_lateral_compressed",
+  "atlas_profile": "school",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#784BB1",
+    "secondary": "#F9D33B",
+    "accent": "#ECC838"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    156,
+    320
+  ],
+  "depth_estimate": false,
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    13.4,
+    13.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看日本棘花鮨的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "尾鳍分叉，身体小而侧扁",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "花鮨常在礁坡上方的水流中截取浮游动物。",
+    "FishBase 收录的日本棘花鮨最大标准体长为 12.9 厘米。",
+    "日本棘花鮨的记录水深为 156 至 320 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.45,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/10577"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "galeorhinus_galeus",
+  "edition": "shelf-1000",
+  "name_zh": "澳洲翅鲨",
+  "name_en": "Tope shark",
+  "name_latin": "Galeorhinus galeus",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Triakidae",
+    "genus": "Galeorhinus",
+    "species": "galeus",
+    "class": "Elasmobranchii",
+    "order": "Carcharhiniformes"
+  },
+  "base_mesh": "galeorhinus_galeus",
+  "body_plan": "shark",
+  "atlas_profile": "shark",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#345469",
+    "secondary": "#CFD9D6",
+    "accent": "#93AABE"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    1100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    160.0,
+    160.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看澳洲翅鲨的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "尾鳍上下叶不对称，胸鳍展开",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鲨鱼的骨架主要由软骨组成，身体侧面的侧线能感受水流变化。",
+    "FishBase 收录的澳洲翅鲨最大全长为 193 厘米。",
+    "澳洲翅鲨的记录水深为 0 至 1100 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.48,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4642"
+}

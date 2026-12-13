@@ -1,0 +1,57 @@
+{
+  "id": "copperband_butterflyfish",
+  "name_zh": "钻嘴鱼",
+  "name_en": "Copperband butterflyfish",
+  "name_latin": "Chelmon rostratus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Actinopterygii",
+    "order": "Chaetodontiformes",
+    "family": "Chaetodontidae",
+    "genus": "Chelmon",
+    "species": "rostratus"
+  },
+  "base_mesh": "copperband_butterflyfish",
+  "body_plan": "fish_disc",
+  "variant": {
+    "scale": [0.85, 1.15],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "rounded",
+    "body_ratio": 1.2,
+    "fin_scale": 1.1
+  },
+  "colors": {
+    "primary": "#E9A43B",
+    "secondary": "#F5F1E6",
+    "accent": "#1A1A1A"
+  },
+  "habitat": ["coral_reef", "shallow_lagoon"],
+  "depth_range_m": [1, 25],
+  "activity": "diurnal",
+  "diet": "carnivore",
+  "social": "pair_or_small_group",
+  "predators": ["grouper", "giant_moray"],
+  "prey": ["多毛类", "小型甲壳类"],
+  "iucn": "LC",
+  "size_cm": [10, 20],
+  "observation_zh": "比较真眼和靠近尾部的眼状斑，哪一端有细长的吻？",
+  "features": [
+    "俗称铜带蝴蝶鱼；银白色身体上有 4–5 条橙黄色垂直宽带，带缘镶黑边",
+    "吻部细长呈管状，口很小，位于吻端",
+    "背鳍后上方有一枚带黑边的圆形眼斑",
+    "背鳍与臀鳍宽大，尾鳍略圆"
+  ],
+  "fun_facts": [
+    "铜带蝴蝶鱼把细长的吻伸进珊瑚缝隙和蠕虫管里吸食小生物。",
+    "背鳍上的黑色眼斑能迷惑捕食者，使其误以为尾端是头部。"
+  ],
+  "behavior": {
+    "school_radius": 1.5,
+    "max_speed": 0.9,
+    "alert_distance": 3.0,
+    "flee_speed_mult": 2.0
+  },
+  "sources": ["WoRMS", "FishBase", "IUCN"]
+}

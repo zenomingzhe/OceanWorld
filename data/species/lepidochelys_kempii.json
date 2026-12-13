@@ -1,0 +1,76 @@
+{
+  "id": "lepidochelys_kempii",
+  "name_zh": "肯氏丽龟",
+  "name_en": "Kemp's ridley turtle",
+  "name_latin": "Lepidochelys kempii",
+  "group": "reptilia",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Not assigned",
+    "order": "Testudines",
+    "family": "Cheloniidae",
+    "genus": "Lepidochelys",
+    "species": "kempii"
+  },
+  "base_mesh": "lepidochelys_kempii",
+  "body_plan": "sea_turtle",
+  "atlas_profile": "turtle",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#69776F",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    38
+  ],
+  "depth_estimate": true,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    88.6,
+    88.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察肯氏丽龟的背甲呈椭圆形，再对照体表的网纹。",
+  "features": [
+    "背甲呈椭圆形，前肢长而扁",
+    "模型配色为蓝灰色、灰绿色、白色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "海龟用前肢划水，靠肺呼吸，需要定期浮出水面。",
+    "SeaLifeBase 收录的肯氏丽龟最大甲长为 74.8 厘米。这个长度只计算甲壳。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 1.24,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=67114&lang=English"
+}

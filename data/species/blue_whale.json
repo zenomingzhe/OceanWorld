@@ -1,0 +1,34 @@
+{
+  "id": "blue_whale",
+  "name_zh": "蓝鲸",
+  "name_en": "Blue whale",
+  "name_latin": "Balaenoptera musculus",
+  "group": "mammalia",
+  "taxonomy": {"kingdom": "Animalia", "phylum": "Chordata", "class": "Mammalia", "order": "Cetartiodactyla", "family": "Balaenopteridae", "genus": "Balaenoptera", "species": "musculus"},
+  "base_mesh": "whale",
+  "variant": {"scale": [0.95, 1.1], "hue_shift": [-0.02, 0.02], "tail_type": "fan", "body_ratio": 1.2, "fin_scale": 0.85},
+  "colors": {"primary": "#4E6875", "secondary": "#D7DEDC", "accent": "#2F414C"},
+  "habitat": ["open_ocean", "polar"],
+  "depth_range_m": [0, 500],
+  "activity": "cathemeral",
+  "diet": "planktivore",
+  "social": "solitary",
+  "predators": ["orca"],
+  "prey": ["antarctic_krill"],
+  "iucn": "EN",
+  "size_cm": [2400, 3000],
+  "observation_zh": "退远一些看尾叶上下摆动，再看它怎样回到水面换气。",
+  "features": [
+    "体色蓝灰色，带斑驳浅色斑纹，腹部较浅",
+    "体形修长，背鳍极小且位于身体后部",
+    "腹部有数十道喉腹褶",
+    "喷出的水柱高而细，可达 9 米以上"
+  ],
+  "fun_facts": [
+    "是已知地球上最大的动物，体长可达 30 米，心脏重约 180 公斤。",
+    "以磷虾为主食，摄食季每天可吃掉约 4 吨磷虾。",
+    "叫声频率极低，可在海洋中传播数百公里。"
+  ],
+  "behavior": {"school_radius": 15.0, "max_speed": 5.0, "alert_distance": 50.0, "flee_speed_mult": 1.2},
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "lolliguncula_brevis",
+  "edition": "shelf-1000",
+  "name_zh": "短体壳乌贼",
+  "name_en": "Western Atlantic brief squid",
+  "name_latin": "Lolliguncula brevis",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "family": "Loliginidae",
+    "genus": "Lolliguncula",
+    "species": "brevis",
+    "class": "Cephalopoda",
+    "order": "Myopsida"
+  },
+  "base_mesh": "lolliguncula_brevis",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "squid",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#A96949",
+    "secondary": "#E4CCA9",
+    "accent": "#5F2F38"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    20
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    9.4,
+    9.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看短体壳乌贼的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "外套膜细长，末端有成对的鳍",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "鱿鱼有八条腕和两条捕食用的触腕。",
+    "SeaLifeBase 收录的短体壳乌贼最大外套膜长为 8 厘米。",
+    "短体壳乌贼的记录水深为 0 至 20 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.43,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.ca/summary/57412"
+}

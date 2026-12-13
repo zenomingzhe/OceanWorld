@@ -1,0 +1,76 @@
+{
+  "id": "epinephelus_lanceolatus",
+  "name_zh": "鞍带石斑鱼",
+  "name_en": "Giant grouper",
+  "name_latin": "Epinephelus lanceolatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Teleostei",
+    "order": "Perciformes/Serranoidei",
+    "family": "Epinephelidae",
+    "genus": "Epinephelus",
+    "species": "lanceolatus"
+  },
+  "base_mesh": "epinephelus_lanceolatus",
+  "body_plan": "fish_fusiform",
+  "atlas_profile": "perch",
+  "atlas_pattern": "mottled",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#916446",
+    "accent": "#192132"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    200
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    190,
+    190
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察鞍带石斑鱼的口裂宽大，再对照体表的斑驳纹。",
+  "features": [
+    "口裂宽大，身体粗壮",
+    "模型配色为灰绿色、棕色、黑色，留意斑驳纹的分布"
+  ],
+  "fun_facts": [
+    "石斑鱼能突然张口，在短距离内把猎物连水吸入口中。",
+    "FishBase 收录的鞍带石斑鱼最大全长为 2.7 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 2.15,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/6468"
+}

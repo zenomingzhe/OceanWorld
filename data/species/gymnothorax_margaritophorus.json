@@ -1,0 +1,79 @@
+{
+  "id": "gymnothorax_margaritophorus",
+  "edition": "shelf-1000",
+  "name_zh": "斑颈裸胸鯙",
+  "name_en": "Blotch-necked moray",
+  "name_latin": "Gymnothorax margaritophorus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Muraenidae",
+    "genus": "Gymnothorax",
+    "species": "margaritophorus",
+    "class": "Teleostei",
+    "order": "Anguilliformes"
+  },
+  "base_mesh": "gymnothorax_margaritophorus",
+  "body_plan": "fish_eel",
+  "atlas_profile": "moray",
+  "atlas_pattern": "blotch",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#171E2E",
+    "accent": "#E4E2D3"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    1,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "nocturnal",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    49.0,
+    49.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看斑颈裸胸鯙的轮廓，再沿着身体寻找块斑。",
+  "features": [
+    "身体呈长带状，缺少成对胸鳍",
+    "模型以块斑作为辨认线索"
+  ],
+  "fun_facts": [
+    "海鳝常在洞口反复张合嘴部，让水流过鳃。",
+    "FishBase 收录的斑颈裸胸鯙最大全长为 70 厘米。",
+    "斑颈裸胸鯙的记录水深为 1 至 25 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.7,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/5393"
+}

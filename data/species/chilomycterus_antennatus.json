@@ -1,0 +1,79 @@
+{
+  "id": "chilomycterus_antennatus",
+  "edition": "shelf-1000",
+  "name_zh": "触角圆刺鲀",
+  "name_en": "Bridled burrfish",
+  "name_latin": "Chilomycterus antennatus",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Diodontidae",
+    "genus": "Chilomycterus",
+    "species": "antennatus",
+    "class": "Teleostei",
+    "order": "Tetraodontiformes"
+  },
+  "base_mesh": "chilomycterus_antennatus",
+  "body_plan": "fish_puffer",
+  "atlas_profile": "spiny",
+  "atlas_pattern": "plain",
+  "morphology": {},
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#E1DFD0",
+    "secondary": "#835A3F",
+    "accent": "#161D2C"
+  },
+  "habitat": [
+    "coral_reef"
+  ],
+  "depth_range_m": [
+    2,
+    13
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    26.6,
+    26.6
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看触角圆刺鲀的轮廓，再沿着身体寻找背腹色差。",
+  "features": [
+    "圆钝的身体上分布硬刺",
+    "模型以背腹色差作为辨认线索"
+  ],
+  "fun_facts": [
+    "刺鲀身体膨胀时，体表的棘会向外竖起。",
+    "FishBase 收录的触角圆刺鲀最大全长为 38 厘米。",
+    "触角圆刺鲀的记录水深为 2 至 13 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.55,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/4299"
+}

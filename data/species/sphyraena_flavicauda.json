@@ -1,0 +1,81 @@
+{
+  "id": "sphyraena_flavicauda",
+  "edition": "shelf-1000",
+  "name_zh": "黄尾金梭鱼",
+  "name_en": "Yellowtail barracuda",
+  "name_latin": "Sphyraena flavicauda",
+  "group": "osteichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "family": "Sphyraenidae",
+    "genus": "Sphyraena",
+    "species": "flavicauda",
+    "class": "Teleostei",
+    "order": "Carangaria/misc"
+  },
+  "base_mesh": "sphyraena_flavicauda",
+  "body_plan": "fish_elongate",
+  "atlas_profile": "needle",
+  "atlas_pattern": "tips",
+  "morphology": {
+    "tail": "forked"
+  },
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#2D495C",
+    "secondary": "#E4B331",
+    "accent": "#8397A9"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    2,
+    25
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    40.0,
+    40.0
+  ],
+  "size_basis": "model",
+  "observation_zh": "先看黄尾金梭鱼的轮廓，再沿着身体寻找鳍端颜色。",
+  "features": [
+    "吻尖，颌长，身体像一根梭子",
+    "模型以鳍端颜色作为辨认线索"
+  ],
+  "fun_facts": [
+    "梭鱼能短距离加速，靠锋利的牙齿咬住猎物。",
+    "FishBase 收录的黄尾金梭鱼最大全长为 60 厘米。",
+    "黄尾金梭鱼的记录水深为 2 至 25 米。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.64,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7937"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "bloodybelly",
+  "name_zh": "红腹栉水母",
+  "name_en": "Bloody-belly comb jelly",
+  "name_latin": "Lampocteis cruentiventer",
+  "group": "other_invertebrata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Ctenophora",
+    "class": "Tentaculata",
+    "order": "Lobata",
+    "family": "Lampoctenidae",
+    "genus": "Lampocteis",
+    "species": "cruentiventer"
+  },
+  "base_mesh": "bloodybelly",
+  "body_plan": "ctenophore",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#ca1641",
+    "secondary": "#82205b",
+    "accent": "#64eedb"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    250,
+    1500
+  ],
+  "activity": "cathemeral",
+  "diet": "unknown",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    16,
+    16
+  ],
+  "size_basis": "model",
+  "observation_zh": "转动模型，比较红色内部和体表沿栉板闪过的彩光。",
+  "features": [
+    "身体半透明，中央有一团深红",
+    "体表有纵向的栉板列"
+  ],
+  "fun_facts": [
+    "深海中红光稀少，深红色的胃可以遮住刚吞下的发光猎物。",
+    "栉板上的纤毛能使照到身上的光呈彩虹色，这和自身发光不同。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.12,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/bloody-belly-comb-jelly/"
+}

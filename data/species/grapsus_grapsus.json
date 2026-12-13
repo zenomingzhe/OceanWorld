@@ -1,0 +1,76 @@
+{
+  "id": "grapsus_grapsus",
+  "name_zh": "红岩蟹",
+  "name_en": "Lightfoot crab",
+  "name_latin": "Grapsus grapsus",
+  "group": "crustacea",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Arthropoda",
+    "class": "Malacostraca",
+    "order": "Decapoda",
+    "family": "Grapsidae",
+    "genus": "Grapsus",
+    "species": "grapsus"
+  },
+  "base_mesh": "grapsus_grapsus",
+  "body_plan": "crab",
+  "atlas_profile": "crab",
+  "atlas_pattern": "h5",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#D84630",
+    "secondary": "#FF8726",
+    "accent": "#FBD43C"
+  },
+  "habitat": [
+    "intertidal"
+  ],
+  "depth_range_m": [
+    0,
+    5
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "omnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    11.4,
+    11.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察红岩蟹的甲壳宽，再对照体表的纵纹。",
+  "features": [
+    "甲壳宽，前端有双螯",
+    "模型配色为红色、橙色、黄色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "蟹的腹部折叠在头胸部下方，步足适合沿底质移动。",
+    "SeaLifeBase 收录的红岩蟹最大甲长为 7.7 厘米。这个长度只计算甲壳。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.09,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=27217&lang=English"
+}

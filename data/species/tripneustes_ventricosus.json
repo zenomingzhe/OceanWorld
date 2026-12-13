@@ -1,0 +1,76 @@
+{
+  "id": "tripneustes_ventricosus",
+  "name_zh": "西印度白海胆",
+  "name_en": "Sea egg",
+  "name_latin": "Tripneustes ventricosus",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Echinoidea",
+    "order": "Camarodonta",
+    "family": "Toxopneustidae",
+    "genus": "Tripneustes",
+    "species": "ventricosus"
+  },
+  "base_mesh": "tripneustes_ventricosus",
+  "body_plan": "sea_urchin",
+  "atlas_profile": "urchin",
+  "atlas_pattern": "grad",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#F6F4E4",
+    "secondary": "#192132",
+    "accent": "#916446"
+  },
+  "habitat": [
+    "seagrass_meadow"
+  ],
+  "depth_range_m": [
+    0,
+    55
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "herbivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    15.4,
+    15.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察西印度白海胆的圆拱的壳外长有许多棘，再对照体表的渐变。",
+  "features": [
+    "圆拱的壳外长有许多棘",
+    "模型配色为白色、黑色、棕色，留意渐变的分布"
+  ],
+  "fun_facts": [
+    "海胆能用口器刮取食物，管足从棘之间伸出。",
+    "西印度白海胆的学名是 Tripneustes ventricosus，属名是 Tripneustes，隶属 Toxopneustidae。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.01,
+    "alert_distance": 0,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=49992&lang=English"
+}

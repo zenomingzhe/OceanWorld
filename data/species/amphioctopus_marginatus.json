@@ -1,0 +1,76 @@
+{
+  "id": "amphioctopus_marginatus",
+  "name_zh": "椰子章鱼",
+  "name_en": "Veined octopus",
+  "name_latin": "Amphioctopus marginatus",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Octopoda",
+    "family": "Octopodidae",
+    "genus": "Amphioctopus",
+    "species": "marginatus"
+  },
+  "base_mesh": "amphioctopus_marginatus",
+  "body_plan": "octopus",
+  "atlas_profile": "octopus",
+  "atlas_pattern": "h2",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#916446",
+    "secondary": "#192132",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "sandy_flat"
+  ],
+  "depth_range_m": [
+    0,
+    190
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    22.2,
+    22.2
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察椰子章鱼的八条腕围绕口部展开，再对照体表的纵纹。",
+  "features": [
+    "八条腕围绕口部展开",
+    "模型配色为棕色、黑色、白色，留意纵纹的分布"
+  ],
+  "fun_facts": [
+    "章鱼的腕上有吸盘，能探查缝隙并抓取食物。",
+    "SeaLifeBase 收录的椰子章鱼最大全长为 30 厘米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 0.64,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=57999&lang=English"
+}

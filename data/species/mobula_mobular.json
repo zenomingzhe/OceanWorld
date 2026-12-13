@@ -1,0 +1,76 @@
+{
+  "id": "mobula_mobular",
+  "name_zh": "魔鬼蝠鲼",
+  "name_en": "Devil fish",
+  "name_latin": "Mobula mobular",
+  "group": "chondrichthyes",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Chordata",
+    "class": "Elasmobranchii",
+    "order": "Myliobatiformes",
+    "family": "Mobulidae",
+    "genus": "Mobula",
+    "species": "mobular"
+  },
+  "base_mesh": "mobula_mobular",
+  "body_plan": "manta_ray",
+  "atlas_profile": "manta",
+  "atlas_pattern": "plain",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#486887",
+    "secondary": "#B7C5CA",
+    "accent": "#F6F4E4"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    700
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "filter_feeder",
+  "social": "pair_or_small_group",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    384.8,
+    384.8
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察魔鬼蝠鲼的宽阔的胸鳍配一对头鳍，再对照身体两侧的颜色。",
+  "features": [
+    "宽阔的胸鳍配一对头鳍",
+    "模型以蓝灰色为主，可以比较背腹的明暗"
+  ],
+  "fun_facts": [
+    "蝠鲼用头鳍将含浮游生物的海水引向口部。",
+    "FishBase 收录的魔鬼蝠鲼最大体盘宽为 5.2 米。"
+  ],
+  "behavior": {
+    "school_radius": 1,
+    "max_speed": 3.4,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "FishBase 2024.07"
+  ],
+  "source_url": "https://www.fishbase.se/summary/7618"
+}

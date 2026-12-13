@@ -1,0 +1,75 @@
+{
+  "id": "vampire_squid",
+  "name_zh": "吸血乌贼",
+  "name_en": "Vampire squid",
+  "name_latin": "Vampyroteuthis infernalis",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Vampyromorpha",
+    "family": "Vampyroteuthidae",
+    "genus": "Vampyroteuthis",
+    "species": "infernalis"
+  },
+  "base_mesh": "vampire_squid",
+  "body_plan": "octopus",
+  "variant": {
+    "scale": [
+      0.78,
+      1
+    ],
+    "hue_shift": [
+      -0.026,
+      0.026
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#782344",
+    "secondary": "#461034",
+    "accent": "#8feaff"
+  },
+  "habitat": [
+    "deep_sea"
+  ],
+  "depth_range_m": [
+    600,
+    900
+  ],
+  "activity": "cathemeral",
+  "diet": "detritivore",
+  "social": "solitary",
+  "predators": [],
+  "prey": [
+    "海雪"
+  ],
+  "iucn": "NA",
+  "size_cm": [
+    30,
+    30
+  ],
+  "size_basis": "model",
+  "observation_zh": "转到腕的内侧，找出相邻两腕之间连接的膜。",
+  "features": [
+    "八腕之间连着斗篷状的膜",
+    "身体两侧有鳍，还能伸出细长的丝"
+  ],
+  "fun_facts": [
+    "它靠细丝收集下沉的有机碎屑，食物常被称为海雪。",
+    "它能在溶氧很低的水层生活，名字里的吸血容易让人误解。"
+  ],
+  "behavior": {
+    "school_radius": 2,
+    "max_speed": 0.24,
+    "alert_distance": 1.4,
+    "flee_speed_mult": 1.05
+  },
+  "sources": [
+    "MBARI"
+  ],
+  "source_url": "https://www.mbari.org/animal/vampire-squid/"
+}

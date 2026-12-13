@@ -1,0 +1,76 @@
+{
+  "id": "sepioteuthis_lessoniana",
+  "name_zh": "莱氏拟乌贼",
+  "name_en": "Bigfin reef squid",
+  "name_latin": "Sepioteuthis lessoniana",
+  "group": "cephalopoda",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Mollusca",
+    "class": "Cephalopoda",
+    "order": "Myopsida",
+    "family": "Loliginidae",
+    "genus": "Sepioteuthis",
+    "species": "lessoniana"
+  },
+  "base_mesh": "sepioteuthis_lessoniana",
+  "body_plan": "squid_cuttlefish",
+  "atlas_profile": "squid",
+  "atlas_pattern": "net",
+  "variant": {
+    "scale": [
+      0.92,
+      1.07
+    ],
+    "hue_shift": [
+      -0.012,
+      0.012
+    ],
+    "tail_type": "rounded",
+    "body_ratio": 1,
+    "fin_scale": 1
+  },
+  "colors": {
+    "primary": "#69776F",
+    "secondary": "#25CDB4",
+    "accent": "#2167C8"
+  },
+  "habitat": [
+    "open_ocean"
+  ],
+  "depth_range_m": [
+    0,
+    100
+  ],
+  "depth_estimate": false,
+  "activity": "cathemeral",
+  "diet": "carnivore",
+  "social": "school",
+  "predators": [],
+  "prey": [],
+  "iucn": "NA",
+  "size_cm": [
+    50.4,
+    50.4
+  ],
+  "size_basis": "model",
+  "observation_zh": "观察莱氏拟乌贼的外套膜细长，再对照体表的网纹。",
+  "features": [
+    "外套膜细长，末端有成对的鳍",
+    "模型配色为灰绿色、青绿色、蓝色，留意网纹的分布"
+  ],
+  "fun_facts": [
+    "鱿鱼有八条腕和两条捕食用的触腕。",
+    "SeaLifeBase 收录的莱氏拟乌贼最大外套膜长为 40.1 厘米。这个长度不含腕和触腕。"
+  ],
+  "behavior": {
+    "school_radius": 3,
+    "max_speed": 0.89,
+    "alert_distance": 3,
+    "flee_speed_mult": 1.14
+  },
+  "sources": [
+    "SeaLifeBase 2024.07"
+  ],
+  "source_url": "https://www.sealifebase.org/summary/SpeciesSummary.php?id=57302&lang=English"
+}

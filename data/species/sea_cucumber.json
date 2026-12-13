@@ -1,0 +1,57 @@
+{
+  "id": "sea_cucumber",
+  "name_zh": "玉足海参",
+  "name_en": "Black sea cucumber",
+  "name_latin": "Holothuria leucospilota",
+  "group": "echinodermata",
+  "taxonomy": {
+    "kingdom": "Animalia",
+    "phylum": "Echinodermata",
+    "class": "Holothuroidea",
+    "order": "Holothuriida",
+    "family": "Holothuriidae",
+    "genus": "Holothuria",
+    "species": "leucospilota"
+  },
+  "base_mesh": "sea_cucumber",
+  "variant": {
+    "scale": [1.1, 1.4],
+    "hue_shift": [-0.05, 0.05],
+    "tail_type": "pointed",
+    "body_ratio": 1.5,
+    "fin_scale": 1.0
+  },
+  "colors": {
+    "primary": "#2A2521",
+    "secondary": "#EFE8DA",
+    "accent": "#7D6A55"
+  },
+  "habitat": ["coral_reef", "seagrass_meadow", "sandy_flat"],
+  "depth_range_m": [0, 30],
+  "activity": "nocturnal",
+  "diet": "detritivore",
+  "social": "solitary",
+  "predators": ["海星", "蟹类"],
+  "prey": ["碎屑", "有机碎屑"],
+  "iucn": "LC",
+  "size_cm": [20, 40],
+  "observation_zh": "找到口部周围的触手，借旁边的沙纹观察缓慢位移。",
+  "features": [
+    "身体细长呈圆筒形，体表光滑有皮革质感",
+    "通体黑褐色，管足和腹面呈玉白色",
+    "口周有一圈 20 条黑色触手，展开时像一朵花",
+    "受惊时会从肛门喷出白色黏丝状的居维叶氏管"
+  ],
+  "fun_facts": [
+    "玉足海参受惊时会排出黏性很强的居维叶氏管缠住捕食者，之后还能重新长出。",
+    "它吞食泥沙中的有机碎屑，是海底的清道夫。",
+    "海参失去部分器官或身体后，能够再生出缺失的组织。"
+  ],
+  "behavior": {
+    "school_radius": 0.5,
+    "max_speed": 0.005,
+    "alert_distance": 0.4,
+    "flee_speed_mult": 1.2
+  },
+  "sources": ["WoRMS", "SeaLifeBase", "IUCN"]
+}
