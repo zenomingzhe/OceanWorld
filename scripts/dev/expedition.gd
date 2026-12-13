@@ -39,9 +39,16 @@ func _ready() -> void:
 	weather.auto_weather = false
 	for i in 6:
 		await RenderingServer.frame_post_draw
+	var completed := 0
 	for shot: Dictionary in plan:
+		completed += 1
 		await _shoot(shot)
-	print("EXPEDITION shots=",plan.size()," frames=",sequence," failures=",failures)
+		if failures > 0 and shot.has("known"):
+			# Later assertions rely on this observation being saved.
+			print("TRIP_STOP expected=",shot.known," actual=",LearningSystem.discovered.size())
+			get_viewport().get_texture().get_image().save_png(directory+"interrupted.png")
+			break
+	print("EXPEDITION shots=",completed," frames=",sequence," failures=",failures)
 	get_tree().quit(0 if failures == 0 else 1)
 
 
@@ -58,14 +65,21 @@ func _key(key: String, pressed: bool) -> void:
 
 
 func _click_at(location: Vector2) -> void:
+	# Move the virtual pointer with the scroll position, just as on a real click.
+	var motion := InputEventMouseMotion.new()
+	motion.position = location
+	motion.global_position = location
+	get_viewport().push_input(motion,true)
 	for down in [true,false]:
 		var click := InputEventMouseButton.new()
 		click.button_index = MOUSE_BUTTON_LEFT
 		click.position = location
 		click.global_position = location
 		click.pressed = down
+		# Keep both edges in the same event batch. A desktop mouse motion
+		# between them can cancel the button press in a windowed run.
 		get_viewport().push_input(click,true)
-		await get_tree().process_frame
+	await get_tree().process_frame
 
 
 func _press_button(label: String) -> void:
@@ -82,7 +96,20 @@ func _press_button(label: String) -> void:
 				ancestor.ensure_control_visible(button)
 			ancestor = ancestor.get_parent()
 		await get_tree().process_frame
-		await _click_at(button.get_global_rect().get_center())
+		# Wait for deferred container sorting before reading the new rect.
+		await get_tree().process_frame
+		var center := button.get_global_rect().get_center()
+		var caption := button.text
+		var activations: Array[bool] = []
+		if label.begins_with("Go_task_"):
+			button.pressed.connect(func() -> void: activations.append(true), CONNECT_ONE_SHOT)
+		await _click_at(center)
+		if label.begins_with("Go_task_") and codex.is_open():
+			var hovered := get_viewport().gui_get_hovered_control()
+			print("TRIP_MISS visit ",caption," at ",center," activated=",not activations.is_empty()," hovered=",hovered)
+			await RenderingServer.frame_post_draw
+			get_viewport().get_texture().get_image().save_png(directory+"visit-missed.png")
+			failures += 1
 		return
 	print("TRIP_MISS button ",label)
 	failures += 1

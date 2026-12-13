@@ -9,6 +9,7 @@ const float MESH_HALF = 0.5;
 uniform int motion_style = 0;
 
 global uniform float school_time;
+uniform bool fan_pectorals = false;
 uniform float swim_time = 0.0; // Independent clock for codex previews.
 uniform float body_length = 1.0;
 uniform float swim_amplitude : hint_range(0.0, 0.5) = 0.075;
@@ -83,6 +84,14 @@ void vertex() {
 	if (lod_motion < 0.001 || motion_style == 5) {
 		// Rest pose. Colony bases, shells and spines stay rooted.
 	} else if (motion_style == 0 || motion_style == 18) {
+		// Lionfish spread both pectoral fans. UV.y measures distance from
+		// the root on each ray, keeping the webbing and struts together.
+		if (fan_pectorals && (region == 3 || region == 4)) {
+			float reach = smoothstep(.78, .995, v_uv.y);
+			float stroke = sin(beat * .48 - reach * 1.4 + v_obj.y * 3.2) * lod_motion;
+			VERTEX.z += .034 * reach * stroke;
+			VERTEX.x -= .018 * reach * stroke * sign(v_obj.x);
+		}
 		// A travelling wave grows from a slight head movement to a full tail beat.
 		float wave_phase = t * TAU_F - v_along * 5.2;
 		float envelope = motion_style == 18 ? 0.82 * pow(v_along, 3.6) : 0.05 + 0.95 * pow(v_along, 1.9);

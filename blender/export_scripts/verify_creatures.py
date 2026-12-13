@@ -89,6 +89,7 @@ NAMES = sorted(CATALOGUE)
 # Tags above 11 encode distinct material features per species. Check both
 # omissions and unexpected tags so a missing glow or eye shield fails QA.
 DETAIL_TAGS = {
+    "hammerhead": {12},  # jaw arc and paired nostrils beneath the cephalofoil
     "hermit_crab": {12, 13},
     "starfish": {12, 13},
     "ochre_sea_star": {12, 13},

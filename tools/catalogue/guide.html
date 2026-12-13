@@ -46,6 +46,13 @@ select{min-width:150px}.plain:hover,.pinbar button:hover,select:hover{border-col
 .open strong,.open em{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .open strong{margin-top:12px;font-size:17px}.open em{font:italic 15px/1.5 Georgia,serif;color:var(--muted);margin-top:4px}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0}
+.journal{margin-top:15px;color:var(--muted);font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+.journal summary{cursor:pointer;color:var(--teal);width:fit-content}
+.journal .row{flex-wrap:wrap;gap:10px;margin-top:8px}
+.journal p{margin-top:6px}
+.journal code{background:#e5efea;padding:2px 5px}
+.badge{position:absolute;top:8px;left:8px;border-radius:4px;color:white;background:#105852ef;font-size:12px;padding:3px 7px;pointer-events:none}
+.badge.done{color:#3a370b;background:#ffedac}
 .foot{padding-top:38px;font-size:14px}
 footer{border-top:1px solid var(--rule);padding:30px 0 70px;font-size:13px;color:var(--muted);line-height:1.9}
 footer a,.info a{color:var(--teal);text-decoration:underline}
@@ -102,11 +109,21 @@ dialog.double{width:960px}dialog::backdrop{background:#031e29a8;backdrop-filter:
 <button class="plain" id="reset">重置</button>
 <div id="count" aria-live="polite"></div>
 </section>
+<details class="journal">
+<summary>我的观察进度<span id="totals"></span></summary>
+<p>选择游戏存档 <code>oceanworld_save.json</code>。在 Windows 文件选择框输入 <code>%APPDATA%\Godot\app_userdata</code>，再打开 OceanWorld 开头的文件夹。仅在本页读取，不上传、不改写，刷新即清除。</p>
+<div class="row">
+<button class="plain" id="load">选择存档</button><input type="file" accept=".json,application/json" id="save" hidden>
+<select hidden id="status" aria-label="我的观察进度"><option value="">全部进度</option><option value="new">未收录</option><option value="known">已收录</option><option value="pending">待复习</option><option value="reviewed">已复习</option></select>
+<button class="plain" id="forget" hidden>移除进度</button>
+<span id="message" role="status"></span>
+</div>
+</details>
 <div id="list"></div>
 <div class="foot"><span id="page"></span><div class="row"><button id="back" class="plain">← 上一页</button><button class="plain" id="next">下一页 →</button></div></div>
 </main>
 <footer><div class="wrap">OceanWorld 1.1　·　模型与场景均为游戏实景。点击缩略图打开记录，点击右上角的加号可对照两种生物。<br>
-生境与活动时间含游戏设计。地图深度压缩至约 70 米，资料中另列自然栖深。形态与尺寸有简化。<br>
+生境与活动时间含游戏设计。地图深度压缩至约 70 米。缺少自然栖深资料时标为「待核实」。形态与尺寸有简化。<br>
 资料整理自 FishBase（Froese 与 Pauly 主编）及 SeaLifeBase（Palomares 与 Pauly 主编）2024.07，制作中翻译中文名、换算尺寸并改写说明。保留 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a> 非商业使用条件。详情见<a href="https://github.com/zenomingzhe/OceanWorld/blob/main/docs/SOURCES.md" target="_blank" rel="noopener">来源和使用条件</a>。浏览本页无需联网，外部链接和下载需联网。</div></footer>
 <div class="pinbar" hidden><span id="selection"></span><button id="compare">对照观察</button><button id="clear">清空</button></div>
 <dialog aria-labelledby="title"><div class="row bar"><span id="title" class="label"></span><button aria-label="关闭" id="close">×</button></div><div id="details"></div></dialog>
@@ -119,6 +136,51 @@ const {cards, cols, rows} = data
 const stage = [...document.querySelectorAll('figure')], islands = ['日环礁','红树潮汐岛','玄岩火山岛','灯塔岛']
 let island=0, page=0, chosen=[], results=[]
 const perPage=30
+let journal=null
+function useJournal(entries) {
+    journal=entries
+    const reviewed=journal?[...journal.values()].filter(v=>v).length:0
+    $('#totals').textContent=journal?'　已收录 '+journal.size+' / '+cards.length+'　已复习 '+reviewed:''
+    $('#message').textContent=''
+    $('#status').value=''
+    $('#status').hidden=$('#forget').hidden=!journal
+    filter()
+}
+$('#load').onclick=()=>$('#save').click()
+$('#forget').onclick=()=>useJournal(null)
+$('#status').onchange=filter
+$('#save').onchange=async event=>{
+    const file=event.target.files[0]
+    if(!file)return
+    event.target.value=''
+    try {
+        if(file.size>8*1024*1024)throw Error()
+        const {discovered}=JSON.parse((await file.text()).replace(/^\uFEFF/,''))
+        if(!discovered||typeof discovered!=='object'||Array.isArray(discovered))throw Error()
+        const entries=new Map()
+        for(const {id} of cards){
+            const record=discovered[id]
+            if(!record||typeof record!=='object'||Array.isArray(record))continue
+            entries.set(id,record.reviewed===true)
+        }
+        if(!entries.size&&Object.keys(discovered).length)throw Error()
+        useJournal(entries)
+        $('#message').textContent='已读取存档，可按进度筛选。'
+    }catch{
+        $('#message').textContent='无法读取，请选择有效的 OceanWorld 存档。'
+    }
+}
+function matchesJournal(c) {
+    if(!journal)return true
+    const state=journal.get(c.id)
+    switch($('#status').value) {
+        case 'known':return state!==undefined
+        case 'new':return state===undefined
+        case 'pending':return state===false
+        case 'reviewed':return state===true
+        default:return true
+    }
+}
 function changeScene(delta) {
     stage[island].classList.remove('on')
     island=(island+delta+4)%4
@@ -175,6 +237,7 @@ function describe(items) {
         const details=[['类群',card.group],['科',card.family],['生境',card.places.join('、')],['自然栖深',card.depth],['游戏活动',card.activity],[card.scale,card.length]]
         for(const [k,v] of details) if(v)table.append(el('dt','',k),el('dd','',v))
         info.append(table,el('h3','','如何辨认'))
+        if(card.observation)info.append(el('p','',card.observation))
         for(const mark of card.features) info.append(el('p','',mark))
         if(card.facts.length) {
             info.append(el('h3','','观察笔记'))
@@ -215,6 +278,10 @@ function paint() {
         button.title='对照观察 · '+card.name
         button.setAttribute('aria-label',button.title)
         tile.append(open,button)
+        if(journal?.has(card.id)){
+            const reviewed=journal.get(card.id)
+            tile.append(el('span',reviewed?'badge done':'badge',reviewed?'已复习':'已收录'))
+        }
         list.append(tile)
     }
     controls()
@@ -222,7 +289,7 @@ function paint() {
 function filter(){
     const g=$('#group').value,h=$('#habitat').value,w=$('#when').value
     const words=$('#query').value.trim().toLowerCase().split(/\s+/)
-    results=cards.filter(c=>(!g||c.group===g)&&(!h||c.places.includes(h))&&(!w||c.activity===w)&&words.every(s=>c.text.includes(s)))
+    results=cards.filter(c=>matchesJournal(c)&&(!g||c.group===g)&&(!h||c.places.includes(h))&&(!w||c.activity===w)&&words.every(s=>c.text.includes(s)))
     page=0
     paint()
 }

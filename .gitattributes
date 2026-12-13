@@ -11,6 +11,8 @@
 *.cfg         text eol=lf
 *.py          text eol=lf
 *.import      text eol=lf
+# Godot emits an empty [params] section for compute shaders.
+*.glsl.import text eol=lf whitespace=-blank-at-eof
 *.uid         text eol=lf
 *.svg         text eol=lf
 *.ps1         text eol=lf

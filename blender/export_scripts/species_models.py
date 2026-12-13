@@ -246,25 +246,133 @@ def reef_shark(b, base):
 
 
 def whale_shark(b, _base):
-    def section(t):
-        r = (1-t**1.5)**1.25
-        return .014 + r*(.116+.021*sin(pi*t*2.6)), .023 + .111*r - .094*exp(-11*t)
-    b.loft([(.5-i/20, section(i/20)[0], section(i/20)[1], section(i/20)[1]*.85, 0)
-            for i in range(21)], exponent=2.6)
-    b.oval((0,.504,-.012), (.120,.016,.014), region=9, segs=18)
-    tail(b,-.5,.197,.239,.62,lower=.75)
-    for s, group in [(1,"fin_pectoral_l"),(-1,"fin_pectoral_r")]:
-        eye(b, (.131*s,.438,.011), .014, (.96*s,.25,0))
-        blade(b,group,(s*.10,.196,-.034),(s*.355,-.014,-.08),(.034*s,.082,0))
-        for angle in [.27,.64,.98]:
-            ridge = []
-            for j in range(10):
-                t = .34+.059*j
-                rx, rz = section(t)
-                ridge.append((s*rx*cos(angle)**.77,.5-t,rz*sin(angle)**.77))
-            b.tube(ridge,[.005]*10,region=11,segs=4)
-    blade(b,"fin_dorsal",(0,.039,.073),(0,-.061,.264),(0,.082,.014))
-    blade(b,"fin_dorsal",(0,-.294,.026),(0,-.358,.111),(0,.038,.002))
+    """Rhincodon typus. Longitudinal distances are fractions of total length from snout."""
+    # Closed lofts keep the fins independent of the trunk for the swim rig.
+    def shell(group, rings, region=None, loop=False, uvs=None):
+        n = len(rings[0])
+        verts = [p for ring in rings for p in ring]
+        faces = []
+        for j in range(len(rings) if loop else len(rings)-1):
+            a, c = j*n, (j+1)*n % len(verts)
+            for i in range(n):
+                k = (i+1) % n
+                faces.append((a+i, a+k, c+k, c+i))
+        if not loop:
+            faces.extend((tuple(reversed(range(n))), tuple(range(len(verts)-n, len(verts)))))
+        b.add(group, verts, faces, region=region, uvs=uvs)
+
+    # Distance, half beam, dorsal/ventral depths, centre height, section power,
+    # lateral keel and upper ridge relief. The two high ridges fade on the peduncle.
+    profile = [
+        (.003,.080,.013,.017,-.012,.77,0,0),
+        (.011,.089,.021,.025,-.011,.73,0,0),
+        (.033,.097,.030,.034,-.010,.72,0,0),
+        (.063,.101,.040,.042,-.008,.74,0,0),
+        (.107,.104,.052,.052,-.005,.79,0,0),
+        (.164,.102,.064,.062,-.002,.86,0,0),
+        (.280,.096,.082,.074, .001,.96,.001,.001),
+        (.346,.089,.087,.076, .003,1.0,.006,.005),
+        (.422,.078,.084,.071, .006,1.0,.006,.005),
+        (.502,.065,.073,.061, .007,1.0,.006,.005),
+        (.575,.051,.061,.046, .006,1.0,.006,.004),
+        (.645,.039,.046,.033, .004,1.0,.006,.003),
+        (.705,.028,.034,.024, .002,1.0,.007,.002),
+        (.771,.019,.023,.017, .001,1.0,.009,.001),
+        (.829,.016,.014,.014, .000,.94,.010,0),
+        (.861,.010,.018,.011, .003,.98,.003,0),
+        (.881,.005,.012,.006, .009,1.0,0,0)]
+    # Paired samples across each crest preserve relief under smooth shading.
+    quadrant = [0, 12, 16, 28, 38, 42, 54, 64, 68, 79, 90]
+    angles = quadrant + [180-a for a in reversed(quadrant[:-1])] + list(range(195,360,15))
+
+    def section(d, width, top, belly, z, power, keel, ridge):
+        ring = []
+        for angle in angles:
+            # Three crests per flank grow out of the skin, preserving its UV pattern.
+            k = min(angle, 180-angle)
+            a = pi*angle/180
+            lift = keel if k in (12, 16) else ridge if k in (38, 42, 64, 68) else 0
+            x = (width+lift)*copysign(abs(cos(a))**power, cos(a))
+            h = (top+lift if angle < 180 else belly)*copysign(abs(sin(a))**power, sin(a))
+            setback = max(0, 1-d/.060)*(.012*(x/width)**4 + .004*max(0, -sin(a)))
+            ring.append((x, .5-d-setback, z+h-.25*setback))
+        return ring
+
+    skin = [section(*row) for row in profile]
+    # Fold the nose inwards around the oral opening. A separate dark palate
+    # intersects the recessed walls, keeping UV2 region boundaries unambiguous.
+    throat = section(.040,.064,.010,.014,-.012,.80,0,0)
+    shell("body", [throat] + skin)
+    shell("body", [section(.010,.081,.015,.018,-.012,.77,0,0),
+                   section(.036,.070,.011,.015,-.012,.80,0,0)], region=9)
+    lip = []
+    for i, (x, y, z) in enumerate(skin[0]):
+        a = pi*angles[i]/180
+        nx, nz = .19*cos(a), sin(a)
+        scale = .0026/sqrt(nx*nx+nz*nz)
+        lip.append([(x+scale*nx*cos(v), y+.0028*sin(v), z+scale*nz*cos(v))
+                    for v in (tau*j/5 for j in range(5))])
+    shell("body", lip, region=11, loop=True)
+
+    # Independent leading and trailing edges, rounded nose and fine trailing edge.
+    # Paired fins use a lateral span and a height at each station.
+    def foil(group, stations, side=0):
+        chord = [(0,0),(.12,.78),(.36,1),(.72,.5),(1,0),(.72,-.5),(.36,-1),(.12,-.78)]
+        rings = []
+        for span, front, rear, thickness, *height in stations:
+            ring = []
+            for u, v in chord:
+                y = .5-mix(front, rear, u)
+                t = v*thickness
+                ring.append((side*span, y, height[0]+t) if side else (t, y, span))
+            rings.append(ring)
+        shell(group, rings)
+
+    for side, group in ((1,"fin_pectoral_l"),(-1,"fin_pectoral_r")):
+        eye(b, (side*.098,.442,-.004), .0055, (side*.97,.23,0))
+        b.oval((side*.084,.483,-.007), (.003,.003,.002), region=9, segs=6, rings=3)
+
+        # Five bowed branchial slits. Follow the actual shoulder facets so that
+        # the tapering ends sink gently into the skin, above the pectoral root.
+        for d in (.189,.207,.224,.241,.260):
+            rows, uvs = [], []
+            for k in range(-3, 4):
+                angle = angles[k] - (360 if k < 0 else 0)
+                f = sin(pi*(angle+45)/73)
+                t = (d+.006*f-.164)/(.280-.164)
+                x, y, z = [mix(a,c,t) for a,c in zip(skin[5][k], skin[6][k])]
+                w = .00045+.0020*f
+                rows.append([(side*(x+delta),y+v*w,z) for delta,v in
+                             [(-.002,0), (.0003+.0013*f,1), (.0002+.0004*f,-1)]])
+                # Explicit flank UVs keep the little slits out of the eye landmark search.
+                v = .70*(90-angle)/360
+                uvs.extend([((.5-p[1])/.881, v if side > 0 else .70-v) for p in rows[-1]])
+            shell("body", rows, region=9, uvs=uvs)
+
+        foil(group, [
+            (.064,.206,.307,.016,-.039), (.086,.219,.318,.014,-.043),
+            (.117,.241,.317,.011,-.047), (.155,.267,.328,.008,-.054),
+            (.194,.303,.350,.006,-.063), (.221,.340,.371,.004,-.067),
+            (.231,.369,.374,.001,-.067)], side)
+        foil("fin_pelvic", [
+            (.015,.516,.593,.010,-.041), (.036,.528,.599,.008,-.048),
+            (.056,.551,.598,.005,-.056), (.073,.587,.593,.001,-.062)], side)
+
+    foil("fin_dorsal", [
+        (.058,.402,.548,.016), (.073,.420,.567,.013), (.097,.448,.536,.011),
+        (.124,.474,.530,.008), (.156,.506,.537,.005), (.171,.531,.537,.001)])
+    foil("fin_dorsal", [
+        (.026,.642,.711,.008), (.039,.652,.724,.006),
+        (.061,.678,.709,.004), (.080,.706,.710,.001)])
+    foil("fin_anal", [
+        (-.015,.663,.739,.008), (-.029,.673,.737,.006),
+        (-.043,.687,.721,.004), (-.062,.712,.716,.001)])
+    # Adult semi-lunate caudal fin. The longer upper lobe has no terminal notch.
+    foil("fin_caudal", [
+        (-.133,.941,.946,.001), (-.120,.919,.945,.003), (-.084,.887,.930,.006),
+        (-.043,.862,.918,.009), (-.019,.841,.914,.011), (-.006,.811,.914,.014),
+        ( .013,.812,.920,.015), ( .033,.847,.930,.013), ( .070,.883,.950,.010),
+        ( .115,.922,.972,.007), ( .155,.961,.992,.004), ( .178,.995,1.0,.001)])
 
 
 def cetacean(b, _base):

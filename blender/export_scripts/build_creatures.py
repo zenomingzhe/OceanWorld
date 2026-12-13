@@ -748,6 +748,7 @@ def compute_uvs(verts, edges, islands, vert_group, body_frame, uv_override=None)
 class Builder(object):
     def __init__(self, name):
         self.name = name
+        self.mesh_name = name  # Atlas builders temporarily replace name with the shared body plan.
         self.parts = []          # list of (group, obj, part_id, uv_override)
         self.thicken_open_sheets = True
         self.final_groups = []
@@ -2007,7 +2008,7 @@ FUSIFORM_PROFILE = [
 
 def b_fish_fusiform(b):
     L = 1.0
-    prof, _st = fish_body(b, L, FUSIFORM_PROFILE, 16, 19 if b.name == 'lionfish' else 22)
+    prof, _st = fish_body(b, L, FUSIFORM_PROFILE, 16, 22)
     y_tail = -0.5 * L
     _rx, rzt, rzb, z0 = prof_at(prof, 0.97)
     # forked caudal (fast swimmer) -- keeps the fork notch because the outline is resampled
@@ -2048,20 +2049,6 @@ def b_fish_fusiform(b):
             height = 0.055 + 0.26 * math.sin(math.pi * u) ** 0.45 * (1.0 - 0.51 * u)
             return (0.0, 0.5 - t - v * 0.10, rz + z0 - 0.015 + height * v)
         b.add("fin_dorsal", *grid_surface(16, 3, sail))
-    if b.name == "lionfish":
-        for i in range(12):
-            t = i / 11
-            y = 0.34 - 0.60 * t
-            _, rz, _, z0 = prof_at(prof, 0.5 - y)
-            b.add("fin_dorsal", *sweep_path([(0, y, rz + z0 - 0.02), (0, y - 0.08, 0.35 - 0.14*t)],
-                                           [0.019, 0.002], segs=4))
-        for side in (-1, 1):
-            for i in range(8):
-                a = i * 0.24
-                tip = (side * (0.19 + 0.15 * math.sin(a)), 0.07 - 0.21 * math.sin(a),
-                       0.29 * math.cos(a + 0.7) - 0.055)
-                group = "fin_pectoral_l" if side < 0 else "fin_pectoral_r"
-                b.add(group, *sweep_path([(side * 0.072, 0.26, 0.0), tip], [0.024, 0.004], segs=4))
 
 
 add_spec("fish_fusiform", b_fish_fusiform, {"axis": "Y", "bones": 5})
@@ -2504,7 +2491,61 @@ def b_shark(b):
     L = .95
     hammer = b.name == "hammerhead"
     profile = [(t, x*.89, top*.81, bottom*.82, z) for t,x,top,bottom,z in SHARK_PROFILE]
-    prof, _st = fish_body(b, L, profile, 18, 22)
+    if b.mesh_name == "hammerhead":
+        # Adult S. mokarran. Carry the flattened head straight into the shoulder
+        # so the median notch, nasal scallops and tapered blades share one skin.
+        rings = []
+        span = (0, .105, .225, .35, .54, .76, .895, .974, 1)
+        setback = (.008, 0, 0, .001, .002, .007, .005, .009, .016)
+        # y, half-span, dorsal and ventral depth, blade thickness, nose relief
+        for y, width, top, bottom, blade, relief in [
+                (.4864,.137,.002,.002,.002,1), (.480,.146,.011,.009,.009,.95),
+                (.465,.149,.022,.017,.015,.66), (.439,.150,.035,.026,.017,.28),
+                (.410,.146,.046,.036,.012,0), (.395,.139,.051,.041,.007,0),
+                (.387,.123,.054,.043,.003,0), (.379,.082,.058,.047,.002,0)]:
+            ring = []
+            for k in range(32):
+                a = TAU*k/32
+                j = abs(8-k%16)
+                x = math.copysign(width*span[j], math.cos(a))
+                depth = top if k < 16 else bottom
+                root = max(0., 1-(x/.076)**2)**1.42
+                tip = math.sqrt(1-span[j]**8)
+                z = .004 + math.copysign((blade+(depth-blade)*root)*tip, math.sin(a))
+                ring.append((x, y-relief*setback[j], z))
+            rings.append(ring)
+        rings.append(ring_xz(0,.364,.064,.064,.052,.005,32))
+        rings.append(ring_xz(0,.338,.069,.073,.062,.008,32))
+        rings.append(ring_xz(0,.286,.081,.092,.078,.009,32))
+        for t, x, top, bottom, z in profile[4:]:
+            rings.append(ring_xz(0, (.5-t)*L, x*L, top*L, bottom*L, z*L, 32))
+        v, f = sweep_rings(rings, cap_start=False, pole_end=(0,-.506*L,0))
+        # Close the leading edge across its thickness, preserving the notches.
+        f.extend([(0,31,1), (15,17,16)])
+        f.extend((i,32-i,31-i,i+1) for i in range(1,15))
+        # Use section angles so the light belly extends onto the flat blades.
+        skin_length = .4864 + .506*L
+        uv = [((.4864-y)/skin_length, UV_BODY_V*((.25-k/32)%1))
+              for k, (x,y,z) in enumerate(v[:-1])]
+        b.add("body", v, f, uvs=uv+[(1., UV_BODY_V*.25)])
+
+        # Fit the jaw arc and short nostril slits to the underside of the head.
+        skin = BVHTree.FromPolygons(v, f)
+        def crease(points, radii):
+            path = [skin.ray_cast((x,y,-.15), (0,0,1))[0] for x,y in points]
+            verts, faces = sweep_path(path, radii, segs=5)
+            uv = [((.4864-y)/skin_length, .35-.69*x) for x,y,z in verts]
+            b.add("body", verts, faces, region=12, uvs=uv)
+
+        arc = [i/7 for i in range(-7,8)]
+        crease([(.043*s, .416-.046*s*s) for s in arc],
+               [.0009+.0023*(1-s*s) for s in arc])
+        for s in (-1,1):
+            crease([(s*.110,.468), (s*.119,.466), (s*.127,.463), (s*.132,.459)],
+                   [.0006,.002,.0024,.0006])
+        add_eyes(b, .146, .447, .004, .0078, segs=10, rings=5, tilt=-.16)
+    else:
+        prof, _st = fish_body(b, L, profile, 18, 22)
     # Tail keel continues into a long upper lobe. Preserve the subterminal notch.
     shark_foil(b, "fin_caudal", [
         (-.120,-.597,-.601,.001),(-.105,-.568,-.599,.004),
@@ -2513,6 +2554,50 @@ def b_shark(b):
         (.047,-.464,-.598,.013),(.103,-.534,-.643,.010),
         (.144,-.591,-.641,.007),(.152,-.603,-.669,.006),
         (.178,-.647,-.682,.004),(.200,-.685,-.689,.001)])
+    if b.mesh_name == "hammerhead":
+        # The tall first dorsal folds back over its free tip. A smaller sickle
+        # and a deeply incised anal fin oppose one another on the peduncle.
+        shark_foil(b, "fin_dorsal", [
+            (.087,.156,-.021,.020),(.109,.146,-.051,.018),
+            (.119,.136,-.028,.016),(.132,.123,.002,.015),
+            (.157,.105,.014,.013),(.194,.084,.013,.011),
+            (.232,.060,.003,.009),(.267,.032,-.015,.007),
+            (.295,-.001,-.035,.004),(.310,-.033,-.046,.002),
+            (.314,-.047,-.051,.001)])
+        shark_foil(b, "fin_dorsal", [
+            (.029,-.242,-.331,.010),(.040,-.251,-.348,.008),
+            (.050,-.265,-.313,.007),(.064,-.278,-.304,.006),
+            (.084,-.290,-.308,.005),(.104,-.306,-.318,.003),
+            (.116,-.322,-.325,.001)])
+        shark_foil(b, "fin_anal", [
+            (-.100,-.333,-.337,.001),(-.086,-.313,-.329,.003),
+            (-.065,-.292,-.318,.005),(-.049,-.281,-.318,.006),
+            (-.037,-.268,-.348,.007),(-.024,-.262,-.339,.008)])
+
+        # Cambered paired fins with concave trailing margins and swept tips.
+        for side, group in ((1,"fin_pectoral_l"), (-1,"fin_pectoral_r")):
+            for part, sections in [
+                (group, [
+                    (.065,.221,.081,-.028,.017),(.087,.215,.063,-.036,.015),
+                    (.108,.194,.078,-.044,.012),(.132,.169,.078,-.052,.010),
+                    (.163,.132,.065,-.063,.008),(.194,.091,.041,-.073,.006),
+                    (.219,.047,.016,-.080,.004),(.235,.008,-.003,-.083,.002),
+                    (.239,-.010,-.013,-.083,.0007)]),
+                ("fin_pelvic", [
+                    (.022,-.098,-.189,-.047,.010),(.036,-.112,-.202,-.059,.008),
+                    (.048,-.133,-.178,-.068,.007),(.062,-.154,-.177,-.077,.005),
+                    (.076,-.178,-.193,-.086,.003),(.086,-.207,-.210,-.092,.001)])]:
+                rings = []
+                for x, front, rear, z, thickness in sections:
+                    ring = []
+                    for k in range(8):
+                        a = TAU*k/8
+                        chord = .5+.5*math.cos(a)
+                        h = thickness*math.sin(a)*(.73+.46*chord+.3*math.sin(a))
+                        ring.append((side*x, lerp(rear,front,chord), z+h))
+                    rings.append(ring)
+                b.add(part, *sweep_rings(rings))
+        return
     factor = 1.0 if hammer else .68
     shark_foil(b, "fin_dorsal", [
         (.082,.165,-.039,.021),(.110,.151,-.048,.019),
@@ -3710,8 +3795,9 @@ def register_catalogue():
     from cephalopod_portraits import SPECIALIZE as cephalopods
     from shore_crabs import SPECIALIZE as crabs
     from sea_star_portraits import SPECIALIZE as sea_stars
+    from lionfish_portrait import SPECIALIZE as lionfish
     builders = {**SPECIALIZE, **deep_models, **reef_and_trench,
-                **medusae, **seahorses, **cephalopods, **crabs, **sea_stars}
+                **medusae, **seahorses, **cephalopods, **crabs, **sea_stars, **lionfish}
     folder = os.path.join(ROOT, "data", "species")
     plans = {spec["name"]: spec for spec in SPECS}
     by_mesh = {}

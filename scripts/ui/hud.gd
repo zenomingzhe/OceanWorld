@@ -483,9 +483,13 @@ func _update_world_info() -> void:
 	var key := InputBindings.key_label("toggle_flashlight")
 	var status := (SettingsManager.tr2("[%s] 头灯已开", "[%s] Light on") if lit
 		else SettingsManager.tr2("[%s] 头灯已关", "[%s] Light off")) % key
+	var low_light := underwater and (depth >= 35.0 or WeatherTimeSystem.current_is_night)
+	if low_light and not lit:
+		status = SettingsManager.tr2("[%s] 打开头灯", "[%s] Turn light on") % key
 	if _lamp_label.text != status:
 		_lamp_label.text = status
-		_lamp_label.add_theme_color_override("font_color", UITheme.AMBER if lit else UITheme.dim_text_color())
+		_lamp_label.add_theme_color_override("font_color", UITheme.AMBER if lit else (
+			UITheme.accent_color() if low_light else UITheme.dim_text_color()))
 
 
 var _weather_ref: Node = null

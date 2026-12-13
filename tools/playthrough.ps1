@@ -42,7 +42,8 @@ try {
     $output | Set-Content -LiteralPath $log -Encoding utf8
 } catch {
     $_.Exception.Message | Set-Content -LiteralPath $log -Encoding utf8
-    throw "Game failed. Inspect $log and $save."
+    $reason = Select-String -LiteralPath $log -Pattern 'TRIP_MISS|TRIP_STOP|ERROR:' | Select-Object -First 2 -ExpandProperty Line
+    throw "Game failed. $reason Inspect $log and $save."
 }
 $state = Get-Content -Raw -LiteralPath $save -Encoding utf8 | ConvertFrom-Json
 $found = @($state.discovered.PSObject.Properties)

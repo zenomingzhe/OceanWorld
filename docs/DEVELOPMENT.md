@@ -104,6 +104,9 @@ $plan = @'
 '@
 $plan | Set-Content -Encoding utf8 exports/dive.json
 pwsh -NoProfile -File tools/expedition.ps1 -Plan exports/dive.json -Resolution 1920x1080
+# 回放试玩报告里的 41 步路线
+Copy-Item tools/plans/field_trip.json exports/field_trip.json
+pwsh -NoProfile -File tools/expedition.ps1 -Plan exports/field_trip.json -Resolution 1600x900
 ```
 
 每一步先执行输入，等 `settle` 帧后再取景。默认固定步长为 30 帧每秒。`tap` 为点按，`press` 在本步内持续按下，`button` 匹配可见按钮，`search` 修改图鉴搜索框。`expect` 校验准星物种 ID，`known` 校验发现总数。`species` 与 `site` 分别走游戏中的物种和潜点导览，`point` 从 0 开始。测量实时帧率请使用 `tools/benchmark.ps1`，序列帧录制会额外占用时间。
@@ -119,7 +122,7 @@ pwsh -NoProfile -File tools/playthrough.ps1 -Executable '路径/OceanWorld.exe'
 
 这项测试使用正常的图形窗口。脚本创建独立存档并反复打开任务页，点击「完整海洋图鉴」的前往按钮，按 E 后等待游戏中的扫描时间走完。每一步都核对累计收录数量，每 50 次截屏。最后从磁盘读取每种生物的扫描次数和已完成的任务数。游戏按 30 Hz 的固定步长推进，实际运行时间随机器变化。请留出窗口运行，手动输入可能影响结果。
 
-计划、存档、日志和截图放在脚本输出的 `exports/qa/playthrough-*` 目录中。它们与个人存档互相独立。快速验证仍可使用 `tools/selfcheck.ps1 -Tests completion`。
+计划、存档、日志和截图放在脚本输出的 `exports/qa/playthrough-*` 目录中。它们与个人存档互相独立。若累计收录不符，脚本会在第一个出错的步骤停止。查看 `play.log` 的 `TRIP_STOP` 和 `journey/interrupted.png`，任务按钮未能前往时另保存 `journey/visit-missed.png`。快速验证仍可使用 `tools/selfcheck.ps1 -Tests completion`。
 
 ## 美术与独立版
 
@@ -146,6 +149,10 @@ ffprobe -v error -show_entries stream=codec_name,width,height,duration,nb_frames
 ```
 
 镜头清单驱动 22 次游戏操作，按 30 Hz 录制 1,980 帧。动作的等待时间不计入成片。改变片长时需同步调整字幕及配乐中的时间点。声音来自游戏四条配乐分轨和 11 段合成声音。脚本使用 48 kHz 立体声混音和响度归一化，单独运行 `py -3.12 tools/trailer/edit.py --mix-only` 可试听 `exports/qa/trailer-audio/mix.wav`。
+
+## 离线图鉴的浏览器检查
+
+生成 HTML 后，在安装了 Python Playwright 和 Chrome 的环境执行 `py -3.12 tools/catalogue/test_guide.py --channel chrome`。也可使用 Playwright 自带的 Chromium 并省略 `--channel chrome`。检查在断网的 1440×970 与 390×844 窗口运行，覆盖未核实栖深、搜索、跨页对照、筛选、模拟存档、坏文件和刷新清除。脚本不读取玩家存档。
 
 ## 模块分工
 

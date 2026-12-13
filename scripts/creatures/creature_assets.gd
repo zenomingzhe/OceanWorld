@@ -304,7 +304,10 @@ static func make_material(entry: Dictionary, mesh_info: Dictionary, motion_style
 		material.set_shader_parameter("dense_bell", id in ["big_red_jelly", "phantom_jelly", "bloodybelly"])
 	else:
 		# The specialist GLBs already have the final body proportions and fin profiles.
-		var variant: Dictionary = {} if entry.has("body_plan") else entry.get("variant", {})
+		var modeled := entry.has("body_plan") or id in ["hammerhead_shark", "lionfish"]
+		var variant: Dictionary = {} if modeled else entry.get("variant", {})
+		material.set_shader_parameter("fan_pectorals", id == "lionfish")
+		material.set_shader_parameter("modeled_mouth", id == "hammerhead_shark")
 		var fish: bool = base_mesh.begins_with("fish_") or entry.get("group") in ["osteichthyes", "chondrichthyes"]
 		var swimmer: bool = fish or base_mesh in ["whale", "orca", "dolphin", "pinniped", "sea_snake"]
 		material.set_shader_parameter("swimmer", swimmer)

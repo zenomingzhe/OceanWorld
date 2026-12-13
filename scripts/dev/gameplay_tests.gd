@@ -1067,6 +1067,13 @@ func _selftest_ui() -> void:
 			flashlight_on = flashlight_on and player.flashlight.is_visible_in_tree() == enabled \
 				and hud._lamp_label.text.contains(OS.get_keycode_string(key)) \
 				and hud._lamp_label.text.contains(state)
+	# The low-light shortcut follows rebinding and leaves the lamp under player control.
+	var previous_time := weather.time_of_day
+	weather.set_time_of_day(0.0)
+	hud._update_world_info()
+	flashlight_on = flashlight_on and not player.flashlight.visible \
+		and hud._lamp_label.text.contains("[F] 打开头灯")
+	weather.set_time_of_day(previous_time)
 	InputBindings.reset_to_defaults()
 
 	# Accessibility restyle rebuilds the HUD in place; no orphan roots may pile up

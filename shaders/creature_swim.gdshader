@@ -7,6 +7,7 @@ uniform float body_ratio = 1.0;
 uniform float fin_scale = 1.0;
 uniform bool rounded_tail = false;
 uniform bool swimmer = false;
+uniform bool modeled_mouth = false;
 uniform bool light_tip = false;
 uniform int gill_count = 0;
 uniform int pattern = 0;
@@ -170,13 +171,22 @@ vec3 pigmentation(vec3 col, float u, float h, bool fin) {
 		float mottling = 0.5 + 0.5*sin(1.3*q.x + 1.7*sin(1.82*q.y));
 		col = mix(col, accent_color, (0.08 + 0.75*spot(q, 0.17 + 0.11*mottling))*smoothstep(-.91,.05,h));
 		col = mix(col, secondary_color, 0.17 * spot(q*1.6, 0.12));
-	} else if (pattern == 7 || pattern == 8) {
-		vec2 coords = pattern == 7 ? flank * vec2(25.0, 4.8) : p.xz * 12.0;
-		if (pattern == 7 && !fin) {
-			col = mix(col, secondary_color, 0.21 * (1.0 - smoothstep(0.0,0.075, abs(fract(u*14.0)-0.5))));
-		}
-		float dots = spot(coords + 0.09 * sin(coords.yx * 3.0), pattern == 7 ? 0.145 : 0.21);
-		col = mix(col, pattern == 7 ? secondary_color : accent_color, dots * smoothstep(-0.5, 0.1, h));
+	} else if (pattern == 7) {
+		// Wrap the spot rows over the back rather than flattening the dots
+		// against the dorsal seam. Fins use their own physical dimensions.
+		float arc = min(v_uv.y, .70 - v_uv.y);
+		vec2 q = vec2(u, arc * .88);
+		if (fin) { q = vec2(p.z, p.y + .92 * abs(p.x)); }
+		q += .003 * sin(q.yx * 72. + q * 29.) + .002 * sin(q * 143.);
+		vec2 lattice = q * vec2(13., 10.);
+		vec2 lines = abs(fract(lattice + .5) - .5);
+		float bars = 1. - smoothstep(.008,.061,min(lines.x,lines.y * 1.7));
+		float light = fin ? .74 : smoothstep(-.53,-.03,h);
+		float spots = spot(q * 27., .16 + .038*sin(q.x * 110. + q.y * 204.));
+		col = mix(col, secondary_color, light * max(spots, bars * (fin ? .0 : .28)));
+	} else if (pattern == 8) {
+		vec2 q = p.xz * 12.;
+		col = mix(col, accent_color, spot(q + .09*sin(q.yx*3.),.21)*smoothstep(-.5,.1,h));
 	} else if (pattern == 9) {
 		float eye_patch = length((flank - vec2(0.205, 0.37)) * vec2(12.0, 4.6));
 		float white = max(1.0 - smoothstep(0.85, 1.0, eye_patch), 1.0 - smoothstep(-0.55, -0.45, h));
@@ -378,10 +388,17 @@ vec3 pigmentation(vec3 col, float u, float h, bool fin) {
 		col = mix(base_color,accent_color,.17+.14*sin(38.0*p.z+1.9*sin(p.x*46.0)));
 		if (region == 7) { col = mix(col,secondary_color,.39+.32*sin(162.0*radius)); }
 	} else if (pattern == 44) {
-		float stripe = cos(63.0*t+8.4*p.y + .6*sin(56.0*p.y));
-		col = mix(base_color, secondary_color, smoothstep(.04,.32,stripe));
-		col = mix(col, accent_color, .58*smoothstep(.8,1.0,cos(30.0*t+6.0*p.y)));
-		if (fin) { col = mix(col,accent_color,.86*spot(p.zy*26.0,.18)); }
+		// Broad bands alternate with narrow dark bars. The soft dorsal,
+		// anal and caudal membranes carry separate rows of small spots.
+		float lane = 53.*t + 10.*p.y + .54*sin(45.*p.y + 5.*t) + .45*sin(17.*t);
+		if (region == 3 || region == 4) { lane += abs(p.x)*23.; }
+		float stripe = cos(lane);
+		col = mix(base_color, secondary_color, smoothstep(.02,.26,stripe));
+		col = mix(col, accent_color, .86*smoothstep(.78,.97,stripe));
+		if (region == 1 || region == 6 || (region == 2 && u > .58)) {
+			float dots = spot(p.zy*37. + .15*sin(p.yz * 56.), .153);
+			col = mix(mix(secondary_color,base_color,.30),accent_color,dots);
+		}
 	} else if (pattern == 47) {
 		col = mix(base_color, secondary_color, .51*(1.0-smoothstep(-.88,-.16,h)));
 		col = mix(col, accent_color,.62*spot(flank*vec2(19,6),.29));
@@ -464,12 +481,14 @@ void fragment() {
 		float fade = near * (1.0 - smoothstep(.8,3.2,fwidth(ray)));
 		color *= 1.0 - fade * (.1-.1*cos(ray));
 		color = mix(color, secondary_color, .1*fade*pow(abs(sin(.51*ray)),7.0));
-	} else if (region == 0 && gill_count > 0 && pattern != 49) {
+	} else if (region == 0 && gill_count > 0 && pattern != 49 && pattern != 7) {
 		float x = u + 0.036 * h * h - 0.26;
 		float gap = abs(x - clamp(round(x * 52.0), 0.0, float(gill_count - 1)) / 52.0);
 		color *= 1.0 - (1.0 - smoothstep(0.002, 0.008, gap)) * (1.0 - smoothstep(0.18, 0.54, abs(h))) * 0.43;
-		float lip = abs(h + 0.18 + u * 1.7);
-		color *= 1.0 - (1.0 - smoothstep(0.02, 0.09, lip)) * (1.0 - smoothstep(0.048, 0.10, u)) * 0.82;
+		if (!modeled_mouth) {
+			float lip = abs(h + 0.18 + u * 1.7);
+			color *= 1.0 - (1.0 - smoothstep(0.02, 0.09, lip)) * (1.0 - smoothstep(0.048, 0.10, u)) * 0.82;
+		}
 	}
 	if (region == 11 && swimmer && pattern != 11 && pattern != 20 && pattern != 60) { color = mix(base_color, secondary_color, 0.68); }
 	if (region == 11 && (pattern == 10 || pattern == 35)) {
@@ -537,7 +556,7 @@ void fragment() {
 			color *= 1. - .12*spec*mask;
 			color += vec3(.047,.064,.071)*sheen*smoothstep(.08,.87,edge);
 			color *= 1. - .115*(1.-smoothstep(.005,.029,abs(h-.12+.049*sin(6.*u))))*mask;
-		} else if (gill_count==5 && region==0) {
+		} else if (gill_count==5 && region==0 && pattern != 7) {
 			// Align the lateral head blades with the upper body even across UV seams.
 			float foil = smoothstep(.075,.119,abs(v_obj.x)) * (1.-smoothstep(-.30,-.19,v_obj.z));
 			color = mix(color,base_color,foil*.81);

@@ -12,7 +12,7 @@
 | ---: | ---: | ---: | ---: |
 | [1,000 种](docs/SPECIES_MANIFEST.md) | 12 种 | 12 处 | 18 项 |
 
-若只想认识物种，下载 [OceanWorld-Guide.html](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Guide.html)，用浏览器打开即可离线检索全部 1,012 张观察卡。点击卡片上的加号，可并排比较任意两种生物。
+若只想认识物种，下载 [OceanWorld-Guide.html](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Guide.html)，用浏览器打开即可离线检索全部 1,012 张观察卡。点击卡片上的加号，可并排比较任意两种生物。展开「我的观察进度」，选择本机的 `oceanworld_save.json`，还可以筛出未收录或待复习的记录。存档只在当前页面读取，刷新后清除。
 
 ## 第一次下潜
 

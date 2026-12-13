@@ -45,7 +45,15 @@ def field_card(item, atlas):
         a, b = item["size_cm"]
         size = f"{b:g} cm" if "size_basis" in item or a == b else f"{a:g}–{b:g} cm"
         levels = item.get("depth_range_m")
-        if levels and any(levels):
+        # Match CreatureDatabase.depth_label. Simulated placement bounds are
+        # not published natural depths.
+        if item["id"] in ("hermit_crab", "coconut_crab"):
+            depth = "成体陆栖，幼体在海中"
+        elif item["id"] == "mudskipper":
+            depth = "潮间带"
+        elif item.get("depth_estimate"):
+            depth = "待核实"
+        elif levels and any(levels):
             depth = "–".join(f"{d:g}" for d in levels) + " m"
     return dict(id=item["id"], name=item["name_zh"], en=item["name_en"], latin=item["name_latin"],
                 group=GROUPS[item["group"]], places=[PLACES[v] for v in item["habitat"]],
