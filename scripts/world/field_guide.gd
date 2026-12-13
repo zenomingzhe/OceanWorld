@@ -104,6 +104,17 @@ func cancel() -> void:
 	_focus = {}
 
 
+## Reuse a reachable, unobstructed observation point. Leave the subject
+## within the player's field of view but away from the centre and unlock aim.
+func release_for_search(player: PlayerController) -> void:
+	cancel()
+	player.observing = false
+	player.observation_fov = 24.0
+	var shift := minf(24., player.base_fov * .32)
+	var pitch := rad_to_deg(player.head.rotation.x)
+	player.set_look(pitch * .74, rad_to_deg(player.rotation.y) + shift)
+
+
 ## Rank nearby undiscovered subjects by live three-dimensional distance.
 ## Keep a diver in the water and a walker on the island whenever possible.
 func visit_nearby(player: PlayerController, life: MarineLifeManager,
@@ -333,7 +344,7 @@ func track(player: PlayerController, life: MarineLifeManager) -> void:
 	if player.observing:
 		# Keep the physical scale and stand-off distance, use a macro lens for small species.
 		var upright := float(_focus.get("height",0.)) > float(_focus.length)*.83
-		var extent := .72 if upright else .56
+		var extent := .91 if upright else .73
 		var angular_size := 2.0 * atan(extent * float(_focus.length) / maxf(.3, offset.length()))
 		player.observation_fov = clampf(rad_to_deg(angular_size), 1.6, 61. if upright else 24.)
 	var direction := offset.normalized()

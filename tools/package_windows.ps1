@@ -28,8 +28,13 @@ foreach ($notice in @('LICENSE.txt', 'COPYRIGHT.txt')) {
 }
 Copy-Item -LiteralPath (Join-Path $root 'CREDITS.md') -Destination $stage
 Copy-Item -LiteralPath (Join-Path $root 'docs/QUICKSTART.txt') -Destination $stage
+Copy-Item -LiteralPath (Join-Path $root 'README.md') -Destination $stage
+$flora = New-Item -ItemType Directory -Path (Join-Path $stage 'data')
+Copy-Item -LiteralPath (Join-Path $root 'data/flora.json') -Destination $flora.FullName
 $notes = New-Item -ItemType Directory -Path (Join-Path $stage 'docs')
-foreach ($file in @('SOURCES.md','SPECIES_MANIFEST.md','DEEP_SEA.md','OUTER_REEFS.md')) {
+Copy-Item -LiteralPath (Join-Path $root 'docs/media') -Destination $notes.FullName -Recurse
+foreach ($file in @('SOURCES.md','SPECIES_MANIFEST.md','DEEP_SEA.md','OUTER_REEFS.md','DATA_AUDIT.md',
+                    'ECOLOGY.md','ASSET_CONTRACT.md','PROJECT.md','PLAYTEST.md','DEVELOPMENT.md','QUICKSTART.txt')) {
     Copy-Item -LiteralPath (Join-Path $root "docs/$file") -Destination $notes.FullName
 }
 $zip = Join-Path $export 'OceanWorld-Windows-x64.zip'

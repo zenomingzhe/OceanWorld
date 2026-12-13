@@ -516,25 +516,25 @@
     "name": "crab",
     "species_id": "coconut_crab",
     "body_plan": "crab",
-    "tris": 1736,
-    "verts": 910,
+    "tris": 2988,
+    "verts": 1608,
     "rig": false,
     "anim": null,
     "file": "assets/creatures/crab.glb",
-    "bytes": 54208,
+    "bytes": 90680,
     "uv": true,
     "uv_eye": [
-      0.3496,
-      0.5783
+      0.0216,
+      0.11
     ],
     "uv_eye_mirror": [
-      0.3496,
-      0.1217
+      0.0216,
+      0.59
     ],
     "size_m": [
-      1,
-      0.9121,
-      0.3881
+      1.0,
+      0.9197,
+      0.3667
     ]
   },
   {
@@ -566,19 +566,19 @@
     "name": "starfish",
     "species_id": "crown_of_thorns",
     "body_plan": "starfish",
-    "tris": 2624,
-    "verts": 1470,
+    "tris": 2998,
+    "verts": 2351,
     "rig": false,
     "anim": null,
     "file": "assets/creatures/starfish.glb",
-    "bytes": 82392,
+    "bytes": 128592,
     "uv": true,
     "uv_eye": null,
     "uv_eye_mirror": null,
     "size_m": [
-      1,
-      0.9748,
-      0.2115
+      1.0,
+      0.9459,
+      0.2069
     ]
   },
   {
@@ -887,25 +887,25 @@
     "name": "hermit_crab",
     "species_id": "hermit_crab",
     "body_plan": "hermit_crab",
-    "tris": 2360,
-    "verts": 1222,
+    "tris": 2972,
+    "verts": 1562,
     "rig": false,
     "anim": null,
     "file": "assets/creatures/hermit_crab.glb",
-    "bytes": 71708,
+    "bytes": 91480,
     "uv": true,
     "uv_eye": [
-      0.3496,
-      0.5783
+      0.5715,
+      0.66
     ],
     "uv_eye_mirror": [
-      0.3496,
-      0.1217
+      0.5715,
+      0.04
     ],
     "size_m": [
-      1,
-      0.9877,
-      0.6113
+      1.0,
+      0.9426,
+      0.5951
     ]
   },
   {
@@ -17425,19 +17425,19 @@
     "name": "ochre_sea_star",
     "species_id": "ochre_sea_star",
     "body_plan": "starfish",
-    "tris": 2038,
-    "verts": 1101,
+    "tris": 2998,
+    "verts": 2253,
     "rig": false,
     "anim": null,
     "file": "assets/creatures/ochre_sea_star.glb",
-    "bytes": 63052,
+    "bytes": 124036,
     "uv": true,
     "uv_eye": null,
     "uv_eye_mirror": null,
     "size_m": [
-      0.9885,
-      1,
-      0.1879
+      1.0,
+      0.9114,
+      0.1877
     ]
   },
   {
@@ -19273,18 +19273,18 @@
     "name": "pom_anemone",
     "species_id": "pom_anemone",
     "body_plan": "sea_anemone",
-    "tris": 2904,
-    "verts": 1586,
+    "tris": 2988,
+    "verts": 1678,
     "rig": false,
     "anim": null,
     "file": "assets/creatures/pom_anemone.glb",
-    "bytes": 89796,
+    "bytes": 94528,
     "uv": true,
     "uv_eye": null,
     "uv_eye_mirror": null,
     "size_m": [
       0.9482,
-      1,
+      1.0,
       0.8081
     ]
   },

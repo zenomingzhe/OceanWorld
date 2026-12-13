@@ -89,6 +89,9 @@ NAMES = sorted(CATALOGUE)
 # Tags above 11 encode distinct material features per species. Check both
 # omissions and unexpected tags so a missing glow or eye shield fails QA.
 DETAIL_TAGS = {
+    "hermit_crab": {12, 13},
+    "starfish": {12, 13},
+    "ochre_sea_star": {12, 13},
     # Specialised slugs and sea hares carry a dedicated pigment on their appendages.
     **{key: {12} for key, (_, plan) in CATALOGUE.items() if plan == "sea_slug" and key != "sea_slug"},
     "melanocetus_johnsonii": {13, 14},

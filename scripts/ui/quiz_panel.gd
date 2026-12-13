@@ -125,6 +125,12 @@ func _start_quiz() -> void:
 	_show_question()
 
 
+func _refresh_score() -> void:
+	_progress.text = SettingsManager.tr2(
+		"第 %d / %d 题 · 已答对 %d", "Question %d / %d · %d correct") \
+		% [_index + 1, _questions.size(), _correct]
+
+
 func _show_question() -> void:
 	_inspect.visible = false
 	_answered = false
@@ -134,9 +140,7 @@ func _show_question() -> void:
 		_show_results()
 		return
 	var question: Dictionary = _questions[_index]
-	_progress.text = SettingsManager.tr2(
-		"第 %d / %d 题 · 已答对 %d", "Question %d / %d · %d correct") \
-		% [_index + 1, _questions.size(), _correct]
+	_refresh_score()
 	_question_label.text = String(question.get("question", ""))
 	var answers: Array = question.get("answers", [])
 	for i in range(_answer_buttons.size()):
@@ -161,6 +165,7 @@ func _answer(index: int) -> void:
 	var is_correct := index == correct_index
 	if is_correct:
 		_correct += 1
+	_refresh_score()
 	LearningSystem.submit_quiz_answer(is_correct)
 	if AudioManager != null:
 		AudioManager.play_ui("quiz_correct" if is_correct else "quiz_wrong")

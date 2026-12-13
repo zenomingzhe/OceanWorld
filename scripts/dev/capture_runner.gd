@@ -94,6 +94,31 @@ func _ready() -> void:
 
 
 ## Rolling FPS benchmark: `OW_BENCHMARK=<seconds>`.
+# Render travel, not just an idle camera. Every cut and the first frame of
+# each weather transition count towards the result.
+const ROUTE := [
+	["reef", Vector3(-7,-8,4), Vector3(7,-10,3), "clear", -11.0],
+	["shore", Vector3(477,1.5,-464), Vector3(487,2.1,-493), "breeze", 5.0],
+	["squall", Vector3(487,2.1,-493), Vector3(473,2.2,-475), "storm", 5.0],
+	["mist", Vector3(473,2.2,-475), Vector3(461,2.5,-496), "fog", 8.0],
+	["mangroves", Vector3(717,2.3,99), Vector3(713,2,88), "clear", -1.0],
+	["atoll", Vector3(460,34,657), Vector3(474,31,645), "clear", -23.0],
+]
+
+
+func _travel(progress: float, previous_leg: int) -> int:
+	var step := progress * ROUTE.size()
+	var leg := mini(floori(step), ROUTE.size() - 1)
+	var t := step - leg
+	var shot: Array = ROUTE[leg]
+	if leg != previous_leg:
+		weather.set_weather(shot[3], false, 5.)
+	var origin: Vector3 = shot[1]
+	player.global_position = origin.lerp(shot[2], t)
+	player.set_look(shot[4], 17. * sin(PI * t))
+	return leg
+
+
 func _run_benchmark(seconds: float) -> void:
 	# VSync would pin every measurement to the display rate.
 	DisplayServer.window_set_vsync_mode(DisplayServer.VSYNC_DISABLED)
@@ -102,6 +127,16 @@ func _run_benchmark(seconds: float) -> void:
 		get_window().borderless = true
 		get_window().size = Vector2i(int(resolution[0]),int(resolution[1]))
 	Engine.max_fps = 0
+	var travelling := OS.get_environment("OW_ROUTE") == "1"
+	var leg := -1
+	var leg_times: Array[PackedFloat32Array] = []
+	if travelling:
+		player.frozen = true
+		weather.auto_weather = false
+		weather.set_weather("clear", true)
+		weather.set_time_of_day(.45)
+		for _stage in ROUTE:
+			leg_times.append(PackedFloat32Array())
 	var frames := 0
 	var elapsed := 0.0
 	var frame_times := PackedFloat32Array()
@@ -114,15 +149,42 @@ func _run_benchmark(seconds: float) -> void:
 	var start := Time.get_ticks_usec()
 	var previous := start
 	while elapsed < seconds:
+		if travelling:
+			leg = _travel(elapsed / seconds, leg)
 		await get_tree().process_frame
 		var now := Time.get_ticks_usec()
 		elapsed = (now - start) * 0.000001
-		frame_times.append((now - previous) * 0.001)
+		var frame_ms := (now - previous) * .001
+		if travelling and frame_ms > 33.333:
+			print("BENCHMARK_HITCH leg=%s at=%.3f dt=%.2f cpu=%.2f gpu=%.2f draw_pipelines=%d surface_pipelines=%d" % [
+				ROUTE[leg][0], elapsed, frame_ms, Performance.get_monitor(Performance.TIME_PROCESS)*1000.,
+				RenderingServer.viewport_get_measured_render_time_gpu(viewport),
+				Performance.get_monitor(Performance.PIPELINE_COMPILATIONS_DRAW),
+				Performance.get_monitor(Performance.PIPELINE_COMPILATIONS_SURFACE)])
+		frame_times.append(frame_ms)
+		if travelling:
+			leg_times[leg].append(frame_ms)
 		previous = now
 		frames += 1
 		render_cpu_ms += RenderingServer.viewport_get_measured_render_time_cpu(viewport)
 		render_gpu_ms += RenderingServer.viewport_get_measured_render_time_gpu(viewport)
+	for i in leg_times.size():
+		var samples := leg_times[i]
+		if samples.is_empty():
+			push_error("Missed benchmark segment " + ROUTE[i][0])
+			get_tree().quit(1)
+			return
+		samples.sort()
+		var duration := 0.
+		for ms in samples:
+			duration += ms
+		print("BENCHMARK_ROUTE leg=%s frames=%d fps=%.1f p95_ms=%.2f p99_ms=%.2f max_ms=%.2f" % [
+			ROUTE[i][0], samples.size(), samples.size() * 1000. / duration,
+			samples[int(samples.size() * .95)], samples[int(samples.size() * .99)], samples[-1]])
 	frame_times.sort()
+	print("BENCHMARK_STALLS over33=%d over50=%d over100=%d" % [
+		frames - frame_times.bsearch(1000./30., false), frames - frame_times.bsearch(50., false),
+		frames - frame_times.bsearch(100., false)])
 	var minimum := 1000.0 / maxf(frame_times[-1], 0.001)
 	var average := float(frames) / maxf(elapsed, 0.0001)
 	var instances := 0

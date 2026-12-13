@@ -141,22 +141,84 @@ def sea_pig(b, _base):
         b.tube([(x*.8,.359,z),(x*1.5,.462,z*1.2)],[.022,.013],region=12)
 
 
+def pom_anemone(b, _base):
+    from mathutils import Vector
+
+    # Liponema brevicorne in its inflated form. The oral disc folds down
+    # over the short column, leaving just the flattened foot visible below.
+    profile = [
+        (.137, .137, -.283), (.188, .188, -.274), (.190, .190, -.245),
+        (.169, .169, -.211), (.238, .238, -.166), (.298, .298, -.091),
+        (.322, .322, .025), (.305, .305, .117), (.244, .244, .211),
+        (.146, .146, .280), (.088, .079, .268), (.067, .045, .285),
+        (.047, .019, .280), (.033, .010, .246),
+    ]
+    sides = 16
+    verts, faces = [], []
+    for k, (rx, ry, z) in enumerate(profile):
+        for j in range(sides):
+            a = tau*j/sides
+            fold = 1 + .023*sin(3*a + 4*z) + .016*cos(5*a - 3*z)
+            verts.append((rx*cos(a)*fold, ry*sin(a)*fold, z))
+            if k:
+                p = k*sides + j
+                q = k*sides + (j+1)%sides
+                faces.append((p-sides, q-sides, q, p))
+    faces.extend((tuple(reversed(range(sides))), tuple(range(len(verts)-sides, len(verts)))))
+    b.add("body", verts, faces, region=0)
+    b.oval((0,0,.252), (.046,.017,.011), region=13, segs=6, rings=3)
+
+    # Short tentacles in offset whorls. Neighbours share a gentle sweep,
+    # with a different bend and fullness for each fleshy, blunt end.
+    for row, count in enumerate((7, 14, 20, 24, 25)):
+        for j in range(count):
+            phase = 2.4*j + 1.37*row
+            a = tau*(j + .48*row + .081*sin(phase))/count
+            theta = .378 + .386*row + .086*cos(3*a + row*.62) + .059*sin(phase)
+            r, h = sin(theta), cos(theta)
+            root = Vector(polar(a, .288*r, .025 + .251*h - (.036 if row == 0 else 0)))
+            normal = Vector(polar(a, r, h))
+            along = Vector(polar(a, h, -r))
+            across = Vector((-sin(a), cos(a), 0))
+            length = .164 + .027*cos(phase) + .022*sin(4*a + row)
+            width = .059 + .007*sin(phase*1.61) - .002*row
+            bend = across*(.071 + .046*sin(3*a + row*.55) + .019*cos(phase))
+            bend += along*(.033*cos(phase*1.23) - .018*row + .022)
+            # Rotate successive pentagons half a step so the silhouette
+            # rounds over the tip without long straight edges down the sides.
+            verts, faces = [], [tuple(reversed(range(5)))]
+            cap = min(.37, width / (normal*length + 1.78*bend).length)
+            sections = ((0., 1.12), (1-1.33*cap, .98), (1-.34*cap, .73))
+            for k, (t, radius) in enumerate(sections):
+                center = root + normal*(length*t) + bend*t*(.22 + .78*t)
+                tangent = (normal*length + (.22 + 1.56*t)*bend).normalized()
+                u = across.cross(tangent).normalized()
+                v = tangent.cross(u)
+                for i in range(5):
+                    angle = tau*(i + .5*k)/5 + phase
+                    verts.append(center + width*radius*(u*cos(angle) + v*sin(angle)))
+                    if k:
+                        p = 5*(k-1) + i
+                        q = 5*(k-1) + (i+1)%5
+                        faces.extend(((p, q, p+5), (q, q+5, p+5)))
+            verts.append(root + normal*length + bend)
+            faces.extend((10+i, 10+(i+1)%5, 15) for i in range(5))
+            region = 12 if sin(phase + row) > .76 else 0
+            b.add("limb_%02d" % ((j+5*row)%18), verts, faces, region=region)
+    # Preserve the exhibit footprint and resting height after normalisation.
+    b.reshape(lambda group, region, x, y, z: (.928*x, y, 1.159*z))
+
+
 def radial(b, _base):
-    anemone = b.name == "pom_anemone"
     b.oval((0,0,0),(.284,.284,.232),segs=24,rings=12)
-    n = 66 if anemone else 118
+    n = 118
     for i in range(n):
         a = i*2.399963
-        u = 1-(1.36 if anemone else 1.86)*(i+.5)/n
+        u = 1-1.86*(i+.5)/n
         r = sqrt(1-u*u)
         tip = .422+.051*sin(7.7*i)
-        if anemone:
-            path = [polar(a,.236*r,.18*u),polar(a+.136,.32*r,.298*u),
-                    polar(a+.22,tip*r,tip*u+.04)]
-            b.tube(path,[.042,.039,.015],"limb_%02d"%(i%18),region=12 if i%3 else 13)
-        else:
-            b.tube([polar(a,.244*r,.186*u),polar(a,tip*r,tip*.85*u)],
-                   [.021,.002],"limb_%02d"%(i%24),region=12 if i%4 else 13,segs=5)
+        b.tube([polar(a,.244*r,.186*u),polar(a,tip*r,tip*.85*u)],
+               [.021,.002],"limb_%02d"%(i%24),region=12 if i%4 else 13,segs=5)
 
 
 def tubeworm(b, _base):
@@ -263,7 +325,7 @@ SPECIALIZE = {
     **dict.fromkeys(("vampire_squid","warty_octopus"),octopods),
     **dict.fromkeys(("bloodybelly","big_red_jelly","phantom_jelly"),jellies),
     "sea_pig": sea_pig,
-    "pom_anemone": radial,
+    "pom_anemone": pom_anemone,
     "pink_urchin": radial,
     "giant_tubeworm": tubeworm,
     "spiny_star": star,

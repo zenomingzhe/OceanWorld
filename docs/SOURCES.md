@@ -159,7 +159,19 @@
 - **活动节律**　导览按白天、夜晚与晨昏时段显示物种。固着生物的全天可见标记指玩家随时可以观察，不代表它们没有昼夜节律。
 - **尺寸**　鱼类体长、鳐类翼展、水母伞径和珊瑚群体跨度代表不同的测量方式，图鉴统一称为“尺寸”。新增深海物种的 `size_basis` 为 `model`，用“展示参考”标记建模参考尺寸。侧栏近似值取网格最长边，可能包含触手或鳍。
 
-## 5. 引用格式
+## 5. 近景模型的形态参考
+
+| 物种与资料 | 模型中保留的区别 |
+| --- | --- |
+| [绒球海葵 · MBARI](https://www.mbari.org/animal/pom-pom-anemone/) | 五圈短触手围着口盘，呈圆团状。 |
+| [陆寄居蟹 · 史密森尼国家动物园](https://nationalzoo.si.edu/animals/land-hermit-crab) | 螺壳保护柔软的腹部，左右螯大小不同。 |
+| [椰子蟹 · 圣诞岛国家公园](https://christmasislandnationalpark.gov.au/discover/nature/animals/crabs/robber-crab/) | 展示已经脱离借用螺壳的成体，步足粗壮。 |
+| [棘冠海星 · Animal Diversity Web](https://animaldiversity.org/accounts/Acanthaster_planci/) | 多腕、长棘，模型选择 13 腕个体。 |
+| [赭色海星 · 瓦拉瓦拉大学](https://inverts.wallawalla.edu/Echinodermata/Class%20Asteroidea/Pisaster_ochraceus.html) | 五条粗腕，背部有对比鲜明的浅色短棘。 |
+
+触手、棘和管足的具体数量受实时渲染面数限制。游戏中的几何数量只描述这个模型，不能作为物种的鉴定标准。
+
+## 6. 引用格式
 
 如果要在教学材料中引用本项目的知识数据，请同时引用底层数据库，例如：
 

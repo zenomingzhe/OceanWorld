@@ -3708,8 +3708,10 @@ def register_catalogue():
     from medusa_portraits import SPECIALIZE as medusae
     from seahorse_portraits import SPECIALIZE as seahorses
     from cephalopod_portraits import SPECIALIZE as cephalopods
+    from shore_crabs import SPECIALIZE as crabs
+    from sea_star_portraits import SPECIALIZE as sea_stars
     builders = {**SPECIALIZE, **deep_models, **reef_and_trench,
-                **medusae, **seahorses, **cephalopods}
+                **medusae, **seahorses, **cephalopods, **crabs, **sea_stars}
     folder = os.path.join(ROOT, "data", "species")
     plans = {spec["name"]: spec for spec in SPECS}
     by_mesh = {}

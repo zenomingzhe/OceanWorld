@@ -187,7 +187,22 @@ func _selftest_navigation() -> void:
 	var route_ok: bool = helped and not hud._help_panel.visible and not get_tree().paused and not LearningSystem.is_discovered(task_id) \
 		and not task_id.is_empty() and CreatureDatabase.get_species(task_id).habitat.has("coral_reef")
 	print("SELFTEST_TASK_LINK id=",task_id," result=", "PASS" if route_ok else "FAIL")
-	var ok := misses.is_empty() and menu_ok and switched and tapped and clicked and map_ok and landed and route_ok
+	codex.open()
+	codex._select_species("green_sea_turtle")
+	await get_tree().process_frame
+	await _click_control(codex._search_area)
+	await get_tree().process_frame
+	var hunt: bool = not get_tree().paused and game.hud.seeking == "green_sea_turtle" \
+		and guide.focused_id().is_empty() and not player.observing
+	var point := guide.current_number("green_sea_turtle")
+	_send_key(KEY_G, true)
+	await get_tree().process_frame
+	_send_key(KEY_G, false)
+	await get_tree().process_frame
+	hunt = hunt and guide.focused_id() == "green_sea_turtle" and game.hud.seeking == "" \
+		and point == guide.current_number("green_sea_turtle")
+	print("SELFTEST_SEARCH site=", point, " result=", "PASS" if hunt else "FAIL")
+	var ok := misses.is_empty() and menu_ok and switched and tapped and clicked and map_ok and landed and route_ok and hunt
 	print("SELFTEST_NAVIGATION menu=%s switch=%s key=%s mouse=%s chart=%s island=%s result=%s"
 		% [menu_ok, switched, tapped, clicked, map_ok, landed, "PASS" if ok else "FAIL"])
 	get_tree().quit()
@@ -548,6 +563,22 @@ func _selftest_habits() -> void:
 	var kraits := 0
 	var shelters := {}
 	var reflexes := {}
+	var checked_vent := false
+	var index = get_parent().perception.habitats
+	for prop in terrain.prop_records:
+		if prop.name != "mineral_vent" or not prop.has("inverse"):
+			continue
+		# Check both sides of one actual stack, including its rotation and scale.
+		var pose: Transform3D = prop.inverse.affine_inverse()
+		var eye := pose * Vector3(0., 2., 2.8)
+		var hidden := pose * Vector3(0., 2., -2.8)
+		var clear := pose * Vector3(0., 2., 2.2)
+		index.nearby(eye, eye.direction_to(hidden), .05)
+		checked_vent = index.blocked(eye, hidden) and not index.blocked(eye, clear)
+		if checked_vent:
+			break
+	if not checked_vent:
+		errors.append("mineral vent line of sight")
 	marine_life.set_activity_period("night")
 	for group in marine_life.groups:
 		var id := group.species_id
@@ -1093,6 +1124,16 @@ func _selftest_ui() -> void:
 	await get_tree().create_timer(0.25).timeout
 	k_opens_quiz = bool(codex.is_open()) and int(codex.current_page()) == int(CodexScreen.Page.QUIZ)
 	_send_key(KEY_K, false)
+	if k_opens_quiz:
+		var quiz: Control = codex._quiz
+		var score_ok: bool = not quiz._questions.is_empty()
+		if score_ok:
+			var answer: int = quiz._questions[0].correct_index
+			await _click_control(quiz._answer_buttons[answer])
+			score_ok = quiz._progress.text.ends_with("1" if SettingsManager.is_chinese() else "1 correct") \
+				and quiz._correct == 1 and quiz._answered_count == 1
+		print("SELFTEST_SCORE immediate=", score_ok, " result=", "PASS" if score_ok else "FAIL")
+		k_opens_quiz = k_opens_quiz and score_ok
 	_send_key(KEY_ESCAPE, true)
 	await get_tree().create_timer(0.25).timeout
 	esc_closes = not bool(codex.is_open()) and not get_tree().paused
@@ -1160,6 +1201,8 @@ func _selftest_quiz() -> void:
 		pool[id] = true
 	var first := LearningSystem.QuizGenerator.generate(8, {"clownfish":true}, true)
 	ok = ok and not first.is_empty() and LearningSystem.QuizGenerator.generate(8,{},true).is_empty()
+	var tubes := LearningSystem.QuizGenerator.generate(8, {"giant_tubeworm":true}, true)
+	ok = ok and not tubes.is_empty() and tubes[0].template_id == "habitat_type"
 	for item: Dictionary in first:
 		ok = ok and item.species_id == "clownfish" and String(item.explain).contains("Amphiprion ocellaris")
 	var challenge := LearningSystem.QuizGenerator.generate(8,{},false)

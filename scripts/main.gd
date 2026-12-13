@@ -203,6 +203,7 @@ func _spawn_ui() -> void:
 	codex.guide = guide
 	codex.terrain = terrain
 	codex.visit_requested.connect(_visit_species)
+	codex.search_area_requested.connect(func(id: String) -> void: _visit_species(id, -1, true))
 	codex.site_requested.connect(_visit_site)
 	add_child(codex)
 	codex.next_visit_requested.connect(_guided_visit)
@@ -342,7 +343,7 @@ func _guided_visit(local := false) -> String:
 	return id
 
 
-func _visit_species(id: String, chosen := -1) -> void:
+func _visit_species(id: String, chosen := -1, explore := false) -> void:
 	var before := weather.time_of_day
 	if not guide.active(id) and codex.is_open():
 		# The library button explicitly offers the time change before travel.
@@ -350,10 +351,15 @@ func _visit_species(id: String, chosen := -1) -> void:
 			"nocturnal": weather.set_time_of_day(0.0)
 			"crepuscular": weather.set_time_of_day(0.25)
 			_: weather.set_time_of_day(0.5)
-	if guide.visit_species(id, player, marine_life, terrain, perception.habitats, not codex.is_open(), chosen):
+	if guide.visit_species(id, player, marine_life, terrain, perception.habitats, not codex.is_open() and chosen < 0, chosen):
 		if codex.is_open():
 			codex.close()
-		_show_visit(id)
+		if explore:
+			guide.release_for_search(player)
+			perception._refresh()
+			hud.start_search(id)
+		else:
+			_show_visit(id)
 	else:
 		if weather.time_of_day != before:
 			weather.set_time_of_day(before)
@@ -382,6 +388,7 @@ func _visit_site(next: String) -> void:
 	if codex.is_open():
 		codex.close()
 	guide.cancel()
+	hud.seeking = ""
 	hud.cancel_scan()
 	var destination := guide.dive_position(next, terrain)
 	var on_shore := preload("res://scripts/world/outer_reefs.gd").LANDFALL.has(next)
@@ -408,7 +415,9 @@ func _unhandled_input(event: InputEvent) -> void:
 			and event.pressed:
 		hud.request_scan()
 	elif event.is_action_pressed("guide_next"):
-		if Input.is_action_pressed("sprint"):
+		if not hud.seeking.is_empty():
+			_visit_species(hud.seeking, guide.current_number(hud.seeking) - 1)
+		elif Input.is_action_pressed("sprint"):
 			var id := guide.focused_id()
 			if id.is_empty():
 				id = perception.target_species_id()
@@ -448,6 +457,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		player.toggle_flashlight()
 	elif event.is_action_pressed("visit_island"):
 		if player.near_tower() or player.on_gallery:
+			hud.seeking = ""
 			guide.cancel()
 			hud.cancel_scan()
 			hud.close_help()

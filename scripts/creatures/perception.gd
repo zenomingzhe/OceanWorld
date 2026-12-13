@@ -68,7 +68,7 @@ func _refresh() -> void:
 			break
 		if not _has_line_of_sight(item.position):
 			continue
-		if key != "rock" and habitats.blocked(origin, item.position):
+		if habitats.blocked(origin, item.position, key == "rock"):
 			continue
 		if found.is_empty() and item.focused:
 			found = item

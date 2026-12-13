@@ -1023,9 +1023,7 @@ func _build_trench_outcrops() -> void:
 				if not seabed.reserve(Vector2(x, z), extent * size):
 					continue
 				instances.append([Transform3D(orientation, root), tint])
-				prop_records.append({"name": key, "position": root, "scale": size,
-					"radius": maxf(bounds.size.x, bounds.size.z) * 0.5,
-					"center_y": bounds.size.y * 0.45, "height": bounds.size.y})
+				_index_deep_prop(key, root, orientation, size, mesh, maxf(bounds.size.x, bounds.size.z) * .5)
 				if vent and i == 0:
 					_add_vent_plume(root + Vector3.UP * 5.55 * size)
 		_add_prop_batch("Trench_%s" % key, mesh, mat, instances, false)
@@ -1068,12 +1066,22 @@ func _build_deep_banks() -> void:
 				var root := Vector3(point.x, ground - bounds.size.y * size * 0.16, point.y)
 				var basis := Basis(Vector3.UP, turn + rng.randf_range(-.64,.64)).scaled(Vector3.ONE * size)
 				instances.append([Transform3D(basis, root), Color(rng.randf(), 0, 0, 0)])
-				prop_records.append({"name": key, "position": root, "scale": size,
-					"radius": radius, "center_y": bounds.size.y * 0.45, "height": bounds.size.y})
+				_index_deep_prop(key, root, basis, size, mesh, radius)
 				if is_vent and instances.size() == 1:
 					_add_vent_plume(root + Vector3.UP * bounds.end.y * size)
 			if not instances.is_empty():
 				_add_prop_batch("Deep_%s_%d" % [key, i], mesh, material, instances, false)
+
+
+func _index_deep_prop(key: String, root: Vector3, basis: Basis, size: float,
+		mesh: Mesh, radius: float) -> void:
+	var height := mesh.get_aabb().size.y
+	var record := {"name": key, "position": root, "scale": size,
+		"radius": radius, "center_y": height * .45, "height": height}
+	if key == "mineral_vent":
+		record.inverse = Transform3D(basis, root).affine_inverse()
+		record.geometry = mesh
+	prop_records.append(record)
 
 
 func _add_vent_plume(mouth: Vector3) -> void:

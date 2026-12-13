@@ -37,6 +37,15 @@ static func generate(count: int, discoveries: Dictionary, discovered_only: bool)
 	pool.shuffle()
 	var rounds := templates.duplicate()
 	rounds.shuffle()
+	# Open with the habitat the player just saw. Save nomenclature for later.
+	if discovered_only:
+		for template: Dictionary in templates:
+			if template.answer_field == "habitat":
+				rounds.erase(template)
+				rounds.push_front(template)
+			elif template.answer_field == "name_latin":
+				rounds.erase(template)
+				rounds.push_back(template)
 	var remaining := {}
 	for template: Dictionary in rounds:
 		remaining[template.id] = pool.duplicate()

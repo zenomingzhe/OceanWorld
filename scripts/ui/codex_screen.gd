@@ -18,6 +18,7 @@ var _progress_filter := 0
 
 signal next_visit_requested
 signal visit_requested(id: String, chosen: int)
+signal search_area_requested(id: String)
 signal site_requested(id: String)
 
 const FieldGuide := preload("res://scripts/world/field_guide.gd")
@@ -25,6 +26,7 @@ const SeaChart := preload("res://scripts/ui/sea_chart.gd")
 var guide: FieldGuide
 var terrain: TerrainBuilder
 var _visit_button: Button
+var _search_area: Button
 var _species_buttons := {}
 var _plates := {}
 
@@ -421,6 +423,9 @@ func _update_visit() -> void:
 	var id := _selected_species
 	var count := guide.site_count(id) if guide != null else 0
 	_visit_button.visible = count > 0
+	_search_area.visible = count > 0
+	_search_area.text = SettingsManager.tr2("自己找", "Find it") if guide.active(id) \
+		else SettingsManager.tr2("调时后自己找", "Change time & find")
 	if count == 0:
 		return
 	var number := guide.current_number(id)
@@ -529,7 +534,14 @@ func _build_library_page() -> void:
 	_visit_button.add_theme_font_size_override("font_size", UITheme.scaled(19))
 	_visit_button.add_theme_color_override("font_color", Color("#062335"))
 	_visit_button.add_theme_stylebox_override("normal", UITheme.panel_style(UITheme.accent_color(), Color.TRANSPARENT, 8))
-	right.add_child(_visit_button)
+	var travel := HBoxContainer.new()
+	right.add_child(travel)
+	_visit_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	travel.add_child(_visit_button)
+	_search_area = UITheme.button("", func() -> void: search_area_requested.emit(_selected_species), 114)
+	_search_area.name = "FindInArea"
+	_search_area.tooltip_text = SettingsManager.tr2("只前往附近，自己寻找目标。按 G 可重新对准。", "Arrive nearby without tracking or labels. Use the tour key to focus.")
+	travel.add_child(_search_area)
 	var detail_scroll := ScrollContainer.new()
 	detail_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	detail_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
@@ -749,7 +761,7 @@ func _select_species(species_id: String) -> void:
 		["自然栖深", CreatureDatabase.depth_label(entry)],
 		["模型参考", "%s cm" % str(size_cm[1])] if entry.has("size_basis") else ["尺寸", "%d – %d cm" % [int(size_cm[0]), int(size_cm[1])]],
 		["游戏活动" if entry.has("size_basis") else "活动节律", CreatureDatabase.activity_label(String(entry.get("activity", "")))],
-		["食性", CreatureDatabase.diet_label(String(entry.get("diet", "")))],
+		["食性参考" if entry.has("atlas_profile") else "食性", CreatureDatabase.diet_label(String(entry.get("diet", "")))],
 		["游戏群居" if entry.has("atlas_profile") else "社会结构", CreatureDatabase.social_label(String(entry.get("social", "")))],
 		["捕食者", _names_from_ids(entry.get("predators", []))],
 		["猎物", _names_from_ids(entry.get("prey", []))],
@@ -785,12 +797,46 @@ func _select_species(species_id: String) -> void:
 		_detail_box.add_child(label)
 
 	_detail_box.add_child(UITheme.hsep())
-	_detail_box.add_child(UITheme.label("来源 %s" % ", ".join(
-		PackedStringArray(entry.get("sources", []))), UITheme.FONT_TINY, UITheme.TEXT_FAINT))
+	_add_references(entry)
 	var observations := LearningSystem.observation_count(species_id)
 	_detail_box.add_child(UITheme.label("观测次数 %d · 基础形态 %s"
 		% [observations, String(entry.get("base_mesh", ""))],
 		UITheme.FONT_TINY, UITheme.TEXT_FAINT))
+
+
+# Keep primary records accessible without making network requests during play.
+func _add_references(entry: Dictionary) -> void:
+	_detail_box.add_child(UITheme.label(SettingsManager.tr2("资料出处", "References"), UITheme.FONT_SMALL, UITheme.ACCENT))
+	var lines := PackedStringArray(entry.get("sources", []))
+	if entry.has("atlas_profile"):
+		lines.append(SettingsManager.tr2("食性与外形含类群推定。群体、活动时段和地图位置为游戏设置。",
+			"Diet and appearance include group estimates. Schools, times and locations are game settings."))
+	var label := UITheme.label("\n".join(lines), UITheme.FONT_SMALL, UITheme.TEXT_DIM)
+	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_detail_box.add_child(label)
+	var actions := HBoxContainer.new()
+	_detail_box.add_child(actions)
+	_copy_button(actions, SettingsManager.tr2("复制学名", "Copy scientific name"), String(entry.get("name_latin", "")))
+	var url := String(entry.get("source_url", ""))
+	if url.begins_with("https://"):
+		_copy_button(actions, SettingsManager.tr2("复制资料链接", "Copy source link"), url)
+
+
+func _copy_button(row: HBoxContainer, caption: String, value: String) -> void:
+	if value.is_empty():
+		return
+	var button := UITheme.button(caption, func() -> void: DisplayServer.clipboard_set(value))
+	button.tooltip_text = value
+	button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	button.pressed.connect(func() -> void:
+		button.text = SettingsManager.tr2("已复制", "Copied")
+		get_tree().create_timer(1.5).timeout.connect(_restore_copy_button.bind(button, caption)))
+	row.add_child(button)
+
+
+func _restore_copy_button(button: Button, caption: String) -> void:
+	if is_instance_valid(button):
+		button.text = caption
 
 
 func _add_distribution_map(id: String) -> void:

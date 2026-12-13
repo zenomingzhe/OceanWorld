@@ -117,6 +117,17 @@ vec3 pigmentation(vec3 col, float u, float h, bool fin) {
 		if (region == 11) { return secondary_color; }
 		return mix(base_color,vec3(.76,.53,.62),.25+.16*cos(71.*p.y));
 	}
+	if (pattern == 61) { // Blue coconut crab, with rust at the joints and pale carapace granules.
+		vec2 plate = (p.xz + vec2(.57,-.24)*p.y) * 37.;
+		plate += .26*sin(plate.yx*1.93 + cos(2.1*plate.xy));
+		float grain = spot(plate, .16);
+		float joint = smoothstep(.36,.5,abs(v_uv.x-.5)) * smoothstep(.106,.235,abs(p.x));
+		float flank_color = .5+.5*sin(p.z*27.+2.*sin(41.*p.x)+2.*cos(12.*p.y));
+		vec3 shell = mix(base_color,vec3(.09,.082,.128),.23+.32*flank_color);
+		shell = mix(shell,secondary_color,.36*joint+.13*grain);
+		if (region == 7) { shell = mix(shell,accent_color,.36); }
+		return shell;
+	}
 	if (pattern >= 100) return atlas_color(col, u, h, fin);
 	if (pattern == 1) { // Ocellaris
 		float bands = min(abs(u - 0.236 + h * 0.037), abs(u - 0.52 + 0.07 * exp(-h * h * 8.0)));
@@ -232,8 +243,14 @@ vec3 pigmentation(vec3 col, float u, float h, bool fin) {
 			col = mix(accent_color,secondary_color,.38+.44*freckles);
 			if (region == 7) { col = mix(base_color,accent_color,.24); }
 		}
-	} else if (pattern == 12 && (region == 10 || region == 0)) {
-		col = mix(base_color, secondary_color, smoothstep(-0.1, 0.22, sin(atan(p.y, p.z) * 16.0 + radius * 20.0)));
+	} else if (pattern == 12 && region == 10) {
+		// Weathered spiral shell on the land hermit crab.
+		float layer = atan(p.y+.065,p.z-.08)*5. + length(p.yz-vec2(-.065,.08))*56. + 5.*p.x;
+		float suture = smoothstep(.52,.83,sin(layer + .16*sin(117.*p.z)));
+		col = mix(vec3(.62,.34,.16), vec3(.225,.105,.048), .74*suture);
+		col *= .88 + .12*cos(layer*8.);
+	} else if (pattern == 12 && region == 0) {
+		col = mix(base_color, secondary_color, .17+.15*spot(p.xz*85.,.19));
 	} else if (pattern == 13) {
 		float maze = sin(36.0 * t + 2.1 * sin(p.y * 39.0 + t * 11.0) + cos(p.z * 55.0));
 		col = mix(base_color, accent_color, smoothstep(-0.58, 0.0, maze));
@@ -467,6 +484,18 @@ void fragment() {
 	}
 	if (region == 12 || region == 14) { color = accent_color; }
 	if (region == 13) { color = secondary_color; }
+	if (pattern == 17 && motion_style == 15) {
+		// Both stars share the tube-foot motion. UV.x spans individual spines.
+		if (region == 12) {
+			vec3 tip = accent_color.r > .7 ? accent_color : vec3(.86, .49, .37);
+			color = mix(accent_color * .61, tip, smoothstep(.04, .88, v_uv.x));
+		} else if (region == 13) {
+			color = mix(secondary_color, vec3(.93, .70, .45), .53);
+		} else if (region == 0) {
+			float stipple = spot(v_obj.xz * 112., .22);
+			color = mix(base_color, secondary_color, .12 * stipple + .5 * smoothstep(.36,.58,v_uv.y));
+		}
+	}
 	if (region == 14) { EMISSION = color * 1.65; }
 	if (region == 15) {
 		// Glass-like shield. Openings reveal the paired green tube eyes.

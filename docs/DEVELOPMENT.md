@@ -69,6 +69,14 @@ pwsh -NoProfile -File tools/capture.ps1 -Out exports/shelf.png -Spawn "25,-36,18
 
 反复启动时还出现过原生进程异常退出，以及风暴压力测试中的 `particles_get_instance_buffer_motion_vectors_offsets` 报错。改用 CPU 粒子后依然观察到后者。将测试进程限制到本机逻辑处理器 16–31 后，完整自检和风暴压力测试各通过一次。此设置只用于排查，启动脚本未固定处理器。引擎错误仍会使测试失败，排查时请保留报错原文、测试模式和硬件信息。
 
+### 连续切换海域时的帧率
+
+```powershell
+pwsh -NoProfile -File tools/benchmark.ps1 -Isolated -Route -Seconds 60 -Resolution 1920x1080
+```
+
+`-Route` 让摄影机依次移动经过珊瑚礁、灯塔岛岸边、风暴、雾、红树和环礁。用时至少 36 秒。每段显示平均帧率、P95、P99 和最长帧时。大于 1/30 秒的帧记录所在路段、时间、CPU/GPU 及累计管线编译数。结果包含跨区域移动与天气过渡。单独使用 `-Stress` 会开启全量实例并切换风暴，两个选项各自运行。
+
 ## 检查模型
 
 从项目根目录执行。将 Blender 加入 PATH 后，前两条命令检查生物和环境模型。最后两行调用游戏的图鉴材质，渲染包含全部物种和中文名称的 `exports/qa/models.png`。图中每个物种按格子单独缩放，不能据此比较实际体长。截图目录不纳入版本控制。

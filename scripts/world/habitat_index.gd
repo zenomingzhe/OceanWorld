@@ -16,10 +16,13 @@ const NOTES := {
 const CELL := 8.0
 var _cells := {}
 var _rocks: Array[Dictionary] = []
+var _vents: Array[Dictionary] = []
+var _chimney: TriangleMesh
 
 
 func build(records: Array) -> void:
 	_cells.clear()
+	_chimney = null
 	for record: Dictionary in records:
 		var key: String = record.name
 		if key.begins_with("rock_"):
@@ -30,9 +33,17 @@ func build(records: Array) -> void:
 		var cell := _cell(point)
 		if not _cells.has(cell):
 			_cells[cell] = []
-		_cells[cell].append({"key": key, "point": point,
+		var prop := {"key": key, "point": point,
 			"radius": float(record.radius * record.scale),
-			"height": float(record.height * record.scale)})
+			"height": float(record.height * record.scale)}
+		if key == "mineral_vent" and record.has("inverse"):
+			# A single triangle tree handles every rotated and scaled outcrop.
+			# A sphere would reject clear lines between neighbouring chimneys.
+			if _chimney == null:
+				_chimney = TriangleMesh.new()
+				_chimney.create_from_faces(record.geometry.get_faces())
+			prop.inverse = record.inverse
+		_cells[cell].append(prop)
 
 
 func _cell(point: Vector3) -> Vector2i:
@@ -41,6 +52,7 @@ func _cell(point: Vector3) -> Vector2i:
 
 func nearby(origin: Vector3, forward: Vector3, cone: float) -> Array[Dictionary]:
 	_rocks.clear()
+	_vents.clear()
 	var candidates: Array[Dictionary] = []
 	var cell := _cell(origin)
 	for x in range(-2, 3):
@@ -51,6 +63,8 @@ func nearby(origin: Vector3, forward: Vector3, cone: float) -> Array[Dictionary]
 				if distance < 0.15 or distance > 16.0:
 					continue
 				var dot := offset.dot(forward) / distance
+				if prop.has("inverse"):
+					_vents.append(prop)
 				if prop.key == "rock" and dot > 0:
 					_rocks.append(prop)
 				if dot < 0.84:
@@ -90,7 +104,15 @@ func canopy_cost(eye: Vector3, subject: Vector3) -> float:
 
 
 # Batched rocks have no physics bodies. Approximate their solid cores.
-func blocked(origin: Vector3, point: Vector3) -> bool:
+func blocked(origin: Vector3, point: Vector3, rock_target := false) -> bool:
+	for prop: Dictionary in _vents:
+		if point.is_equal_approx(prop.point):
+			continue
+		var local: Transform3D = prop.inverse
+		if not _chimney.intersect_segment(local * origin, local * point).is_empty():
+			return true
+	if rock_target:
+		return false
 	var delta := point - origin
 	for prop: Dictionary in _rocks:
 		var radius: float = maxf(.01, prop.radius * .75)

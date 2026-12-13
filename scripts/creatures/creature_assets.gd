@@ -45,7 +45,7 @@ const PATTERNS := [
 	["staghorn_coral", "long_spined_urchin", "crown_of_thorns",
 		"purple_sea_urchin", "ochre_sea_star"],
 	["spanish_dancer"],
-	["mantis_shrimp", "spiny_lobster", "coconut_crab"],
+	["mantis_shrimp", "spiny_lobster"],
 	["leatherback_turtle"],
 	["humpback_whale"],
 	["california_sheephead"],
@@ -87,6 +87,7 @@ const PATTERNS := [
 	["giant_isopod"],
 	["pacific_blackdragon"],
 	["hippocampus_bargibanti"],
+	["coconut_crab"],
 ]
 
 

@@ -7,6 +7,7 @@ const CARD_LIFETIME := 12.0
 const HabitatIndex := preload("res://scripts/world/habitat_index.gd")
 var _overlay: Control
 var guided := false
+var seeking := ""
 var last_observation := ""
 const WORLD_INFO_INTERVAL := 0.15
 
@@ -354,8 +355,8 @@ func _build_help_panel() -> void:
 		SettingsManager.tr2("%s 导览    %s 观察镜    左键或 %s 记录    %s 随堂题", "%s tour    %s lens    Click or %s scan    %s review") % [
 			InputBindings.key_label("guide_next"), InputBindings.key_label("toggle_lens"),
 			InputBindings.key_label("scan"), InputBindings.key_label("review_species")],
-		SettingsManager.tr2("Ctrl + G 深海导览      %s + %s 换地点", "Ctrl + G Deep tour     %s + %s Next site")
-			% [InputBindings.key_label("sprint"), InputBindings.key_label("guide_next")],
+		SettingsManager.tr2("Ctrl + %s 全图导览      %s + %s 换地点", "Ctrl + %s Full tour     %s + %s Next site")
+			% [InputBindings.key_label("guide_next"), InputBindings.key_label("sprint"), InputBindings.key_label("guide_next")],
 		SettingsManager.tr2("深海区压缩展示，真实栖深见图鉴。环境标记仅识别类型。", "The deep zone is compressed. See the codex for natural depths."),
 		SettingsManager.tr2("Tab — 图鉴    T — 观测任务    K — 知识测验",
 			"Tab — codex    T — observation tasks    K — quiz"),
@@ -420,7 +421,7 @@ func _update_scan(delta: float) -> void:
 		return
 	_scan_flash = maxf(0.0, _scan_flash - delta * 2.2)
 	var lens := player != null and bool(player.get("observing"))
-	_overlay.visible = not (guided or lens)
+	_overlay.visible = seeking.is_empty() and not (guided or lens)
 	_reticle.visible = not guided or _scan_active or _scan_flash > .0
 	var prev_has_target := _reticle.has_target
 	var prev_scanning := _reticle.is_scanning
@@ -659,6 +660,8 @@ func _on_task_completed(task_id: String) -> void:
 
 
 func _show_knowledge_card(species_id: String) -> void:
+	if seeking == species_id:
+		seeking = ""
 	var entry := CreatureDatabase.get_species(species_id)
 	if entry.is_empty():
 		return
@@ -700,7 +703,17 @@ func _card_line(value: String, color: Color) -> void:
 	_card_body.add_child(line)
 
 
+func start_search(id: String) -> void:
+	close_help()
+	cancel_scan()
+	seeking = id
+	_card_panel.visible = false
+	_show_subtitle(SettingsManager.tr2("在附近寻找 %s   ·   %s 帮我对准", "Look for %s   ·   %s focus for me")
+		% [CreatureDatabase.display_name(id), InputBindings.key_label("guide_next")])
+
+
 func show_guide(id: String, number: int, count: int) -> void:
+	seeking = ""
 	close_help()
 	_card_panel.visible = false
 	_show_subtitle(SettingsManager.tr2("%s   ·   观察点 %d/%d     %s + %s 换地点", "%s   ·   Site %d/%d     %s + %s Next site") % [
