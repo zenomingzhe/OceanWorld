@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>群岛自然观察 · OceanWorld 离线图鉴</title>
+<style>
+:root{color-scheme:light;--ink:#0b353c;--muted:#506d71;--rule:#cfdedc;--teal:#006e67;--paper:#f4f7f3;font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body,h1,h2,p,figure,dl,dd{margin:0}button,select,input{font:inherit;color:inherit}select,button,a{cursor:pointer}
+button{border:0;background:transparent;padding:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}svg{vertical-align:middle}
+:focus-visible{outline:3px solid #e4962d;outline-offset:4px}
+.wrap{width:min(1320px,90vw);margin:auto}
+#cover{isolation:isolate;position:relative;overflow:hidden;color:white;background:#164f54}
+#cover figure{position:absolute;inset:0;z-index:-2;background-position:62% 48%;background-size:cover;opacity:0;transition:opacity .75s ease}
+#cover figure.on{opacity:1}
+#cover:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#002331df 0%,#0533448c 38%,transparent 78%),linear-gradient(#041c2d70,transparent 35%,transparent 65%,#001e2d9a)}
+header,nav,.row,.controls,.search,.filters,.top,.foot,.pinbar,.label{display:flex;align-items:center;gap:16px}
+header{height:78px;justify-content:space-between;border-bottom:1px solid #fff5}
+.logo{letter-spacing:3px;font-weight:700;display:flex;align-items:center;gap:14px;font-size:18px}
+nav{gap:30px;font-size:14px}.download,.cta{display:inline-flex;align-items:center;gap:12px;padding:11px 19px;border:1px solid #fffa;border-radius:6px;font-weight:600}
+.intro{padding:66px 0 26px}.tag,.index,.label,.kicker,.num{font-size:12px;letter-spacing:2px;font-weight:600}.tag,.kicker{color:#8feada;display:flex;align-items:center;gap:12px}
+.tag:before,.kicker:before{content:"";background:currentColor;width:30px;height:2px}
+h1{font:600 clamp(43px,4.65vw,78px)/1.25 "Songti SC","Noto Serif CJK SC","SimSun",serif;letter-spacing:.075em;margin:15px 0 16px}
+.intro p{font-size:17px;line-height:1.85;max-width:32em;text-wrap:pretty;color:#f4ffff}
+.cta{margin-top:26px;background:#d7fff2;color:#093943;border:0;padding:14px 20px;font-size:15px}.cta:hover{background:white;text-decoration:none}
+.controls{justify-content:space-between;min-height:84px}.controls .row{gap:12px}.prev,.next{width:39px;height:39px;border-radius:50%;border:1px solid #fffa;font-size:21px;display:grid;place-items:center}
+.prev:hover,.next:hover{background:#fff3}.index{opacity:.85}.scene{font-size:16px;font-weight:500}
+.ledger{padding:48px 0 32px}
+.top,.foot{justify-content:space-between;flex-wrap:wrap}
+.kicker{color:var(--teal);font-size:11px}.kicker:before{width:21px}h2{font-size:30px;font-weight:650;margin:8px 0 4px;letter-spacing:.04em}
+.search{background:#fff;padding:12px 17px;border:1px solid #becfcb;border-radius:7px;gap:12px;min-width:340px;color:var(--muted)}
+.search input{border:0;outline:0;width:100%;background:none;color:var(--ink);font-size:15px}
+.search:focus-within{box-shadow:0 0 0 2px var(--teal)}
+.filters{gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:22px 0 21px}
+select,.plain,.pinbar button{border:1px solid var(--rule);background:#fff;padding:10px 14px;border-radius:6px;font-size:14px}
+select{min-width:150px}.plain:hover,.pinbar button:hover,select:hover{border-color:var(--teal)}
+#count{margin-left:auto;font:500 14px/1.5 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--muted)}
+#list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 18px;padding-top:26px}
+.card{text-align:left;position:relative;min-width:0}
+.open{display:block;width:100%;text-align:left}.swatch{border-radius:8px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 80%,#edf5ef,transparent 67%),#dfece8;aspect-ratio:1.52;overflow:hidden}
+.plate{display:block;width:min(89%,244px);aspect-ratio:144/88;background:url('data:image/png;base64,@@PLATES@@') no-repeat;transition:transform .25s ease}
+.card .plate{filter:drop-shadow(0 7px 5px #0025231c)}.open:hover .plate{transform:scale(1.08)}
+.pin{display:grid;place-items:center;position:absolute;right:8px;top:8px;border-radius:50%;height:30px;width:30px;border:1px solid #123f4020;background:#ffffffe0}
+.pin[aria-pressed=true]{background:var(--teal);color:#fff}.pin:hover{box-shadow:0 0 0 2px var(--teal)}
+.card .num{position:absolute;left:12px;top:14px;letter-spacing:1px;color:#516e70;font:12px Consolas,monospace}
+.open strong,.open em{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.open strong{margin-top:12px;font-size:17px}.open em{font:italic 15px/1.5 Georgia,serif;color:var(--muted);margin-top:4px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0}
+.foot{padding-top:38px;font-size:14px}
+footer{border-top:1px solid var(--rule);padding:30px 0 70px;font-size:13px;color:var(--muted);line-height:1.9}
+footer a,.info a{color:var(--teal);text-decoration:underline}
+.pinbar{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);border-radius:10px;box-shadow:0 12px 30px #052c3350;background:#08383f;color:white;padding:12px 18px;font-size:14px;max-width:95vw;width:max-content;z-index:3}
+.pinbar button{color:var(--teal);padding:7px 12px}.pinbar button:disabled,.plain:disabled{opacity:.45;cursor:default}.pinbar[hidden]{display:none}
+dialog{border:0;border-radius:14px;padding:0;max-width:min(95vw,970px);width:550px;max-height:89vh;background:#f7f9f5;color:var(--ink)}
+dialog.double{width:960px}dialog::backdrop{background:#031e29a8;backdrop-filter:blur(5px)}
+.bar{background:#f7f9f5f7;position:sticky;top:0;z-index:1;padding:14px 22px;justify-content:space-between;border-bottom:1px solid var(--rule)}
+.bar button{font-size:24px;padding:0 7px}.bar .label{color:var(--teal)}
+#details{display:flex}.info{padding:18px 26px 32px;flex:1;min-width:0;overflow-wrap:anywhere}
+.info+.info{border-left:1px solid var(--rule)}.info .swatch{aspect-ratio:auto;height:185px}
+.info h2{font-size:25px;margin:18px 0 3px}.info p{margin:8px 0;line-height:1.7;font-size:15px}
+.info .latin,.info small,.info dt{color:var(--muted);font-size:13px}
+.info dl{margin:18px 0;padding:12px 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:80px 1fr;gap:9px;font-size:14px}
+.info h3{font-size:15px;color:var(--teal);margin:21px 0 6px}
+.info .plain{margin:14px 0 0;width:100%}.info small{display:block;margin-top:12px;line-height:1.7}
+@media(max-width:1100px){#list{grid-template-columns:repeat(4,minmax(0,1fr))} .intro{padding-top:50px}}
+@media(max-width:820px){#list{grid-template-columns:repeat(3,minmax(0,1fr))}.intro p{max-width:25em}.search{min-width:280px}.filters{gap:8px}select{min-width:124px}nav{gap:14px}.pinbar{font-size:13px;gap:10px}}
+@media(max-width:620px){header{height:65px}.logo{font-size:14px;letter-spacing:1.6px;gap:8px}.logo svg{width:30px}nav>a:first-child{display:none}.download{padding:8px 10px;font-size:12px}.intro{padding:66px 0 40px}.intro p{font-size:15px}h1{font-size:clamp(32px,9vw,48px)}.controls{min-height:70px;gap:6px}.controls .row{gap:8px}.index{letter-spacing:0}.scene{font-size:14px}.ledger{padding:30px 0}.search{width:100%;min-width:0}.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}select{min-width:0}#count{grid-column:1/-1;margin:4px 0 0}#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 12px}.open strong{font-size:16px}.open em{font-size:13px}.card .num{font-size:10px;left:8px;top:9px}.card .plate{width:86%;transform:translateY(6px)}.pin{top:4px;right:4px;width:26px;height:26px}.info{padding:12px}.info .swatch{height:125px}.info h2{font-size:19px}.info p,.info dl{font-size:13px}.info dl{grid-template-columns:1fr;gap:4px}.info dt{margin-top:5px;font-size:12px}.pinbar{flex-wrap:wrap;justify-content:center;width:90vw}.pinbar span{flex:1}.foot{gap:12px}.foot .row{gap:6px}.plain{padding:9px 10px}.top h2{font-size:26px}.prev,.next{width:33px;height:33px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<body>
+<div id="cover">
+<figure class="on" style="background-image:url(data:image/jpeg;base64,@@ATOLL@@)"></figure>
+<figure style="background-image:url(data:image/jpeg;base64,@@TIDAL@@)"></figure>
+<figure style="background-image:url(data:image/jpeg;base64,@@VOLCANO@@)"></figure>
+<figure style="background-image:url(data:image/jpeg;base64,@@LANDFALL@@)"></figure>
+<div class="wrap">
+<header>
+<div class="logo"><svg viewBox="0 0 44 44" width="39" height="39" fill="none" stroke="#a6fbe8" stroke-width="2.4" stroke-linecap="round"><circle cx="22" cy="22" r="20"/><path d="M5 27Q13 34 22 27T39 27M9 34Q15 39 23 34T35 34M7 19Q16 24 22 18Q30 11 37 19"/><path d="M15 14a7 7 0 0 1 13 -1"/></svg>OCEANWORLD</div>
+<nav><a href="https://github.com/zenomingzhe/OceanWorld" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="download" href="https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Windows-x64.zip">下载 Windows 版 ↓</a></nav>
+</header>
+<div class="intro">
+<div class="tag">FIELD GUIDE　 /　 VOL. 01</div>
+<h1>群岛自然观察</h1>
+<p>从十二处潜点出发，探索四座海岛。<br>沿岸寻找寄居蟹，再潜入深海看管虫的红色羽冠。</p>
+<a class="cta" href="https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4"><svg aria-hidden="true" width="15" height="16" viewBox="0 0 15 16" fill="currentColor"><path d="M2 1L14 8 2 15Z"/></svg>实机宣传片　01:06</a>
+</div>
+<div class="controls">
+<a href="#guide">浏览图鉴　↓</a>
+<div class="row"><span class="index" id="sequence">01 / 04</span><strong id="scene" aria-live="polite" class="scene">日环礁</strong>
+<button class="prev" aria-label="上一座岛">←</button><button class="next" aria-label="下一座岛">→</button></div>
+</div></div></div>
+<main class="wrap ledger" id="guide">
+<div class="top">
+<div><div class="kicker">1,000 种动物　/　12 种海岸植物</div><h2>生物图鉴</h2></div>
+<label class="search"><svg aria-hidden="true" height="20" width="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="M15 15 L22 22"/></svg>
+<input id="query" type="search" aria-label="搜索物种" placeholder="搜索名称、学名或特征" autocomplete="off"></label></div>
+<section class="filters" aria-label="筛选">
+<select id="group" aria-label="类群"><option value="">全部类群</option></select>
+<select id="habitat" aria-label="生境"><option value="">全部生境</option></select>
+<select id="when" aria-label="游戏活动时间"><option value="">活动时间</option></select>
+<button class="plain" id="reset">重置</button>
+<div id="count" aria-live="polite"></div>
+</section>
+<div id="list"></div>
+<div class="foot"><span id="page"></span><div class="row"><button id="back" class="plain">← 上一页</button><button class="plain" id="next">下一页 →</button></div></div>
+</main>
+<footer><div class="wrap">OceanWorld 1.1　·　模型与场景均为游戏实景。点击缩略图打开记录，点击右上角的加号可对照两种生物。<br>
+生境与活动时间含游戏设计。地图深度压缩至约 70 米，资料中另列自然栖深。形态与尺寸有简化。<br>
+资料整理自 FishBase（Froese 与 Pauly 主编）及 SeaLifeBase（Palomares 与 Pauly 主编）2024.07，制作中翻译中文名、换算尺寸并改写说明。保留 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a> 非商业使用条件。详情见<a href="https://github.com/zenomingzhe/OceanWorld/blob/main/docs/SOURCES.md" target="_blank" rel="noopener">来源和使用条件</a>。浏览本页无需联网，外部链接和下载需联网。</div></footer>
+<div class="pinbar" hidden><span id="selection"></span><button id="compare">对照观察</button><button id="clear">清空</button></div>
+<dialog aria-labelledby="title"><div class="row bar"><span id="title" class="label"></span><button aria-label="关闭" id="close">×</button></div><div id="details"></div></dialog>
+<script type="application/json" id="records">@@DATA@@</script>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector)
+const data = JSON.parse($('#records').textContent)
+const {cards, cols, rows} = data
+const stage = [...document.querySelectorAll('figure')], islands = ['日环礁','红树潮汐岛','玄岩火山岛','灯塔岛']
+let island=0, page=0, chosen=[], results=[]
+const perPage=30
+function changeScene(delta) {
+    stage[island].classList.remove('on')
+    island=(island+delta+4)%4
+    stage[island].classList.add('on')
+    $('#scene').textContent = islands[island]
+    $('#sequence').textContent = '0'+(island+1)+' / 04'
+}
+$('.prev').onclick=()=>changeScene(-1)
+$('.next').onclick=()=>changeScene(1)
+const modal=$('dialog'), list=$('#list')
+function el(tag, cls='', text='') {
+    const node=document.createElement(tag)
+    node.className=cls
+    node.textContent=text
+    return node
+}
+function plate(card) {
+    const swatch=el('span','swatch'), img=el('span','plate')
+    const i=card.plate
+    img.style.backgroundSize=cols*100+'% '+rows*100+'%'
+    img.style.backgroundPosition=(100*(i%cols)/(cols-1))+'% '+(100*Math.floor(i/cols)/(rows-1))+'%'
+    swatch.append(img)
+    return swatch
+}
+function controls() {
+    $('.pinbar').hidden = !chosen.length
+    $('#selection').textContent = chosen.map(c=>c.name).join('　/　')+(chosen.length===1?'　再选一种':'')
+    $('#compare').disabled=chosen.length!==2
+    document.querySelectorAll('.pin').forEach(btn=>{
+        const active=chosen.includes(cards[Number(btn.dataset.i)])
+        btn.textContent=active?'✓':'+'
+        btn.setAttribute('aria-pressed',String(active))
+    })
+}
+function pin(card) {
+    if(chosen.includes(card)) chosen=chosen.filter(c=>c!==card)
+    else if(chosen.length<2) chosen.push(card)
+    else {describe(chosen);return}
+    controls()
+}
+$('#clear').onclick=()=>{chosen=[];controls()}
+$('#compare').onclick=()=>describe(chosen)
+$('#close').onclick=()=>modal.close()
+modal.onclick=e=>{if(e.target===modal)modal.close()}
+function describe(items) {
+    const panel=$('#details')
+    panel.replaceChildren()
+    modal.classList.toggle('double',items.length===2)
+    $('#title').textContent=items.length===2?'对照观察':'观察记录'
+    for (const card of items) {
+        const info=el('section','info')
+        info.append(plate(card),el('h2','',card.name),el('i','latin',card.latin),el('p','latin',card.en))
+        const table=el('dl')
+        const details=[['类群',card.group],['科',card.family],['生境',card.places.join('、')],['自然栖深',card.depth],['游戏活动',card.activity],[card.scale,card.length]]
+        for(const [k,v] of details) if(v)table.append(el('dt','',k),el('dd','',v))
+        info.append(table,el('h3','','如何辨认'))
+        for(const mark of card.features) info.append(el('p','',mark))
+        if(card.facts.length) {
+            info.append(el('h3','','观察笔记'))
+            for(const fact of card.facts)info.append(el('p','',fact))
+        }
+        if(card.sources.length) info.append(el('small','',card.sources.join(' · ')))
+        if(card.link) {
+            const source=el('a','latin','查阅资料 ↗')
+            source.href=card.link
+            source.target='_blank'
+            source.rel='noopener noreferrer'
+            info.append(source)
+        }
+        if(items.length===1) {
+            const action=el('button','plain',chosen.includes(card)?'从对照中移除':chosen.length===2?'查看已选对照':'加入对照')
+            action.onclick=()=>{modal.close();pin(card)}
+            info.append(action)
+        }
+        panel.append(info)
+    }
+    modal.showModal()
+    modal.scrollTop=0
+}
+function paint() {
+    list.replaceChildren()
+    const n=results.length, pages=Math.ceil(n/perPage)
+    $('#count').textContent=n.toLocaleString('en-US')+' 条记录'
+    $('#page').textContent=n?'第 '+(page+1)+' 页　/　共 '+pages+' 页':''
+    $('#back').disabled=page===0
+    $('#next').disabled=page+1>=pages
+    if(!n)list.append(el('p','empty','没有匹配的记录。试试其他关键词，或重置筛选。'))
+    for(const card of results.slice(page*perPage,(page+1)*perPage)){
+        const tile=el('article','card'),open=el('button','open'),button=el('button','pin')
+        open.append(plate(card),el('strong','',card.name),el('em','',card.latin))
+        open.onclick=()=>describe([card])
+        button.dataset.i=card.number
+        button.onclick=()=>pin(card)
+        button.title='对照观察 · '+card.name
+        button.setAttribute('aria-label',button.title)
+        tile.append(open,button)
+        list.append(tile)
+    }
+    controls()
+}
+function filter(){
+    const g=$('#group').value,h=$('#habitat').value,w=$('#when').value
+    const words=$('#query').value.trim().toLowerCase().split(/\s+/)
+    results=cards.filter(c=>(!g||c.group===g)&&(!h||c.places.includes(h))&&(!w||c.activity===w)&&words.every(s=>c.text.includes(s)))
+    page=0
+    paint()
+}
+for(const [i,c] of cards.entries()) {
+    c.number=i
+    c.text=[c.name,c.en,c.latin,c.group,c.family,c.observation,...c.places,...c.features].join(' ').toLowerCase()
+}
+for(const [id,entries] of [['group',data.groups],['habitat',data.places],['when',new Set(cards.map(c=>c.activity))]]){
+    for(const value of entries)$('#'+id).add(new Option(value,value))
+    $('#'+id).onchange=filter
+}
+$('#query').oninput=filter
+$('#reset').onclick=()=>{for(const ctrl of document.querySelectorAll('select,input'))ctrl.value='';filter()}
+function flip(d){page+=d;paint();$('#guide').scrollIntoView()}
+$('#back').onclick=()=>flip(-1)
+$('#next').onclick=()=>flip(1)
+filter()
+</script>
+</body></html>

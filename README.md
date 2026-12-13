@@ -4,13 +4,15 @@
 
 [![日出前的灯塔岛，游戏实景](docs/media/landfall.jpg)](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4)
 
-[下载 Windows 版](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Windows-x64.zip)　·　[观看实机宣传片](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4)　·　[项目介绍](docs/PROJECT.md)　·　[试玩与实测](docs/PLAYTEST.md)
+[下载 Windows 版](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Windows-x64.zip)　·　[观看实机宣传片](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4)　·　[离线图鉴](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Guide.html)　·　[项目介绍](docs/PROJECT.md)　·　[试玩与实测](docs/PLAYTEST.md)
 
 从海葵间探头的小丑鱼，到海床喷口旁的管虫，再到低潮时露出水面的红树根。你可以自己游过去，也可以在图鉴上点选一处观察点，等动物靠近，给它留一条野外记录。
 
 | 可记录的动物 | 海岸植物 | 潜点 | 观察任务 |
 | ---: | ---: | ---: | ---: |
 | [1,000 种](docs/SPECIES_MANIFEST.md) | 12 种 | 12 处 | 18 项 |
+
+若只想认识物种，下载 [OceanWorld-Guide.html](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Guide.html)，用浏览器打开即可离线检索全部 1,012 张观察卡。点击卡片上的加号，可并排比较任意两种生物。
 
 ## 第一次下潜
 

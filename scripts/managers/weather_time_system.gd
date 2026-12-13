@@ -83,6 +83,7 @@ var weather_id := "clear"
 var wind_direction := Vector2(0.86, 0.51)
 var wind_strength := 0.28
 var is_night := false
+var _arrival_grace := 0.0
 ## 文档截图覆盖（`OW_TIME` / `OW_WEATHER`，见 `_apply_capture_overrides`）。
 var capture_time_override := -1.0
 ## 过渡时长（秒）。正常就是 WEATHER_TRANSITION_TIME；QA 可以用 `OW_WEATHER_FADE`
@@ -143,7 +144,14 @@ func bind_marine_life(node: Node) -> void:
 	_publish_period()
 
 
+## Let the player start recording after a guide jump even at dusk or dawn.
+## Waves, lighting and clock continue advancing during this brief grace period.
+func on_guide_arrival() -> void:
+	_arrival_grace = .9
+
+
 func _process(delta: float) -> void:
+	_arrival_grace = maxf(0., _arrival_grace - delta)
 	if capture_time_override >= 0.0:
 		# 文档截图：冻结时钟在指定时刻，长延迟截图也不会漂走。
 		time_of_day = capture_time_override
@@ -165,6 +173,7 @@ func _process(delta: float) -> void:
 # ---------------------------------------------------------------------------
 
 func set_time_of_day(value: float) -> void:
+	_arrival_grace = 0.
 	time_of_day = fposmod(value, 1.0)
 	_elapsed = (time_of_day - start_hour / 24.0) * DAY_LENGTH_SECONDS
 	_apply_everything(true)
@@ -254,7 +263,7 @@ func _param(key: String) -> float:
 
 
 func _apply_everything(force: bool, delta: float = 0.0) -> void:
-	_apply_sun()
+	_apply_sun(force)
 	if _environment != null and _environment.has_method("set_time_of_day"):
 		_environment.set_time_of_day(time_of_day)
 		_apply_fog_modifier()
@@ -309,7 +318,7 @@ func _apply_fog_modifier() -> void:
 	_environment.set_weather_fog(_param("fog"))
 
 
-func _apply_sun() -> void:
+func _apply_sun(force := false) -> void:
 	if _sun == null:
 		return
 	# Angle swept by the sun: 0 at 06:00, +1 at 12:00, 0 at 18:00, -1 at midnight.
@@ -337,9 +346,13 @@ func _apply_sun() -> void:
 		_moon.visible = daylight < 0.25
 
 	var night_now := daylight < 0.28
-	current_is_night = night_now
 	current_time_of_day = time_of_day
 	var twilight := absf(sin(sun_angle)) < 0.26
+	# Recheck on the next 10 Hz update after completion or cancellation. Keep
+	# night-task credit in sync with the animal visible when recording began.
+	if not force and (_arrival_grace > 0. or not LearningSystem.current_scan_target().is_empty()):
+		return
+	current_is_night = night_now
 	if night_now != is_night or twilight != _twilight:
 		_twilight = twilight
 		is_night = night_now

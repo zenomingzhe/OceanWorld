@@ -108,11 +108,28 @@ pwsh -NoProfile -File tools/expedition.ps1 -Plan exports/dive.json -Resolution 1
 
 每一步先执行输入，等 `settle` 帧后再取景。默认固定步长为 30 帧每秒。`tap` 为点按，`press` 在本步内持续按下，`button` 匹配可见按钮，`search` 修改图鉴搜索框。`expect` 校验准星物种 ID，`known` 校验发现总数。`species` 与 `site` 分别走游戏中的物种和潜点导览，`point` 从 0 开始。测量实时帧率请使用 `tools/benchmark.ps1`，序列帧录制会额外占用时间。
 
+### 从任务页自动完成收集
+
+```powershell
+# 首次运行可用 20 次收集检查本地窗口与操作
+pwsh -NoProfile -File tools/playthrough.ps1 -Limit 20
+# 完整运行使用解压出的 Windows 游戏。也可以省略 -Executable，用编辑器运行。
+pwsh -NoProfile -File tools/playthrough.ps1 -Executable '路径/OceanWorld.exe'
+```
+
+这项测试使用正常的图形窗口。脚本创建独立存档并反复打开任务页，点击「完整海洋图鉴」的前往按钮，按 E 后等待游戏中的扫描时间走完。每一步都核对累计收录数量，每 50 次截屏。最后从磁盘读取每种生物的扫描次数和已完成的任务数。游戏按 30 Hz 的固定步长推进，实际运行时间随机器变化。请留出窗口运行，手动输入可能影响结果。
+
+计划、存档、日志和截图放在脚本输出的 `exports/qa/playthrough-*` 目录中。它们与个人存档互相独立。快速验证仍可使用 `tools/selfcheck.ps1 -Tests completion`。
+
 ## 美术与独立版
 
 - 修改动物网格后运行 `tools/selfcheck.ps1` 导入，再运行 `tools/render_guide.ps1` 重绘物种图谱与潜点实景，最后重新导入。图谱顺序由 `assets/species_plates.tres` 记录。
 - 安装与 Godot 编辑器匹配的 Windows 导出模板。将引擎提供的 `LICENSE.txt` 和 `COPYRIGHT.txt` 保存在 Godot 可执行文件旁。运行 `pwsh -NoProfile -File tools/package_windows.ps1`，压缩包会写到 `exports/OceanWorld-Windows-x64.zip`。
 - 安装 Blender 后，从根目录分别运行 `blender --background --factory-startup --python-exit-code 1 --python blender/export_scripts/verify_creatures.py` 和 `blender --background --factory-startup --python-exit-code 1 --python blender/export_scripts/verify_environment.py`，可独立回读 GLB 和源文件。
+
+## 制作离线图鉴
+
+运行 `py -3.12 tools/catalogue/guide.py`。生成器按 `assets/species_plates.tres` 中的 ID 读取图谱位置，核对所有观察卡与图像的位置一一对应。输出的 `exports/OceanWorld-Guide.html` 内嵌四岛截图、动物和植物资料、缩略图与交互脚本。使用浏览器打开文件即可搜索、筛选和对照，无需服务器。重绘游戏图谱或修改资料后请重新生成。
 
 ## 重制宣传片
 

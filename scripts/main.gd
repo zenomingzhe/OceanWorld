@@ -370,6 +370,7 @@ func _visit_species(id: String, chosen := -1, explore := false) -> void:
 
 
 func _show_visit(id: String) -> void:
+	weather.on_guide_arrival()
 	hud.cancel_scan()
 	guide.track(player, marine_life)
 	perception._refresh()

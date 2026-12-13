@@ -1249,6 +1249,23 @@ func _selftest_period() -> void:
 		if node != null and node.visible:
 			visible_at_night += 1
 
+	# A night visitor must not disappear between pressing E and filling the ring.
+	weather.set_time_of_day(6.15/24.)
+	var held := weather.is_night
+	weather.on_guide_arrival()
+	weather.time_of_day = 6.28/24.
+	weather._apply_sun()
+	held = held and weather.is_night
+	LearningSystem.start_scan("gymnothorax_undulatus")
+	weather._arrival_grace = 0.
+	weather._apply_sun()
+	held = held and weather.is_night and WeatherTimeSystem.current_is_night
+	LearningSystem.cancel_scan()
+	weather._apply_sun()
+	held = held and not weather.is_night and not WeatherTimeSystem.current_is_night
+	print("SELFTEST_DAWN result=", "PASS" if held else "FAIL")
+	weather.set_time_of_day(0.0)
+
 	# --- task_night_shift: only night discoveries count ---------------------
 	var original_path := LearningSystem.current_save_path()
 	var save_path := original_path + ".period"

@@ -1,6 +1,6 @@
 # OceanWorld · 群岛自然观察
 
-[下载 Windows 版](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Windows-x64.zip)　·　[66 秒实机宣传片](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4)　·　[键位速查](QUICKSTART.txt)　·　[试玩报告](PLAYTEST.md)
+[下载 Windows 版](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Windows-x64.zip)　·　[66 秒实机宣传片](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4)　·　[下载离线图鉴](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Guide.html)　·　[键位速查](QUICKSTART.txt)　·　[试玩报告](PLAYTEST.md)
 
 ![日环礁，环形沙洲内能看到水下的浅色沙底和暗色斑块](media/atoll.jpg)
 
