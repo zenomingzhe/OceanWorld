@@ -15,7 +15,7 @@ ACTIVITY = dict(diurnal="白天", cathemeral="昼夜", nocturnal="夜间", crepu
 PLACES = dict(coral_reef="珊瑚礁", seagrass_meadow="海草床", rocky_reef="岩礁", deep_sea="深海",
               open_ocean="开阔大洋", kelp_forest="海藻林", sandy_flat="沙地", sponge_garden="海绵花园",
               shallow_lagoon="浅潟湖", polar="极地", estuary="河口", intertidal="潮间带",
-              coastal_land="海岸陆地", tidal_isle="红树潮汐岛", caldera_isle="玄岩火山岛", sunring_atoll="日环礁")
+              coastal_land="海岸陆地", lighthouse_island="灯塔岛", tidal_isle="红树潮汐岛", caldera_isle="玄岩火山岛", sunring_atoll="日环礁")
 FEATURED = ("clownfish", "green_sea_turtle", "manta_ray", "blue_ringed_octopus", "red_mangrove",
             "hammerhead_shark", "moon_jelly", "bottlenose_dolphin", "sea_pig", "hippocampus_bargibanti",
             "hermit_crab", "coconut_crab", "ochre_sea_star", "crown_of_thorns", "pom_anemone",

@@ -115,12 +115,34 @@ func release_for_search(player: PlayerController) -> void:
 	player.set_look(pitch * .74, rad_to_deg(player.rotation.y) + shift)
 
 
+func search_position(id: String, life: MarineLifeManager) -> Vector3:
+	var index := current_number(id) - 1
+	if index < 0 or index >= site_count(id):
+		return Vector3.INF
+	var site: Dictionary = _sites[id][index]
+	return _position(site, life) if site.node.is_visible_in_tree() else Vector3.INF
+
+
+## Turn towards the same individual even if it has swum beyond scanning range.
+## The player must explicitly request travel to change position.
+func aim_from_here(id: String, player: PlayerController, life: MarineLifeManager) -> void:
+	cancel()
+	var offset := search_position(id, life) - player.camera.global_position
+	if not offset.is_finite() or offset.is_zero_approx():
+		return
+	_face(player, offset)
+	if offset.length() <= 55.:
+		_focus = _sites[id][current_number(id) - 1]
+		player.observing = _focus.length < 1.15
+		track(player, life)
+
+
 ## Rank nearby undiscovered subjects by live three-dimensional distance.
-## Keep a diver in the water and a walker on the island whenever possible.
+## Crossing the shoreline or starting the global route is an explicit action.
 func visit_nearby(player: PlayerController, life: MarineLifeManager,
 		terrain: TerrainBuilder, index: RefCounted) -> String:
 	var origin := player.global_position
-	var ashore := origin.y > .5 and not player.is_underwater
+	var ashore := origin.y > .5 and (player.on_gallery or terrain.ground_height_at(origin.x, origin.z) > 0.)
 	var choices := []
 	for id: String in _sites:
 		if LearningSystem.is_discovered(id) or not active(id):
@@ -132,22 +154,18 @@ func visit_nearby(player: PlayerController, life: MarineLifeManager,
 				continue
 			var target := _position(site,life)
 			var distance := origin.distance_to(target)
-			if distance > 125.:
+			if distance > 125. or (target.y > 0.) != ashore:
 				continue
 			var score := distance
-			if (target.y > 0.) != ashore:
-				score += 160.
 			if _local_seen.has(id):
 				score += 310.
 			choices.append({"id":id,"i":i,"score":score})
 	choices.sort_custom(func(a,b): return a.score < b.score)
 	for item: Dictionary in choices:
-		if _local_seen.has(item.id):
-			break
 		if visit_species(item.id,player,life,terrain,index,false,item.i):
 			_local_seen[item.id] = true
 			return item.id
-	return visit(player,life,terrain,index)
+	return ""
 
 
 func visit(player: PlayerController, life: MarineLifeManager, terrain: TerrainBuilder,
@@ -347,5 +365,9 @@ func track(player: PlayerController, life: MarineLifeManager) -> void:
 		var extent := .91 if upright else .73
 		var angular_size := 2.0 * atan(extent * float(_focus.length) / maxf(.3, offset.length()))
 		player.observation_fov = clampf(rad_to_deg(angular_size), 1.6, 61. if upright else 24.)
+	_face(player, offset)
+
+
+func _face(player: PlayerController, offset: Vector3) -> void:
 	var direction := offset.normalized()
 	player.set_look(rad_to_deg(asin(direction.y)), rad_to_deg(atan2(-direction.x, -direction.z)))

@@ -170,6 +170,18 @@ func _selftest_navigation() -> void:
 	if island != null:
 		await _click_control(island)
 	var landed := not get_tree().paused and terrain.get_habitat_at(player.global_position) == "lighthouse_island"
+	var beach := player.global_position
+	var shore_id := guide.visit_nearby(player, marine_life, terrain, game.perception.habitats)
+	game.perception._refresh()
+	landed = landed and shore_id == "coconut_palm" and game.perception.target_species_id() == shore_id
+	# The local tour cannot silently become a full tour when its radius is empty.
+	var empty_water := Vector3(3000., -8., 3000.)
+	player.global_position = empty_water
+	var exhausted := guide.visit_nearby(player, marine_life, terrain, game.perception.habitats)
+	landed = landed and exhausted.is_empty() and player.global_position == empty_water
+	guide.cancel()
+	player.move_to_dive_site(beach)
+	print("LOCAL_TOUR shore=", shore_id, " empty=", exhausted.is_empty(), " stayed=", landed)
 	_send_key(KEY_H, true)
 	await get_tree().process_frame
 	_send_key(KEY_H, false)
@@ -195,13 +207,32 @@ func _selftest_navigation() -> void:
 	var hunt: bool = not get_tree().paused and game.hud.seeking == "green_sea_turtle" \
 		and guide.focused_id().is_empty() and not player.observing
 	var point := guide.current_number("green_sea_turtle")
+	player.global_position.x += 2.
+	var before_aim := player.global_position
 	_send_key(KEY_G, true)
 	await get_tree().process_frame
 	_send_key(KEY_G, false)
 	await get_tree().process_frame
-	hunt = hunt and guide.focused_id() == "green_sea_turtle" and game.hud.seeking == "" \
-		and point == guide.current_number("green_sea_turtle")
-	print("SELFTEST_SEARCH site=", point, " result=", "PASS" if hunt else "FAIL")
+	hunt = hunt and guide.focused_id() == "green_sea_turtle" and game.hud.seeking == "green_sea_turtle" \
+		and point == guide.current_number("green_sea_turtle") and player.global_position.distance_to(before_aim) < .1 \
+		and game.perception.target_species_id() == "green_sea_turtle"
+	print("SEARCH_AIM acquired=", hunt, " focus=", guide.focused_id(), " target=", game.perception.target_species_id(),
+		" seeking=", hud.seeking, " moved=", player.global_position.distance_to(before_aim))
+	# A swimming turtle turns. An explicit return must frame the same animal
+	# from a clear vantage at this site, which can move with its heading.
+	player.global_position.x += 12.
+	_send_key(KEY_SHIFT, true)
+	await get_tree().process_frame
+	_send_key(KEY_G, true)
+	await get_tree().process_frame
+	_send_key(KEY_G, false)
+	_send_key(KEY_SHIFT, false)
+	await get_tree().process_frame
+	var range_to_subject := player.camera.global_position.distance_to(guide.search_position("green_sea_turtle", marine_life))
+	hunt = hunt and hud.seeking == "" and guide.current_number("green_sea_turtle") == point \
+		and guide.focused_id() == "green_sea_turtle" and game.perception.target_species_id() == "green_sea_turtle" \
+		and range_to_subject < 5.
+	print("SELFTEST_SEARCH site=", point, " distance=", range_to_subject, " result=", "PASS" if hunt else "FAIL")
 	var ok := misses.is_empty() and menu_ok and switched and tapped and clicked and map_ok and landed and route_ok and hunt
 	print("SELFTEST_NAVIGATION menu=%s switch=%s key=%s mouse=%s chart=%s island=%s result=%s"
 		% [menu_ok, switched, tapped, clicked, map_ok, landed, "PASS" if ok else "FAIL"])
@@ -499,7 +530,9 @@ func _selftest_survey() -> void:
 				var wrong: Array = q.options.duplicate()
 				wrong.erase(q.correct)
 				codex._review._choose(wrong.front())
-				ok = ok and LearningSystem.reviewed_count() == 0
+				codex._review._choose(wrong.front())
+				ok = ok and LearningSystem.reviewed_count() == 0 and q.hint != q.explanation
+				ok = ok and not codex._review._feedback.text.contains("共生细菌")
 				codex._review._choose(q.correct)
 				codex._review._choose(q.correct)
 				ok = ok and LearningSystem.quiz_stats.asked == 2
@@ -1113,6 +1146,12 @@ func _selftest_ui() -> void:
 	codex._refresh_species_grid()
 	library_ok = library_ok and codex._matches.has(id) and not codex._matches.has(CreatureDatabase.species_ids[-1])
 	codex._progress_filter = 0
+	codex._select_species("giant_squid")
+	codex._on_search_text_changed("抹香鲸")
+	await get_tree().create_timer(.35).timeout
+	library_ok = library_ok and codex._selected_species == "sperm_whale" and codex._matches.has("giant_squid")
+	for query: String in ["椰", "椰子", "COCONUT PALM", "Cocos nucifera", "coconut_palm"]:
+		library_ok = library_ok and CreatureDatabase.search(query, 1) == PackedStringArray(["coconut_palm"])
 	codex._on_search_text_changed("no_such_species_123")
 	await get_tree().create_timer(0.35).timeout
 	library_ok = library_ok and codex._grid.get_child_count() == 0 and codex._preview == null
@@ -1194,6 +1233,11 @@ func _selftest_quiz() -> void:
 			if correct < 0 or correct >= 4 or answers.size() != 4 or unique.size() != 4:
 				ok = false
 				continue
+			ok = ok and String(question.explain).contains(answers[correct])
+			if id == "clownfish" and template.answer_field == "diet":
+				ok = ok and "浮游动物" in question.explain and "底栖藻类" in question.explain
+			if id == "giant_tubeworm" and template.answer_field == "habitat":
+				ok = ok and "1900" in question.explain and "压缩" in question.explain
 			if template.answer_field == "habitat":
 				var habitats: Array = CreatureDatabase.get_species(id).habitat
 				for index in range(habitats.size()):
@@ -1211,7 +1255,7 @@ func _selftest_quiz() -> void:
 	var tubes := LearningSystem.QuizGenerator.generate(8, {"giant_tubeworm":true}, true)
 	ok = ok and not tubes.is_empty() and tubes[0].template_id == "habitat_type"
 	for item: Dictionary in first:
-		ok = ok and item.species_id == "clownfish" and String(item.explain).contains("Amphiprion ocellaris")
+		ok = ok and item.species_id == "clownfish" and String(item.explain).contains("眼斑双锯鱼")
 	var challenge := LearningSystem.QuizGenerator.generate(8,{},false)
 	var categories := {}
 	for item: Dictionary in challenge:

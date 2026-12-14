@@ -599,31 +599,56 @@ func display_name(id: String) -> String:
 	return String(entry["name_zh"]) if SettingsManager.is_chinese() else String(entry.get("name_en", id))
 
 
-## Full-text search across name / latin / taxonomy / features. Returns matching ids.
+## Rank names ahead of mentions in field notes. Apply the limit only after
+## ranking, so correspondence in an earlier species' diet cannot hide a hit.
 func search(query: String, limit: int = 60, group: String = "") -> PackedStringArray:
-	var results := PackedStringArray()
+	if limit <= 0:
+		return PackedStringArray()
 	var needle := query.strip_edges().to_lower()
 	var candidates := catalogue_ids() if group.is_empty() else PackedStringArray(ids_in_group(group))
 	if needle.is_empty():
-		return candidates.duplicate()
+		return candidates.slice(0, limit)
+	var exact := PackedStringArray()
+	var prefixes := {}
+	var contains := PackedStringArray()
+	var related := PackedStringArray()
 	for id: String in candidates:
-		if results.size() >= limit:
-			break
-		if _matches(id, needle):
-			results.append(id)
-	return results
+		var entry: Dictionary = species[id]
+		var shortest := 0
+		var partial := false
+		for key in ["name_zh", "name_en", "name_latin", "id"]:
+			var term := String(entry.get(key, "")).to_lower()
+			if term == needle:
+				shortest = -1
+				break
+			if term.begins_with(needle) and (shortest == 0 or term.length() < shortest):
+				shortest = term.length()
+			partial = partial or term.contains(needle)
+		if shortest == -1:
+			exact.append(id)
+		elif shortest > 0:
+			prefixes.get_or_add(shortest, []).append(id)
+		elif partial:
+			contains.append(id)
+		elif _matches_notes(entry, needle):
+			related.append(id)
+	var lengths := prefixes.keys()
+	lengths.sort()
+	for length: int in lengths:
+		exact.append_array(PackedStringArray(prefixes[length]))
+	exact.append_array(contains)
+	exact.append_array(related)
+	return exact.slice(0, limit)
 
 
-func _matches(id: String, needle: String) -> bool:
-	var entry: Dictionary = species[id]
+func _matches_notes(entry: Dictionary, needle: String) -> bool:
 	if group_label(entry.group).to_lower().contains(needle):
 		return true
 	for habitat: String in entry.habitat:
 		if habitat_label(habitat).to_lower().contains(needle):
 			return true
-	for key: String in ["id", "name_zh", "name_en", "name_latin", "group"]:
-		if String(entry.get(key, "")).to_lower().contains(needle):
-			return true
+	if String(entry.group).to_lower().contains(needle):
+		return true
 	var taxonomy: Dictionary = entry.get("taxonomy", {})
 	for key: Variant in taxonomy.values():
 		if String(key).to_lower().contains(needle):

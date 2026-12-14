@@ -147,7 +147,7 @@ func _build_shell() -> void:
 		_search_timer.one_shot = true
 		_search_timer.wait_time = SEARCH_DEBOUNCE
 		_search_timer.process_mode = Node.PROCESS_MODE_ALWAYS
-		_search_timer.timeout.connect(_refresh_species_grid)
+		_search_timer.timeout.connect(_refresh_species_grid.bind(true))
 		add_child(_search_timer)
 
 
@@ -407,8 +407,16 @@ func _build_sites_page() -> void:
 		row.add_child(inset)
 
 
-func _request_visit() -> void:
-	if _visit_button != null and _visit_button.visible and not _visit_button.disabled:
+func _request_visit(explore := false) -> void:
+	# A quick click or Enter can arrive before the search debounce expires.
+	if not _search_timer.is_stopped():
+		_search_timer.stop()
+		_refresh_species_grid(true)
+	if _visit_button == null or not _visit_button.visible or _visit_button.disabled:
+		return
+	if explore:
+		search_area_requested.emit(_selected_species)
+	else:
 		visit_requested.emit(_selected_species, -1)
 
 
@@ -466,6 +474,7 @@ func _build_library_page() -> void:
 	_search_edit.clear_button_enabled = true
 	_search_edit.text = _search_text
 	_search_edit.text_changed.connect(_on_search_text_changed)
+	_search_edit.text_submitted.connect(func(_value: String) -> void: _request_visit())
 	left.add_child(_search_edit)
 	left.add_child(UITheme.hsep())
 
@@ -538,9 +547,10 @@ func _build_library_page() -> void:
 	right.add_child(travel)
 	_visit_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	travel.add_child(_visit_button)
-	_search_area = UITheme.button("", func() -> void: search_area_requested.emit(_selected_species), 114)
+	_search_area = UITheme.button("", _request_visit.bind(true), 114)
 	_search_area.name = "FindInArea"
-	_search_area.tooltip_text = SettingsManager.tr2("只前往附近，自己寻找目标。按 G 可重新对准。", "Arrive nearby without tracking or labels. Use the tour key to focus.")
+	_search_area.tooltip_text = SettingsManager.tr2("抵达附近后，按 %s 原地对准，%s+%s 返回观察点。", "Arrive nearby. %s aims in place, %s+%s returns to the site.") % [
+		InputBindings.key_label("guide_next"), InputBindings.key_label("sprint"), InputBindings.key_label("guide_next")]
 	travel.add_child(_search_area)
 	var detail_scroll := ScrollContainer.new()
 	detail_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -576,10 +586,10 @@ func _on_search_text_changed(text: String) -> void:
 	if _search_timer != null:
 		_search_timer.start()
 	else:
-		_refresh_species_grid()
+		_refresh_species_grid(true)
 
 
-func _refresh_species_grid() -> void:
+func _refresh_species_grid(new_query := false) -> void:
 	if _grid == null:
 		return
 	var ids := CreatureDatabase.search(_search_text, CreatureDatabase.catalogue_count(), _group_filter)
@@ -597,6 +607,8 @@ func _refresh_species_grid() -> void:
 		if known:
 			unlocked += 1
 	ids = _matches
+	if new_query and not _search_text.strip_edges().is_empty() and not ids.is_empty() and _selected_species != ids[0]:
+		_selected_species = ""
 	_grid_first = -1
 	_grid_track.custom_minimum_size.y = maxf(0., ceilf(ids.size()/3.) * ROW_STEP - 8.)
 	_grid_view.scroll_vertical = 0

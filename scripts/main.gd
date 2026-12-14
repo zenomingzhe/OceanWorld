@@ -206,7 +206,7 @@ func _spawn_ui() -> void:
 	codex.search_area_requested.connect(func(id: String) -> void: _visit_species(id, -1, true))
 	codex.site_requested.connect(_visit_site)
 	add_child(codex)
-	codex.next_visit_requested.connect(_guided_visit)
+	codex.next_visit_requested.connect(_guided_visit.bind(true))
 	codex.closed.connect(_refresh_modal_state)
 	codex.opened.connect(_refresh_modal_state)
 
@@ -333,6 +333,8 @@ func _process(_delta: float) -> void:
 	player.lamp_subject_distance = perception.current_target.get("distance", INF)
 	guide.track(player, marine_life)
 	hud.guided = not guide.focused_id().is_empty()
+	if not hud.seeking.is_empty():
+		hud.search_target = guide.search_position(hud.seeking, marine_life)
 
 
 func _guided_visit(local := false) -> String:
@@ -340,6 +342,8 @@ func _guided_visit(local := false) -> String:
 		else guide.visit(player, marine_life, terrain, perception.habitats)
 	if not id.is_empty():
 		_show_visit(id)
+	elif local:
+		hud.no_local_subjects()
 	return id
 
 
@@ -417,7 +421,17 @@ func _unhandled_input(event: InputEvent) -> void:
 		hud.request_scan()
 	elif event.is_action_pressed("guide_next"):
 		if not hud.seeking.is_empty():
-			_visit_species(hud.seeking, guide.current_number(hud.seeking) - 1)
+			if Input.is_key_pressed(KEY_CTRL):
+				guide.cancel()
+				hud.seeking = ""
+			elif Input.is_action_pressed("sprint"):
+				_visit_species(hud.seeking, guide.current_number(hud.seeking) - 1)
+			else:
+				guide.aim_from_here(hud.seeking, player, marine_life)
+				perception._refresh()
+				if perception.target_species_id() != hud.seeking:
+					guide.cancel()
+					hud.prompt_approach()
 		elif Input.is_action_pressed("sprint"):
 			var id := guide.focused_id()
 			if id.is_empty():

@@ -83,7 +83,7 @@ func _build() -> void:
 		_box.add_child(button)
 		_answer_buttons.append(button)
 
-	_feedback = UITheme.label("", UITheme.FONT_SMALL, UITheme.TEXT_DIM)
+	_feedback = UITheme.label("", UITheme.FONT_BODY, UITheme.TEXT_DIM)
 	_feedback.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_feedback.custom_minimum_size = Vector2(0, 46)
 	_box.add_child(_feedback)

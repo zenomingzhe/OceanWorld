@@ -1,6 +1,6 @@
 # OceanWorld · 群岛自然观察
 
-[下载 Windows 版](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Windows-x64.zip)　·　[66 秒实机宣传片](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4)　·　[下载离线图鉴](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Guide.html)　·　[键位速查](QUICKSTART.txt)　·　[试玩报告](PLAYTEST.md)
+[下载 Windows 版](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.1/OceanWorld-Windows-x64.zip)　·　[66 秒实机宣传片](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld.mp4)　·　[下载离线图鉴](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.1/OceanWorld-Guide.html)　·　[键位速查](QUICKSTART.txt)　·　[试玩报告](PLAYTEST.md)
 
 ![日环礁，环形沙洲内能看到水下的浅色沙底和暗色斑块](media/atoll.jpg)
 
@@ -15,7 +15,7 @@ OceanWorld 是一款以简体中文为主的离线单人游戏。四座岛、十
 | ![在海葵边扫描眼斑双锯鱼](media/scan.jpg) | ![旋转模型，回想刚才观察到的环境](media/study.jpg) |
 | 按 **T**，从「初次接触」出发。对准眼斑双锯鱼，点一下 **E** 或鼠标左键。 | 按 **R**，转动模型，想一想刚才鱼的周围有什么。答错后可以沿提示再找一次。 |
 
-**G** 会优先找附近的生物。**Shift + G** 带你去另一个地点看同一种生物。想去更远处，按 **Ctrl + G**。按 **Tab**，按名称搜索或筛出未收录的条目。选择「自己找」后，游戏把你带到目标附近并隐藏引线标签，镜头由你控制。找不到时按 **G** 会移动到该物种的观察点并重新对准。按 **K** 可以只复习自己见过的生物，也可以主动选择全图鉴挑战。
+**G** 会优先找附近的生物。**Shift + G** 带你去另一个地点看同一种生物。想去更远处，按 **Ctrl + G**。按 **Tab**，按名称搜索或筛出未收录的条目。选择「自己找」后，游戏把你带到目标附近并隐藏引线标签，镜头由你控制。左下角会持续显示方向和距离。按 **G** 原地对准，按 **Shift + G** 返回观察点，按 **Ctrl + G** 结束寻找。按 **K** 可以只复习自己见过的生物，也可以主动选择全图鉴挑战。
 
 ![卷尾缠住柳珊瑚的豆丁海马](media/pygmy.jpg)
 
@@ -23,7 +23,7 @@ OceanWorld 是一款以简体中文为主的离线单人游戏。四座岛、十
 
 ## 带着观察记录离开游戏
 
-用浏览器打开[离线图鉴](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.0/OceanWorld-Guide.html)。搜索「豆丁海马」，点击卡片右上角的加号。再搜索「叶海龙」并选中它，打开「对照观察」，看看两种鱼各自怎样隐藏身体。
+用浏览器打开[离线图鉴](https://github.com/zenomingzhe/OceanWorld/releases/download/v1.1.1/OceanWorld-Guide.html)。搜索「豆丁海马」，点击卡片右上角的加号。再搜索「叶海龙」并选中它，打开「对照观察」，看看两种鱼各自怎样隐藏身体。
 
 想规划下一次潜水，可以展开「我的观察进度」，选择游戏存档 `oceanworld_save.json`。在文件选择框输入 `%APPDATA%\Godot\app_userdata`，进入以 OceanWorld 开头的目录。选择「未收录」和「珊瑚礁」就能看到下次可以寻找的生物。页面只在本机读取文件，刷新即清除。新的游戏进度需要重新选择文件。
 
@@ -39,7 +39,7 @@ OceanWorld 是一款以简体中文为主的离线单人游戏。四座岛、十
 
 | ![灯塔岛](media/landfall.jpg) | ![玄岩火山岛](media/volcano.jpg) |
 | --- | --- |
-| **灯塔岛**　按 **I** 上岛，沿坡走到塔门再按 **I**。沿栏杆移动，从塔顶辨认海岸线。 | **玄岩火山岛**　从海上看破口和火山壁，靠岸后找深色柱状岩，比较岩岸和沙滩上的植被。 |
+| **灯塔岛**　按 **I** 上岛，抬头找步道右侧的椰果，记录椰树后沿坡走到塔门再按 **I**。沿栏杆移动，从塔顶辨认海岸线。 | **玄岩火山岛**　从海上看破口和火山壁，靠岸后找深色柱状岩，比较岩岸和沙滩上的植被。 |
 | ![红树潮汐岛](media/tidal.jpg) | ![日环礁](media/atoll.jpg) |
 | **红树潮汐岛**　沿水道找弓形的红树支柱根。这里的植物也能扫描、收录和复习。 | **日环礁**　从外海看环形沙洲，再走进潟湖。用 **M** 切换小地图范围，对比内外侧水深。 |
 

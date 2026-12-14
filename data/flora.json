@@ -140,6 +140,7 @@
     "observation_zh": "抬头寻找叶柄基部的椰果。",
     "fact": "椰果的纤维层包裹着坚硬的内果皮，可以随海水漂浮传播。",
     "habitat": [
+      "lighthouse_island",
       "sunring_atoll",
       "tidal_isle",
       "caldera_isle"

@@ -6,6 +6,8 @@ const QUESTIONS := {
 	"crown_of_thorns": ["棘冠海星爬过活珊瑚后，为什么可能留下一道白色痕迹？", "珊瑚虫被消化，露出骨骼", "管足在珊瑚上分泌白色沙粒", "背上的长棘会脱落并铺满珊瑚"],
 	"ochre_sea_star": ["赭色海星用什么抓住贻贝？", "腕下成列的管足", "背面的短棘", "中央的筛板"],
 	"hippocampus_bargibanti": ["豆丁海马的红色疣突为什么不容易被发现？", "很像周围的珊瑚虫", "能变成透明的鳞片", "平时全埋在海沙中"],
+	"whale_shark": ["两次遇见的鲸鲨是不是同一条，可以比对什么？", "身上的斑点图案", "张嘴的幅度", "尾鳍摆动的快慢"],
+	"lionfish": ["狮子鱼捕食时，怎样把小鱼逼进角落？", "张开宽大的胸鳍", "用尾鳍拍打沙地", "收起胸鳍贴底滑行"],
 	"clownfish": ["在礁区，什么能给这条小丑鱼提供庇护？", "海葵的触手", "海龟的背甲", "海胆的棘"],
 	"blue_tang": ["遇到危险时，蓝吊会游向哪里躲藏？", "珊瑚枝之间", "沙地深处", "水面浮藻上"],
 	"copperband_butterflyfish": ["那根细长的吻适合怎样取食？", "伸进狭缝寻找小动物", "在水面滤食浮游生物", "咬碎厚实的贝壳"],
@@ -45,6 +47,14 @@ const QUESTIONS := {
 	"bubblegum_coral": ["扇形枝条如何帮助珊瑚虫取食？", "从水流中捕获颗粒", "在沙中掘洞找食物", "夹碎大型贝壳"],
 	"warty_octopus": ["研究人员追踪的雌性连续护卵多久？", "约四年半", "约四小时", "约四天"],
 }
+const FIRST_HINTS := {
+	"clownfish": "观察小丑鱼身边柔软、随水流摆动的部分。哪种动物有这样的结构？",
+	"giant_tubeworm": "热液区没有阳光。想想谁能利用喷口附近的化学物质。",
+	"coconut_palm": "想象一个成熟的椰果落进海水里，海流会带它去哪儿？",
+	"whale_shark": "留意它换方向游动时，身体上哪些细节始终保持不变。",
+	"lionfish": "从正面看，身体两侧有哪些部位展开后像扇子？",
+}
+var _tried := {}
 var question := {}
 var _id := ""
 var _feedback: Label
@@ -59,7 +69,7 @@ static func make_question(id: String) -> Dictionary:
 	if QUESTIONS.has(id):
 		var parts: Array = QUESTIONS[id]
 		prompt = parts[0]
-		var fact := 1 if id == "leafy_seadragon" else 0
+		var fact := 1 if id in ["leafy_seadragon", "whale_shark", "lionfish"] else 0
 		clue = entry.fun_facts[fact]
 		options = parts.slice(1)
 	else:
@@ -79,8 +89,11 @@ static func make_question(id: String) -> Dictionary:
 				break
 	var correct: String = options.front()
 	options.shuffle()
+	var hint: String = FIRST_HINTS.get(id, entry.get("observation_zh", ""))
+	if hint.is_empty() or hint.contains(correct) or hint == clue:
+		hint = SettingsManager.tr2("转动模型，对照刚才的知识卡再选一次。", "Rotate the model and recall its card.")
 	return {"prompt": prompt, "options": options, "correct": correct,
-		"hint": clue, "explanation": clue if QUESTIONS.has(id) or entry.fun_facts.is_empty() else entry.fun_facts[0]}
+		"hint": hint, "explanation": clue if QUESTIONS.has(id) or entry.fun_facts.is_empty() else entry.fun_facts[0]}
 
 
 func setup(id: String) -> void:
@@ -103,17 +116,23 @@ func setup(id: String) -> void:
 
 
 func _choose(option: String) -> void:
-	if _answered or not question.options.has(option):
+	if _answered or _tried.has(option) or not question.options.has(option):
 		return
+	_tried[option] = true
 	var correct: bool = option == question.correct
 	LearningSystem.submit_review(_id, correct)
 	for button in get_children():
 		if button is Button and (correct or button.text == option):
 			button.disabled = true
+			if button.text == option:
+				button.add_theme_color_override("font_disabled_color", UITheme.accent_color() if correct else UITheme.error_color())
 	if correct:
 		_answered = true
 		_feedback.add_theme_color_override("font_color", UITheme.ACCENT)
 		_feedback.text = SettingsManager.tr2("答对了！", "Correct! ") + question.explanation
 		_feedback.text += SettingsManager.tr2("\n已复习 %d 种", "\nReviewed %d species") % LearningSystem.reviewed_count()
 	else:
-		_feedback.text = SettingsManager.tr2("再看一眼。", "Take another look. ") + question.hint
+		if _tried.size() == 1:
+			_feedback.text = SettingsManager.tr2("再看一眼。", "Take another look. ") + question.hint
+		else:
+			_feedback.text = SettingsManager.tr2("再试一次。", "One more try. ") + question.explanation

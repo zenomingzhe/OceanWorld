@@ -4,6 +4,7 @@ extends RefCounted
 
 const OPTIONS := 4
 static var _labels := {}
+static var _foods: Dictionary = {}
 
 
 static func reset() -> void:
@@ -118,11 +119,10 @@ static func build_question(template: Dictionary, species_id: String) -> Dictiona
 	var name := CreatureDatabase.display_name(species_id)
 	var locale := "zh" if SettingsManager.is_chinese() else "en"
 	var clue := String(template.get("explain_" + locale, "")).replace("{name}", name)
-	if locale == "zh" and not entry.features.is_empty():
-		var tip := String(entry.get("observation_zh",""))
-		clue = "%s（%s）　%s" % [name, entry.name_latin, entry.features[0]]
-		if not tip.is_empty():
-			clue += "\n" + tip
+	if locale == "zh":
+		clue = _explain_zh(entry, field, correct)
+	else:
+		clue = "%s • %s. %s" % [name, correct, clue]
 	return {
 		"question": String(template["question_" + locale]).replace("{name}", name),
 		"answers": answers,
@@ -131,6 +131,54 @@ static func build_question(template: Dictionary, species_id: String) -> Dictiona
 		"explain": clue,
 		"template_id": template["id"],
 	}
+
+
+## Use the same field and scope as the question. The world compresses deep sites
+## and some records have no verified range, so game locations and depths differ.
+static func _explain_zh(entry: Dictionary, field: String, answer: String) -> String:
+	var name: String = entry.name_zh
+	match field:
+		"habitat":
+			var places := PackedStringArray()
+			for id: String in entry.habitat:
+				places.append(CreatureDatabase.habitat_label(id))
+			var location := "游戏里可以在%s找到%s。" % ["、".join(places), name]
+			if entry.group == "coastal_flora":
+				return location + entry.observation_zh
+			if entry.get("depth_estimate", false):
+				return location
+			if entry.id in ["mudskipper", "coconut_crab", "hermit_crab"]:
+				return location + CreatureDatabase.depth_label(entry) + "。"
+			var depth := "图鉴记录的栖深为 %s。" % CreatureDatabase.depth_label(entry)
+			return location + depth + ("游戏中的深海经过压缩。" if entry.depth_range_m[1] > 70 else "")
+		"diet":
+			if entry.diet == "symbiotic":
+				return "%s依靠%s。%s" % [name, answer, entry.fun_facts[0]]
+			if _foods.is_empty():
+				_foods = JSON.parse_string(FileAccess.get_file_as_string("res://data/prey_glossary.json")).glossary
+			var menu := PackedStringArray()
+			for food: String in entry.prey:
+				menu.append(CreatureDatabase.display_name(food) if CreatureDatabase.has_species(food) else _foods.get(food, food))
+			return "%s的食物包括%s。图鉴将它归为%s。" % [name, "、".join(menu), answer]
+		"activity":
+			var time: String = {"diurnal":"白天", "nocturnal":"夜间", "crepuscular":"日出或日落前后",
+				"cathemeral":"白天和夜间"}[entry.activity]
+			return "%s的活动节律为%s。可以在%s去它的生境观察。" % [name, answer, time]
+		"social":
+			var pattern: String = {"solitary":"通常单独活动", "pair_or_small_group":"常成对或与少数同伴一起活动",
+				"school":"多个个体一起活动，留意它们转向时的队形", "large_herd":"许多个体聚在一起活动",
+				"colony":"许多个体聚在一起，附着在基底上"}[entry.social]
+			return "%s属于%s类型，%s。" % [name, answer, pattern]
+		"group":
+			return "%s属于%s。查图鉴时，可以用科名 %s 找到它的近亲。" % [name, answer, entry.taxonomy.family]
+		"iucn":
+			var note := "等级反映灭绝风险，在游戏里看到的数量不能用来判断等级。"
+			if entry.iucn == "NE":
+				note = "这个标记表示还没有评估结果。"
+			return "图鉴中%s的标记是 %s（%s）。%s" % [name, entry.iucn, answer, note]
+		"name_latin":
+			return "%s的学名是 %s。开头的 %s 是属名。" % [name, answer, entry.taxonomy.genus]
+	return answer
 
 
 static func _answer_label(label_fn: String, value: String, entry: Dictionary) -> String:

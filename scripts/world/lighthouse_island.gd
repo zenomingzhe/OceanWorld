@@ -59,6 +59,10 @@ func decorate(terrain: Node3D, centre: Vector3) -> void:
 	_surface.begin(Mesh.PRIMITIVE_TRIANGLES)
 	_tower(TOWER + Vector3.UP * 10.5)
 	# Leave an open trail between the landing and the tower.
+	# Reserve the first specimen beside the sandy path before scattering rocks.
+	var trail_tree := Vector3(4.6, 0., LANDING.z - 17.)
+	trail_tree.y = terrain.ground_height_at(centre.x + trail_tree.x, centre.z + trail_tree.z)
+	var trail_free: bool = terrain.seabed.reserve(Vector2(centre.x + trail_tree.x, centre.z + trail_tree.z), 3.4)
 	var shrubs: Array[Transform3D] = []
 	for i in 762:
 		var x := _rng.randf_range(-59, 59) * LAND_SCALE
@@ -74,13 +78,15 @@ func decorate(terrain: Node3D, centre: Vector3) -> void:
 		if not terrain.seabed.reserve(Vector2(centre.x + x, centre.z + z), radius):
 			continue
 		if palm:
-			_palm(p, _rng.randf_range(5.0, 9.2))
+			_palm(terrain, p, _rng.randf_range(5.0, 9.2))
 		elif y < 1.35 or i % 4 == 0:
 			var stone := Color("#756a60").lerp(Color("#c0ad90"), _rng.randf())
 			_stone(p, radius, stone)
 			_collider(p + Vector3.UP * radius * 0.28, radius * 0.74, radius * 1.32)
 		else:
 			shrubs.append(_plant_pose(p, radius))
+	if trail_free:
+		_palm(terrain, trail_tree, 5.6)
 	var material := ShaderMaterial.new()
 	material.shader = preload("res://shaders/coastal.gdshader")
 	material.set_shader_parameter("bark", preload("res://assets/surfaces/bark_brown_01_albedo.jpg"))
@@ -430,7 +436,7 @@ func _shrub() -> void:
 				_tri(fold,end,wing,green)
 
 
-func _palm(p: Vector3, size: float) -> void:
+func _palm(terrain: Node3D, p: Vector3, size: float) -> void:
 	_kind = TRUNK
 	var lean := Vector3.RIGHT.rotated(Vector3.UP, _rng.randf() * TAU) * size * _scatter.randf_range(.12,.38)
 	var crown := p - Vector3.UP * .65
@@ -440,7 +446,14 @@ func _palm(p: Vector3, size: float) -> void:
 		_frustum(crown,next,.28 - t*.11+.18*exp(-t*21.),.25-t*.11,Color("#99816c"),10)
 		crown = next
 	_collider(p+lean*.19+Vector3.UP*1.35,.31,3.6)
+	# Register the actual leaning crown, not the foot of the trunk.
+	terrain.flora.append({"id": "coconut_palm", "position": _body.to_global(crown),
+		"length": size, "island": "lighthouse_island"})
 	_kind = LEAF
+	for i in 5:
+		var fruit := crown + Vector3.RIGHT.rotated(Vector3.UP, 1.257*i)*.25 - Vector3.UP*(.27 + .11*(i%2))
+		_frustum(fruit - Vector3.UP*.17, fruit, .045, .13, Color("#909445"), 7)
+		_frustum(fruit, fruit + Vector3.UP*.19, .13, .046, Color("#778237"), 7)
 	for i in 16:
 		var forward := Vector3.RIGHT.rotated(Vector3.UP, i*2.4+lean.z)
 		var side := forward.cross(Vector3.UP)

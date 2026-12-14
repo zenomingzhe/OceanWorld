@@ -48,8 +48,9 @@ func _ready() -> void:
 	_bar.anchor_bottom = 1.
 	track.add_child(_bar)
 	_status = _line("",21,Color("#e0f7f8"),.79)
-	_line(SettingsManager.tr2("按 G 开始导览    ·    对准生物，点一下左键记录",
-		"Press G for a guided visit. Aim and click to record a sighting."),20,Color("#c5d6d8"),.897)
+	_line(SettingsManager.tr2("%s 初次接触    ·    对准生物，点一下左键记录    ·    %s 随堂题",
+		"%s First encounter    ·    Aim and click to record    ·    %s Review") % [
+		InputBindings.key_label("toggle_tasks"), InputBindings.key_label("review_species")],20,Color("#c5d6d8"),.897)
 
 
 func _line(body: String, pt: int, tint: Color, y: float) -> Label:

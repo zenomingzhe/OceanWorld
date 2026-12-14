@@ -8,6 +8,7 @@ const HabitatIndex := preload("res://scripts/world/habitat_index.gd")
 var _overlay: Control
 var guided := false
 var seeking := ""
+var search_target := Vector3.INF
 var last_observation := ""
 const WORLD_INFO_INTERVAL := 0.15
 
@@ -268,6 +269,38 @@ func _build_hint_bar() -> void:
 	_root.add_child(_hint_bar)
 
 
+func _search_hint() -> void:
+	_hint_place = -1
+	var name_text := CreatureDatabase.display_name(seeking)
+	if not search_target.is_finite():
+		_hint_label.text = SettingsManager.tr2("%s 暂未出没    Ctrl+%s 结束寻找", "%s inactive    Ctrl+%s End search") % [
+			name_text, InputBindings.key_label("guide_next")]
+		return
+	# Another member of the same species may already be under the reticle.
+	var matched: bool = perception.target_species_id() == seeking
+	var target: Vector3 = perception.current_target.position if matched else search_target
+	var offset: Vector3 = target - player.camera.global_position
+	var view: Vector3 = player.camera.global_basis.inverse() * offset.normalized()
+	var angle := atan2(view.x, -view.z)
+	var bearing := SettingsManager.tr2("前方", "Ahead")
+	if absf(angle) > 2.55:
+		bearing = SettingsManager.tr2("身后", "Behind")
+	elif absf(angle) > .11:
+		bearing = SettingsManager.tr2("右", "Right") if angle > 0 else SettingsManager.tr2("左", "Left")
+	if absf(view.y) > .10 and absf(angle) < 1.5:
+		if absf(angle) <= .11:
+			bearing = SettingsManager.tr2("上方", "Up") if view.y > 0 else SettingsManager.tr2("下方", "Down")
+		else:
+			bearing += SettingsManager.tr2("上方", " / up") if view.y > 0 else SettingsManager.tr2("下方", " / down")
+	var guide_key := InputBindings.key_label("guide_next")
+	var action := SettingsManager.tr2("%s 原地对准", "%s Aim here") % guide_key
+	if matched:
+		action = SettingsManager.tr2("%s 记录", "%s Record") % InputBindings.key_label("scan")
+	_hint_label.text = SettingsManager.tr2("%s   %s %.1f m    %s    %s+%s 返回观察点    Ctrl+%s 结束寻找",
+		"%s   %s %.1f m    %s    %s+%s Return    Ctrl+%s Cancel") % [
+		name_text, bearing, offset.length(), action, InputBindings.key_label("sprint"), guide_key, guide_key]
+
+
 func _tower_hint() -> void:
 	var place := 2 if player.on_gallery else (1 if player.near_tower() else 0)
 	if _hint_place == place:
@@ -355,6 +388,10 @@ func _build_help_panel() -> void:
 		SettingsManager.tr2("%s 导览    %s 观察镜    左键或 %s 记录    %s 随堂题", "%s tour    %s lens    Click or %s scan    %s review") % [
 			InputBindings.key_label("guide_next"), InputBindings.key_label("toggle_lens"),
 			InputBindings.key_label("scan"), InputBindings.key_label("review_species")],
+		SettingsManager.tr2("寻找中    %s 原地对准    %s+%s 返回观察点    Ctrl+%s 结束寻找",
+			"While searching    %s Aim    %s+%s Return    Ctrl+%s Cancel") % [
+			InputBindings.key_label("guide_next"), InputBindings.key_label("sprint"),
+			InputBindings.key_label("guide_next"), InputBindings.key_label("guide_next")],
 		SettingsManager.tr2("Ctrl + %s 全图导览      %s + %s 换地点", "Ctrl + %s Full tour     %s + %s Next site")
 			% [InputBindings.key_label("guide_next"), InputBindings.key_label("sprint"), InputBindings.key_label("guide_next")],
 		SettingsManager.tr2("深海区压缩展示，真实栖深见图鉴。环境标记仅识别类型。", "The deep zone is compressed. See the codex for natural depths."),
@@ -377,7 +414,7 @@ func _build_help_panel() -> void:
 
 func _process(delta: float) -> void:
 	_update_scan(delta)
-	if player != null:
+	if player != null and seeking.is_empty():
 		_tower_hint()
 	# World readout (depth/biome/clock) is throttled: the depth string changed every
 	# frame and forced a HUD relayout for text that is unreadable at that rate.
@@ -385,6 +422,8 @@ func _process(delta: float) -> void:
 	if _world_info_timer >= WORLD_INFO_INTERVAL:
 		_world_info_timer = 0.0
 		_update_world_info()
+		if player != null and not seeking.is_empty():
+			_search_hint()
 	_update_target_panel()
 	_update_card(delta)
 	if _subtitle_timer > 0.0:
@@ -692,8 +731,8 @@ func _show_knowledge_card(species_id: String) -> void:
 		var pool: Array = entry.get(key, [])
 		if not pool.is_empty():
 			_card_line(pool[index % pool.size()], UITheme.TEXT if key == "features" else UITheme.ACCENT)
-	_card_line(SettingsManager.tr2("%s 随堂题   ·   %s 图鉴   ·   %s 下一种",
-		"%s review   ·   %s codex   ·   %s next") % [
+	_card_line(SettingsManager.tr2("%s 随堂题   ·   %s 图鉴   ·   %s 附近生物",
+		"%s review   ·   %s codex   ·   %s nearby") % [
 		InputBindings.key_label("review_species"), InputBindings.key_label("toggle_codex"),
 		InputBindings.key_label("guide_next")], UITheme.AMBER)
 	_card_panel.visible = true
@@ -712,8 +751,13 @@ func start_search(id: String) -> void:
 	cancel_scan()
 	seeking = id
 	_card_panel.visible = false
-	_show_subtitle(SettingsManager.tr2("在附近寻找 %s   ·   %s 帮我对准", "Look for %s   ·   %s focus for me")
-		% [CreatureDatabase.display_name(id), InputBindings.key_label("guide_next")])
+	_subtitle_panel.visible = false
+	_world_info_timer = WORLD_INFO_INTERVAL
+
+
+func prompt_approach() -> void:
+	if search_target.is_finite():
+		_show_subtitle(SettingsManager.tr2("目标暂时无法记录，靠近一些或换个角度。", "Move closer or try a different angle."))
 
 
 func show_guide(id: String, number: int, count: int) -> void:
@@ -723,6 +767,11 @@ func show_guide(id: String, number: int, count: int) -> void:
 	_show_subtitle(SettingsManager.tr2("%s   ·   观察点 %d/%d     %s + %s 换地点", "%s   ·   Site %d/%d     %s + %s Next site") % [
 		CreatureDatabase.display_name(id), number, count, InputBindings.key_label("sprint"),
 		InputBindings.key_label("guide_next")])
+
+
+func no_local_subjects() -> void:
+	_show_subtitle(SettingsManager.tr2("附近暂无未收录目标。换个位置，或按 Ctrl+%s 开始全图导览。",
+		"No new subjects nearby. Move on or press Ctrl+%s for the world tour.") % InputBindings.key_label("guide_next"))
 
 
 func show_visit_error() -> void:
@@ -737,7 +786,7 @@ func show_dive_site(id: String) -> void:
 	close_help()
 	var label := CreatureDatabase.habitat_label(id)
 	if id == "lighthouse_island":
-		label += SettingsManager.tr2(" · 往北走到灯塔，往南下海", " · Walk north to the tower or south to the sea")
+		label += SettingsManager.tr2(" · 往北走到灯塔，抬头观察右侧的椰树", " · Walk north to the tower. Look up at the coconut palm on your right.")
 	_toast(label, UITheme.TEXT)
 
 
