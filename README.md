@@ -1,4 +1,4 @@
-# OceanWorld · 群岛自然观察
+# <img src="icon.svg" alt="" width="54" height="54" valign="middle"> OceanWorld · 群岛自然观察
 
 **第一人称海洋探索游戏**　｜　Godot 4.8 · Windows x64 · 单人离线
 

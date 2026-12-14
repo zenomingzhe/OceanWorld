@@ -1,22 +1,40 @@
-<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <title>OceanWorld</title>
   <defs>
-    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0b4f6c"/>
-      <stop offset="55%" stop-color="#0a3550"/>
-      <stop offset="100%" stop-color="#04121f"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#125274"/>
+      <stop offset="0.53" stop-color="#062a47"/>
+      <stop offset="1" stop-color="#03182f"/>
     </linearGradient>
-    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ffb703"/>
-      <stop offset="100%" stop-color="#fb8500"/>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffed9c"/>
+      <stop offset="1" stop-color="#ff9753"/>
+    </linearGradient>
+    <linearGradient id="fluke" gradientUnits="userSpaceOnUse" x1="117" y1="72" x2="141" y2="172">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.48" stop-color="#d0fff6"/>
+      <stop offset="1" stop-color="#43e3cf"/>
+    </linearGradient>
+    <linearGradient id="surf" x1="0" y1="0" x2="0.95" y2="0.2">
+      <stop offset="0" stop-color="#20cccd"/>
+      <stop offset="1" stop-color="#87ffdb"/>
+    </linearGradient>
+    <linearGradient id="swell" x1="0" y1="0" x2="0.95" y2="0.45">
+      <stop offset="0" stop-color="#146bc7"/>
+      <stop offset="1" stop-color="#11d6d0"/>
     </linearGradient>
   </defs>
-  <rect width="128" height="128" rx="24" fill="url(#sea)"/>
-  <path d="M4 74 q16 -12 32 0 t32 0 t32 0 t28 0 v50 H4 Z" fill="#0e6b8f" opacity="0.55"/>
-  <path d="M4 88 q18 -10 36 0 t36 0 t34 0 t18 0 v36 H4 Z" fill="#0a4a68" opacity="0.7"/>
-  <ellipse cx="70" cy="56" rx="30" ry="18" fill="url(#fish)"/>
-  <path d="M99 56 L120 38 L114 56 L120 74 Z" fill="#f77f00"/>
-  <circle cx="54" cy="51" r="4" fill="#04121f"/>
-  <path d="M58 66 q12 6 24 0" stroke="#04121f" stroke-width="2.5" fill="none" opacity="0.5"/>
-  <circle cx="34" cy="30" r="7" fill="none" stroke="#8ecae6" stroke-width="3" opacity="0.45"/>
-  <circle cx="48" cy="20" r="4" fill="none" stroke="#8ecae6" stroke-width="2.5" opacity="0.35"/>
+  <circle cx="128" cy="128" r="126" fill="url(#sky)"/>
+  <circle cx="104" cy="54" r="26" fill="url(#sun)"/>
+  <path fill="url(#fluke)" d="M22 89 C59 102 90 63 121 101 Q124 106 126 100 C137 58 178 76 206 41 C202 85 182 104 153 115 C130 124 143 149 190 164 C166 171 139 163 113 150 C133 119 103 123 94 123 C62 126 38 116 22 89Z"/>
+  <path fill="#20c8c5" d="M206 41 C202 85 182 104 153 115 C144.95 118.15 141.31 123.26 142 129.15 C140 105 189 107 206 41Z"/>
+  <path fill="#51dacc" d="M22 89 C38 116 62 126 94 123 C97.6 123 104.56 122.36 110.28 123.5 C88 114 56 131 22 89Z"/>
+  <path fill="#74efe1" d="M169 146 Q184 124 212 130 Q191 132 169 146Z"/>
+  <circle cx="183" cy="118" r="3.5" fill="#74efe1"/>
+  <path fill="url(#surf)" d="M8 146 C56 116 95 157 139 170 C184 184 218 164 246 130 C226 189 171 211 117 192 C73 177 48 140 8 146Z"/>
+  <path fill="#b0ffed" d="M139 170 C184 184 218 164 246 130 Q206 203 139 170Z"/>
+  <path fill="url(#swell)" d="M14 164 C68 146 116 247 224 194 C158 266 56 231 14 164Z"/>
+  <path fill="#148ed0" d="M45 211 C83 237 124 244 171 236 C125 256 75 243 45 211Z"/>
+  <path fill="#bdfef7" d="M62 48 Q64 57 71 58 Q64 59 62 68 Q60 59 53 58 Q60 57 62 48Z"/>
+  <circle fill="#66e8d9" cx="156" cy="35" r="4"/>
 </svg>

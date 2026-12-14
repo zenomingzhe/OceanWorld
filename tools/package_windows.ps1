@@ -29,6 +29,7 @@ foreach ($notice in @('LICENSE.txt', 'COPYRIGHT.txt')) {
 Copy-Item -LiteralPath (Join-Path $root 'CREDITS.md') -Destination $stage
 Copy-Item -LiteralPath (Join-Path $root 'docs/QUICKSTART.txt') -Destination $stage
 Copy-Item -LiteralPath (Join-Path $root 'README.md') -Destination $stage
+Copy-Item -LiteralPath (Join-Path $root 'icon.svg') -Destination $stage
 $flora = New-Item -ItemType Directory -Path (Join-Path $stage 'data')
 Copy-Item -LiteralPath (Join-Path $root 'data/flora.json') -Destination $flora.FullName
 $notes = New-Item -ItemType Directory -Path (Join-Path $stage 'docs')

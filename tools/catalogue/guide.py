@@ -82,6 +82,7 @@ def build():
     data = json.dumps(dict(cards=cards, cols=cols, rows=height//h, groups=list(GROUPS.values()),
                            places=list(PLACES.values())), ensure_ascii=False, separators=(",", ":"))
     page = template.replace("@@DATA@@", data.replace("<", r"\u003c"))
+    page = page.replace("@@ICON@@", encoded(ROOT / "icon.svg"))
     page = page.replace("@@PLATES@@", encoded(png))
     for scene in ["atoll", "tidal", "volcano", "landfall"]:
         page = page.replace("@@" + scene.upper() + "@@", encoded(ROOT / f"docs/media/{scene}.jpg"))
